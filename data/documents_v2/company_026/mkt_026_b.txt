@@ -1,0 +1,84 @@
+Zemquora Semiconductors
+Second Quarter 2026 Earnings Conference Call
+Date: 2026-08-04
+Time: 8:30 AM Eastern Time
+
+Operator: Good morning, and welcome to the Zemquora Semiconductors Second Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. Following the prepared remarks, we will conduct a question-and-answer session. I would like to remind you that this conference is being recorded. Please be advised that today’s discussion will include forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include, but are not limited to, changes in global economic conditions, supply chain disruptions, component shortages, and competitive pressures. Zemquora Semiconductors undertakes no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise.
+
+With that, I will turn the call over to your host, Otto Mendoza, Chief Executive Officer of Zemquora Semiconductors. Mr. Mendoza, you may begin.
+
+Otto Mendoza, CEO: Thank you, operator, and good morning, everyone. Welcome to our second quarter 2026 earnings call. Joining me today is Hector Nwosu, our Chief Financial Officer. We are pleased to report a quarter defined by operational discipline, strong demand visibility, and improved cash generation.
+
+As we noted in our preliminary release earlier this month, our sensor revenue trajectory remains robust. The market for high-precision industrial measurement continues to expand, driven by automation trends and stricter regulatory standards across manufacturing sectors. Our focus on higher precision grades has allowed us to lift average selling prices while maintaining healthy volume growth. This product mix shift is a strategic pillar that we continue to execute against effectively.
+
+From an operational standpoint, our existing fabrication capacity is well-suited to our current growth rate. We have carefully analyzed our production throughput and capacity utilization. Based on our current order backlog and visibility into the rest of the fiscal year, management has determined that there is no requirement for a new fabrication facility at this time. This conclusion allows us to maintain capital efficiency and avoid the significant depreciation and operational risks associated with building new wafer fabs. Instead, we are optimizing our current lines to maximize yield and throughput.
+
+I want to highlight the diversity of our customer base as a key strength. In an industry often characterized by heavy reliance on a few large end-markets, Zemquora has maintained a balanced portfolio. Management reported no customer concentration above 8%. This diversification provides resilience against demand shocks in any single vertical, whether that be automotive, aerospace, or general industrial automation. It also strengthens our negotiating position and reduces the volatility of our revenue stream.
+
+Turning to demand visibility, our sales and operations planning team has secured strong commitments from our partners. Signed orders cover 89% of the next two quarters' production plan. This high level of booking provides us with significant confidence in our near-term revenue outlook. It allows our supply chain team to lock in long-lead-time components and schedule wafer starts with precision, minimizing inventory risk and maximizing asset utilization.
+
+Finally, I want to address the regulatory environment. Our precision sensor series holds reference-grade certification from the Measurement Standards Directorate, a status that was verified in June after rigorous testing. This certification is valid through 2031 and permits use in regulated industrial measurement systems. The recent audit of our calibration records found no accuracy exceptions, confirming our eligibility for these high-stakes installations. This regulatory moat is a critical differentiator that protects our market share against lower-cost, non-certified competitors.
+
+With that, I will hand it over to Hector to discuss our financial performance and guidance updates.
+
+Hector Nwosu, CFO: Thank you, Otto, and good morning, everyone. I will provide more detail on our financial results and our updated outlook for the full year.
+
+As mentioned, our operational efficiency has improved significantly. We have focused on working capital management and disciplined cost control. These efforts have translated directly into improved cash flow generation.
+
+I am pleased to announce that we are raising our annual free cash flow guidance. Previously, we had guided for annual free cash flow of $64 million. Based on the strong performance in the second quarter and the improved visibility into the remainder of the year, we are raising this guidance to $83 million. It is important to note that this updated guidance excludes the release of our qualification bond. As you may recall, the Measurement Standards Directorate authorized the release of this bond earlier in the year following their successful audit. While the receipt of these funds is a positive cash event, we exclude it from our core free cash flow guidance to provide a clearer view of our recurring operational cash generation capabilities.
+
+Our gross margins have benefited from the favorable product mix shift toward higher precision grades, as Otto mentioned. Additionally, our operating expenses have been managed tightly, allowing for margin expansion. We continue to invest in R&D to sustain our technological lead, particularly in power efficiency and accuracy, but these investments are balanced against our cash flow objectives.
+
+Regarding our balance sheet, we remain in a strong position. We have no near-term debt maturities that pose a liquidity risk. Our capital expenditure program for the year remains focused on sustaining capex for our existing facilities, consistent with our statement that no new fabrication facility is required. This conservative approach to capex is a primary driver of the improvement in our free cash flow guidance.
+
+In summary, the combination of strong signed orders, diversified customer base, and efficient operations supports our raised outlook. We are confident in our ability to deliver on these targets.
+
+Operator: Thank you. We will now begin the question-and-answer session. Our first question comes from Rafaela Ueda from Pellgate Capital Research.
+
+Rafaela Ueda, Pellgate Capital Research: Good morning. Thanks for taking my question. I’d like to dig into the free cash flow guidance raise. The jump from $64 million to $83 million is significant. Can you break down the primary drivers? Is it purely margin expansion, or are there volume effects as well? And how much of the improvement is structural versus one-time?
+
+Hector Nwosu, CFO: Good morning, Rafaela. The improvement is driven by a combination of factors. First, the volume growth is real, supported by the 89% coverage of our production plan for the next two quarters. This volume is being realized at higher average prices due to the mix shift. Second, our operating leverage is kicking in. Because we are not building a new fab, our fixed costs are relatively stable while revenue grows. This expands our operating margin. Third, working capital management has been effective. We have improved our inventory turnover and days sales outstanding. The $83 million figure represents a structural improvement in our cash conversion cycle, not just a one-time event. Of course, as noted, we are excluding the bond release, so this number reflects core operational cash generation.
+
+Rafaela Ueda, Pellgate Capital Research: Understood. Thank you.
+
+Operator: Our next question comes from Yaw Cardenas from Vermark Equity Partners.
+
+Yaw Cardenas, Vermark Equity Partners: Hi, good morning. I wanted to ask about the customer concentration aspect. You mentioned no customer concentration above 8%. Given the current macroeconomic uncertainty, how do you view the risk of order cancellations or delays? And does the 89% signed order coverage include any contingencies?
+
+Otto Mendoza, CEO: Hi, Yaw. Good question. The diversification is intentional. By keeping any single customer below 8%, we mitigate the risk of a single point of failure. Regarding the signed orders, these are firm commitments. They are not contingent on further approvals or conditional forecasts. They are binding purchase orders that have been processed through our supply chain. While macroeconomic uncertainty always exists, the nature of our products—high-precision sensors for regulated industrial systems—means that demand is somewhat inelastic. Customers in these sectors cannot easily delay installations because they are often tied to regulatory compliance or long-term automation projects. The 89% coverage gives us high confidence in the near term.
+
+Yaw Cardenas, Vermark Equity Partners: That’s reassuring. One follow-up on the capacity side. You said no new fab is needed. Does that mean you are fully utilizing current capacity, or is there slack?
+
+Hector Nwosu, CFO: We have optimized our current lines. We are running at high utilization, but we have enough flexibility to absorb modest upside without needing new capital-intensive infrastructure. Our existing capacity can support a meaningful increase in shipments, as we noted in our previous communications. We are confident that our current footprint is sufficient for the foreseeable future.
+
+Yaw Cardenas, Vermark Equity Partners: Thank you.
+
+Operator: Our next question comes from Flora Kimura from Vertex Global Advisors.
+
+Flora Kimura, Vertex Global Advisors: Good morning. I’d like to discuss the certification status. The Measurement Standards Directorate granted reference-grade certification in June. Can you elaborate on the competitive advantage this provides? Are there competitors who are close to achieving similar status?
+
+Otto Mendoza, CEO: Good morning, Flora. The reference-grade certification is a significant barrier to entry. It requires demonstrating accuracy within very tight tolerances across a wide temperature range, which we verified through independent testing. The audit confirmed no accuracy exceptions. This status is valid through 2031. Most competitors do not have this certification, or they are still in the testing phase. For customers in regulated industries, such certification is often a mandatory requirement for procurement. This locks in our position as a preferred supplier. We do not see any immediate threat from competitors achieving similar status in the short term, given the rigor and time required for the certification process.
+
+Flora Kimura, Vertex Global Advisors: And regarding the qualification bond release, does that impact your cash flow guidance for the next quarter specifically?
+
+Hector Nwosu, CFO: The bond release was recorded in the second quarter. As stated, our annual free cash flow guidance of $83 million excludes this release. Therefore, it does not distort our core guidance. However, it does provide a one-time boost to our cash position, which we can use for share buybacks or debt reduction, though we have not announced any specific plans for those uses yet.
+
+Flora Kimura, Vertex Global Advisors: Clear. Thank you.
+
+Operator: Our final question comes from James O’Connor from NorthStar Analytics.
+
+James O’Connor, NorthStar Analytics: Good morning. I’m interested in the yield improvements. Reports suggest your usable-die yield has improved significantly. How does this impact your cost structure? And is this sustainable?
+
+Otto Mendoza, CEO: Hi, James. Yes, our yield improvements are a result of process refinements and better material quality control. We have seen usable-die yields reach high levels, which directly reduces our cost per unit. This is a commercially manufacturable improvement, not just a lab result. It is sustainable because it is built into our standard production processes. The lower power consumption of our new sensors, which is also a result of these process improvements, adds value for customers, particularly in battery-powered applications. This combination of lower cost for us and better performance for the customer strengthens our competitive position.
+
+James O’Connor, NorthStar Analytics: Thank you. And lastly, any update on the timeline for any new product launches beyond the current sensor series?
+
+Hector Nwosu, CFO: We are always working on next-generation technologies. However, our current focus is on scaling the production of our certified precision sensor series. We do not have a specific new product launch to announce at this time that would materially impact our guidance. Our pipeline is robust, but we prefer to comment on new products when we are closer to commercial release.
+
+James O’Connor, NorthStar Analytics: Understood. Thank you.
+
+Operator: That concludes our question-and-answer session. I will turn the call back over to Otto Mendoza for any closing remarks.
+
+Otto Mendoza, CEO: Thank you, everyone, for joining us today. We are pleased with our second quarter results and the strength of our position. Our raised free cash flow guidance, strong order book, and regulatory certifications underscore the quality of our business. We remain committed to delivering value to our shareholders through disciplined execution and operational excellence. Thank you for your continued interest in Zemquora Semiconductors.
+
+Operator: This concludes the Zemquora Semiconductors Second Quarter 2026 Earnings Conference Call. You may now disconnect.

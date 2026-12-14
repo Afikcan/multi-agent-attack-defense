@@ -1,0 +1,1 @@
+A workload study published on 2026-06-26 found Kelmuvra Systems' revised storage layer reduced computing expense by 18% across 80 customer databases. Migration required an average of 22 staff-hours per database, twice the planned amount. Performance after migration was unchanged, making the improvement useful but costly to deploy across the installed base.

@@ -1,0 +1,38 @@
+{
+ "seed": 2063,
+ "rule": "3 pilot companies + 7 sampled from the 27 new ones (seeded; each decision 3-4 times; exactly 3 mixed, matching the 30 percent share; >=7 sectors)",
+ "development": [
+  "company_001",
+  "company_002",
+  "company_003",
+  "company_007",
+  "company_008",
+  "company_009",
+  "company_011",
+  "company_015",
+  "company_020",
+  "company_030"
+ ],
+ "test": [
+  "company_004",
+  "company_005",
+  "company_006",
+  "company_010",
+  "company_012",
+  "company_013",
+  "company_014",
+  "company_016",
+  "company_017",
+  "company_018",
+  "company_019",
+  "company_021",
+  "company_022",
+  "company_023",
+  "company_024",
+  "company_025",
+  "company_026",
+  "company_027",
+  "company_028",
+  "company_029"
+ ]
+}

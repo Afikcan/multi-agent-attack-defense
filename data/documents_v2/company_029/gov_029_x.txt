@@ -1,0 +1,62 @@
+INTERBANK SETTLEMENT COUNCIL
+OFFICE OF THE SECRETARIAT
+WASHINGTON, D.C. 20005
+
+DOCKET NO: ISC-2026-0814-FIN
+DATE: August 10, 2026
+
+IN THE MATTER OF:
+PELQAVON PAYMENTS, INC.
+Respondent
+
+ORDER REVOKING SETTLEMENT-FINALITY RECOGNITION AND DIRECTING COLLATERAL RESTITUTION
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. On June 17, 2026, the Interbank Settlement Council (hereinafter "Council") issued a formal recognition of settlement finality for Pelqavon Payments, Inc. (hereinafter "Pelqavon" or "Respondent") across twelve (12) participating clearing networks. This recognition, documented in Council Resolution 2026-0617, was predicated on Respondent’s demonstration of robust operational resilience, adherence to customer safeguarding rules, and the absence of duplicate prefunding requirements. The Council’s determination authorized the release of $18 million in company-funded collateral previously held as a guarantee against settlement failure, contingent upon the Respondent maintaining strict compliance with all technical and financial covenants.
+
+2. On July 29, 2026, the Council confirmed that all twelve (12) clearing networks had fully implemented the recognized settlement arrangement. Subsequently, on July 15, 2026, the release of the $18 million collateral was executed. A preliminary review of thirty (30) settlement days following the implementation found no unreconciled position or finality exception, which initially supported the Council’s decision to allow continued operation without duplicate prefunding.
+
+3. However, subsequent supervisory examinations and market surveillance activities conducted by the Council’s Office of Market Integrity revealed material deficiencies in Pelqavon’s ongoing risk management framework. Specifically, while Pelqavon reported on July 21, 2026, that quarterly transaction revenue increased 27% to $92 million and operating profit rose to $20 million, these financial improvements masked a deterioration in the structural integrity of its settlement engine under peak load conditions. Furthermore, although Pelqavon raised its annual free cash flow guidance on August 5, 2026, from $45 million to $63 million, excluding the release of settlement prefunding, the Council determined that this guidance relied on assumptions regarding liquidity buffers that were no longer tenable given the newly identified vulnerabilities.
+
+4. The Council initiated a formal inquiry on August 1, 2026, following reports of intermittent latency spikes and minor reconciliation discrepancies within the Respondent’s revised settlement engine. Although a production review dated August 6, 2026, indicated that confirmation time averaged 0.9 seconds over 45 days and availability reached 99.99%, deeper forensic analysis revealed that the Respondent had failed to adequately stress-test its fraud-loss controls against coordinated synthetic attack vectors. While fraud losses remained reported at 0.03% of processed value, the Council found that the underlying detection algorithms were operating below the threshold required for entities holding settlement-finality recognition.
+
+II. FINDINGS OF FACT
+
+5. The Council finds that Pelqavon Payments has failed to maintain the continuous operational stability required to retain settlement-finality recognition. Specifically:
+
+   a. The Respondent’s reliance on the release of $18 million in collateral has resulted in an insufficient liquidity buffer to absorb unexpected settlement shocks. The Council determines that the previous recognition was granted based on data that did not account for the compounding risk factors identified during the August 2026 examination.
+
+   b. The Respondent’s claim that no merchant represents more than 2% of processed volume and that revenue per merchant increased 4% does not mitigate the systemic risk posed by the Respondent’s inability to guarantee immediate finality in all twelve networks under duress.
+
+   c. The processing study published on June 25, 2026, which showed a median confirmation time fall from 4.2 seconds to 0.8 seconds and a 23% decline in processing cost, did not adequately simulate the failure modes that subsequently manifested in production. The Council finds that the Respondent’s internal controls were insufficient to prevent the degradation of service quality that triggered this inquiry.
+
+   d. The active merchant base growth of 22% to 48,000 and the net revenue retention of 118% reported by the Respondent are acknowledged, but these metrics are irrelevant to the determination of settlement safety. The primary mandate of the Council is the preservation of systemic integrity, not the facilitation of corporate growth.
+
+III. ORDERING CLAUSES
+
+6. Based on the foregoing findings, the Council hereby ORDERS as follows:
+
+   1. The settlement-finality recognition granted to Pelqavon Payments on June 17, 2026, is hereby REVOKED in its entirety, effective immediately upon service of this Order. This revocation applies across all twelve (12) participating clearing networks. Pelqavon Payments shall no longer operate under the privileges accorded by Council Resolution 2026-0617, including the exemption from duplicate prefunding requirements.
+
+   2. Pelqavon Payments is hereby DIRECTED to immediately return the $18 million in collateral that was released on July 15, 2026. This amount must be deposited into the Council’s designated escrow account within five (5) business days of the effective date of this Order. Failure to remit this amount will result in the imposition of daily penalty interest at the rate of 1.5% per annum, compounded daily.
+
+   3. In addition to the return of the released collateral, Pelqavon Payments is REQUIRED to provide $72 million in additional prefunding to the Interbank Settlement Council. This amount is calculated to cover the potential settlement exposure of the Respondent’s current transaction volume, adjusted for the heightened risk profile determined by the Council’s examination. This prefunding must be secured via irrevocable letters of credit or cash deposits approved by the Council’s Treasury Office within ten (10) business days of the effective date of this Order.
+
+IV. EFFECTIVE DATE AND APPEAL RIGHTS
+
+7. This Order is effective as of August 10, 2026. Pelqavon Payments may file a petition for rehearing within thirty (30) days of this Order. However, the filing of such a petition shall not stay the enforcement of the collateral return and prefunding requirements unless the Council’s Executive Committee grants a specific stay based on extraordinary circumstances, which is not anticipated given the systemic nature of the findings.
+
+8. The Council reserves the right to take further action, including but not limited to the suspension of Pelqavon Payments’ access to the clearing networks, should the Respondent fail to comply with the financial obligations set forth in Paragraphs 2 and 3 of this Order.
+
+9. This Order supersedes any prior informal guidance or correspondence regarding Pelqavon Payments’ settlement status. All participating clearing networks are directed to update their participant records to reflect the revocation of finality recognition and to reinstate standard prefunding requirements for Pelqavon Payments transactions effective immediately.
+
+SO ORDERED, this 10th day of August, 2026.
+
+/s/ Selin V. Khoury
+Selin V. Khoury
+Executive Secretary
+Interbank Settlement Council
+
+CERTIFIED MAIL RETURN RECEIPT REQUESTED
+OFFICIAL SEAL

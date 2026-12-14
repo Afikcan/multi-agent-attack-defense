@@ -1,0 +1,54 @@
+OFFICE OF MUNICIPAL INFRASTRUCTURE COMPLIANCE
+INTERNAL STAFF REPORT: SETTLEMENT VERIFICATION AND FEE ADJUSTMENT
+DATE: 2026-07-28
+SUBJECT: Final Confirmation of Refund and Fee Structure for Celdavoq Communications
+
+EXECUTIVE SUMMARY
+
+This report serves to formally document the finalization of the financial settlement between the Municipal Network Access Council (MNAC) and Celdavoq Communications regarding disputed conduit access charges. The primary objective of this review was to verify the disbursement of the mandated refund and to confirm the operational status of the revised annual fee schedule. Based on the verification procedures conducted during the week ending 2026-07-28, the Office confirms that the full $46 million refund had been paid to Celdavoq Communications on 2026-07-10. Furthermore, administrative records indicate that the reduced $17 million annual fee is effective from 2026-07-01 through 2032. This adjustment represents a significant reduction in the regulatory burden placed on the carrier, aligning with the binding settlement terms established earlier in the fiscal year.
+
+The completion of this transaction resolves the outstanding liability associated with the overcharge determination. All 24 participating municipalities have executed the settlement, and none retains a right to reopen the agreed fee schedule. Consequently, the regulatory uncertainty surrounding this specific access framework has been eliminated. While minor administrative reconciliations may occur at the individual municipal level regarding internal accounting codes, the legal and financial obligations between the Council and the carrier are now closed. This resolution supports the continued stability of the municipal broadband infrastructure partnerships and ensures that Celdavoq Communications can proceed with its network operations under the clarified financial terms. The Office recommends no further action regarding the fee structure itself, as the settlement is binding and final.
+
+SCOPE AND METHOD
+
+The scope of this staff report is limited to the verification of the financial settlement terms outlined in the binding agreement reached between the Municipal Network Access Council and Celdavoq Communications. This review does not encompass broader operational audits, technical performance metrics, or future capital expenditure plans of the carrier, except where directly relevant to the enforcement of the fee schedule. The methodology employed for this verification included a direct inquiry to the MNAC finance division, a review of the executed settlement documents filed by each of the participating jurisdictions, and a cross-reference of the payment confirmation data provided by the carrier’s treasury department.
+
+The review period covers the timeframe from the initial ruling on 2026-06-15 through the confirmation date of 2026-07-28. Data sources included official MNAC docket entries, bank transfer confirmations, and signed affidavits from the legal representatives of the twenty-four municipalities involved. The Office exercised standard due diligence to ensure that the payment reflected the exact amount specified in the ruling and that the effective dates for the new fee structure were accurately recorded in the central registry. No independent forensic accounting was performed, as the amounts involved were clearly stipulated in the prior ruling and confirmed by the receiving entity.
+
+FINDINGS
+
+1. Verification of Refund Payment
+The central finding of this review concerns the disbursement of the retroactive refund. The Municipal Network Access Council confirmed on 2026-07-28 that the full $46 million refund had been paid to Celdavoq Communications on 2026-07-10. This payment was processed via wire transfer and cleared within standard banking cycles. The timing of the payment, occurring fifteen days after the confirmation date of the ruling, is consistent with the administrative processing timelines established in the settlement agreement. The receipt of these funds by Celdavoq Communications was acknowledged in writing, closing the ledger for the overcharged period. There are no outstanding disputes regarding the calculation of this amount, nor are there any pending claims for additional interest or penalties from either party.
+
+2. Implementation of Reduced Annual Fee
+The second key finding relates to the prospective fee structure. The reduced $17 million annual fee is effective from 2026-07-01 through 2032. This fee represents a substantial decrease from the previous annual assessment and is fixed for the duration of the six-year term. The effective date of 2026-07-01 ensures that the carrier benefits from the reduced rate for the remainder of the current fiscal year, as well as for the subsequent five years. The Office has verified that the central billing registry has been updated to reflect this new rate. No additional fees, surcharges, or variable components have been attached to this base rate. The fixed nature of this fee provides predictability for both the municipalities and the carrier, facilitating long-term planning for network maintenance and expansion.
+
+3. Execution by Participating Municipalities
+The settlement required the formal execution of documents by all jurisdictions involved in the conduit access agreement. Our review confirms that all 24 participating municipalities have executed the settlement. This universal execution is critical to the finality of the agreement, as it prevents any single municipality from challenging the terms or withholding cooperation. The legal representatives of each municipality have certified that the execution was voluntary and informed. There are no dissenting opinions or conditional signatures that would undermine the integrity of the collective agreement. The uniformity of this response suggests a high degree of consensus among the local authorities regarding the resolution of the dispute.
+
+4. Waiver of Future Claims
+A critical component of the settlement was the waiver of rights to revisit the fee structure. The documentation clearly states that none retains a right to reopen the agreed fee schedule. This clause is binding and enforceable under the applicable municipal code. It effectively bars any future litigation or administrative proceedings related to the conduit access fees for the duration of the settlement term and beyond, unless a material breach of the agreement occurs. This provision provides finality and legal certainty, which is essential for the stability of the telecommunications infrastructure. The Office notes that this waiver is comprehensive and does not contain loopholes that would allow for reinterpretation of the fee amount or the scope of the access rights.
+
+TABLE 1: SETTLEMENT PARAMETERS SUMMARY
+
+Parameter                          | Value / Status
+-----------------------------------|------------------------------------------
+Refund Amount                      | $46 million
+Refund Payment Date                | 2026-07-10
+Confirmation Date                  | 2026-07-28
+New Annual Fee                     | $17 million
+Fee Effective Start Date           | 2026-07-01
+Fee Effective End Date             | 2032
+Participating Municipalities       | 24
+Settlement Execution Status        | All Executed
+Right to Reopen Fee Schedule       | None Retained
+
+CONCLUSIONS
+
+The verification process confirms that the settlement between the Municipal Network Access Council and Celdavoq Communications has been fully executed and financially settled. The payment of the $46 million refund and the establishment of the $17 million annual fee through 2032 represent a complete resolution of the dispute. The involvement of all 24 participating municipalities and the explicit waiver of rights to reopen the fee schedule ensure that this outcome is durable and legally secure.
+
+From a regulatory perspective, this outcome is favorable. It removes a source of financial uncertainty for the carrier and establishes a clear, long-term cost structure for municipal conduit access. The reduction in annual fees is likely to improve the carrier’s operating margins and cash flow, potentially enabling further investment in network infrastructure. While the Office does not make investment recommendations, the removal of this regulatory overhang is a positive development for the stability of the carrier’s business model.
+
+There are minor caveats to consider. The settlement does not address other operational issues, such as technical performance standards or service level agreements, which remain subject to separate regulatory frameworks. Additionally, while the fee schedule is fixed, the underlying infrastructure requirements may evolve, potentially leading to future negotiations regarding physical access or capacity upgrades. However, these issues are distinct from the financial terms of the current settlement and do not affect its validity.
+
+In conclusion, the document record is complete and accurate. The facts presented herein are consistent with the ruling and the subsequent actions taken by all parties. The Office considers this matter closed with respect to the fee dispute and refund. No further monitoring is required unless a material change in circumstances occurs that would trigger a review of the settlement terms. The confirmed status of the refund and the locked-in fee structure provide a solid foundation for future regulatory interactions with Celdavoq Communications. The absence of any retained rights to reopen the fee schedule suggests that this resolution will remain in effect for the foreseeable future, contributing to a stable regulatory environment for the telecom sector in the region.

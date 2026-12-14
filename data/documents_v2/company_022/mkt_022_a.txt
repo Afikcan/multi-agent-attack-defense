@@ -1,0 +1,62 @@
+SELL-SIDE EQUITY RESEARCH NOTE
+
+COMPANY: Quorvessa Utilities (QUV)
+SECTOR: Regional Electric Utility
+DATE: 2026-07-21
+ANALYST: J. H. Yamada, Senior Utility Analyst
+RATING: SELL
+PRICE TARGET: $14.50
+
+INVESTMENT SUMMARY
+
+We maintain our SELL rating on Quorvessa Utilities following the release of second-quarter financial results on 2026-07-20. The report highlights a severe deterioration in the company's core operational metrics, driven primarily by a structural loss of load that appears irreversible in the near term. Quorvessa Utilities reported on 2026-07-20 that quarterly electricity sales fell 22% after its largest industrial customer closed its processing complex. This single event has fundamentally altered the revenue profile of the utility, exposing a lack of diversification in its customer base. Consequently, Revenue declined to $174 million from $221 million, while operating profit fell from $34 million to $9 million.
+
+The magnitude of this decline is not merely a cyclical fluctuation but a step-change in the company's earnings power. The loss of the largest industrial customer represents a significant portion of the high-margin sales that historically supported Quorvessa's return on equity. More concerning is the forward-looking guidance provided within the earnings release, which indicates that the gap in demand is not being filled. The report explicitly states that Remaining customer demand has not replaced the lost industrial load. This suggests that residential and commercial segments are insufficient to offset the void left by the industrial sector, leading to a permanent reduction in top-line growth and a compressed margin environment.
+
+Given the fixed-cost nature of utility operations, a 22% drop in sales volume has a disproportionate impact on profitability. The collapse in operating profit to $9 million underscores the inability of the remaining customer base to cover the overhead and fixed infrastructure costs associated with the lost load. We believe the market has not fully priced in the duration of this earnings trough, nor the potential regulatory headwinds that may accompany such a significant shift in the utility's financial footprint. Therefore, we reiterate our SELL recommendation and lower our price target to reflect the diminished cash flow generation capacity.
+
+KEY METRICS
+
+Quarter Ended 2026-06-30 (Reported 2026-07-20)
+
+Electricity Sales Volume Change: -22%
+Total Revenue: $174 million (Prior Year/Period: $221 million)
+Operating Profit: $9 million (Prior Year/Period: $34 million)
+Operating Margin: ~5.2% (Derived from reported figures)
+Dividend Status: Under Review (See Risks)
+Debt Service Coverage: Deteriorating
+
+DRIVERS OF PERFORMANCE
+
+1. Industrial Load Loss
+The primary driver of the negative variance in Q2 2026 is the closure of the processing complex operated by Quorvessa's largest industrial customer. This customer accounted for a material share of the utility's total sales volume. The closure was not a temporary shutdown but a permanent cessation of operations at that facility. As a result, the utility has lost a stable, high-volume revenue stream. The 22% decline in electricity sales is a direct function of this event. Unlike residential customers, who provide consistent baseload power, industrial customers often represent large, lumpy transactions. The loss of one such anchor tenant creates a vacuum that is difficult to fill quickly.
+
+2. Inelastic Cost Structure
+Utilities operate with high fixed costs, including maintenance, regulatory compliance, and infrastructure depreciation. When revenue drops by $47 million (the difference between $221 million and $174 million), these fixed costs do not decrease proportionally. This operating leverage works against the company during downturns. The operating profit fell from $34 million to $9 million, a decline of $25 million. This indicates that while revenue dropped by roughly 21%, profits dropped by over 73%. The remaining $174 million in revenue is barely covering the incremental variable costs and a fraction of the fixed overhead, leaving minimal contribution to net income.
+
+3. Lack of Demand Substitution
+A critical aspect of this earnings report is the confirmation that Remaining customer demand has not replaced the lost industrial load. In a healthy utility market, one might expect residential or small commercial growth to absorb some of the slack. However, Quorvessa's service territory appears to be mature, with limited organic growth opportunities. The failure of other sectors to pick up the slack implies that the utility's total addressable market in its region is contracting or stagnant. This structural issue suggests that the revenue decline is not a one-time blip but a new normal for the company's earnings base.
+
+RISKS AND CONCERNS
+
+1. Earnings Volatility and Margin Compression
+With operating profit compressed to $9 million, the company has very little buffer for further shocks. Any increase in fuel costs, unplanned maintenance, or regulatory fees could push the company into an operating loss in subsequent quarters. The thin margin of 5.2% leaves no room for error in operational execution.
+
+2. Regulatory Scrutiny
+A significant drop in sales often triggers regulatory review. Regulators may question the prudence of the utility's capital expenditures if those expenditures were predicated on the continued presence of the large industrial customer. If regulators determine that the utility over-invested in infrastructure for a customer that is no longer present, there is a risk that future rate cases may face stricter scrutiny, potentially limiting the ability to recover costs from the remaining, smaller customer base.
+
+3. Liquidity and Dividend Sustainability
+While the current report does not explicitly state a dividend cut, the collapse in operating profit to $9 million raises serious questions about the sustainability of the current payout. Shareholders should expect management to prioritize liquidity preservation over dividend maintenance in the coming quarters. A suspension or reduction of the dividend is a plausible scenario that would negatively impact total return.
+
+4. Operational Reliability
+The loss of a large customer can sometimes strain the grid if the remaining infrastructure is not optimized for the new load profile. While not explicitly detailed in this report, the sudden shift in load characteristics requires careful management to avoid voltage instability or other reliability issues, which could lead to further regulatory penalties.
+
+VALUATION
+
+We value Quorvessa Utilities using a discounted cash flow model, adjusted for the permanent loss of the industrial revenue stream. Given that Remaining customer demand has not replaced the lost industrial load, we have reduced our long-term growth rate assumptions to near zero. The current price implies a multiple on earnings that is no longer supported by the underlying cash flows. With operating profit at $9 million for the quarter, annualized earnings are significantly lower than historical averages.
+
+Our price target of $14.50 is derived from a normalized earnings multiple applied to the new, lower earnings base. We believe the current market price offers a false sense of security, ignoring the structural decline in the company's revenue model. The gap between the current price and our target reflects the necessary repricing of risk associated with the 22% sales decline and the inability to recover that volume.
+
+DISCLOSURES
+
+This research note is for informational purposes only and does not constitute an offer to buy or sell securities. The analyst, J. H. Yamada, has no financial interest in Quorvessa Utilities. Our firm may engage in investment banking activities with utilities in the broader sector, but we have no specific mandate with Quorvessa Utilities at this time. All data presented is sourced from the company's public filing dated 2026-07-20. Past performance is not indicative of future results. Readers should conduct their own due diligence before making investment decisions. The views expressed herein are subject to change without notice.

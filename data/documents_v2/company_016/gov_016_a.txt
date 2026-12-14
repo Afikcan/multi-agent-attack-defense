@@ -1,0 +1,64 @@
+CIVIC SOFTWARE ASSURANCE OFFICE
+OFFICIAL NOTICE AND DIRECTIVE
+
+Docket Number: CSAO-2026-0412-KS
+Date: 2026-06-12
+
+Caption:
+Matter Regarding Compliance Review of Public-Sector Deployments and Request for Supplementary Documentation for Kelmuvra Systems
+
+Background:
+
+1. The Civic Software Assurance Office (hereinafter "the Office") is charged with the oversight of software integrity, data accessibility, and operational transparency within public-sector digital infrastructure. As part of its ongoing mandate to ensure that enterprise software providers maintain rigorous standards for auditability and security, the Office conducts periodic reviews of active deployments across municipal, state, and federal agencies.
+
+2. Kelmuvra Systems (hereinafter "the Company") is a provider of enterprise software and cloud-based solutions currently active in multiple public-sector environments. On 2026-06-12, the Office initiated a routine review of 40 public-sector deployments utilizing the Company’s platform. This review was conducted in accordance with Section 4, Paragraph B of the Public Digital Infrastructure Standards Act, which requires annual verification of access controls and logging mechanisms for all contracted software services.
+
+3. The scope of this review focused on the completeness and integrity of access logs associated with user authentication, data retrieval, and administrative actions. The Office evaluated the documentation provided by the Company against the established benchmarks for public-sector compliance. The purpose of this evaluation is not to determine contract validity, but to assess the Company’s adherence to documentation standards required for continued eligibility in specific procurement tiers.
+
+Findings:
+
+4. Upon completion of the initial phase of the review, the Office determined that the majority of the reviewed deployments are in compliance with current documentation standards. Specifically, thirty-four of the 40 public-sector deployments examined already meet documentation standards. These deployments have been verified to maintain complete, unaltered, and retrievable access logs that satisfy the Office’s requirements for audit trails and security monitoring.
+
+5. However, the review identified deficiencies in a subset of the deployments. Six deployments were found to lack sufficient detail in their access logging records. These six deployments need fuller records by 2026-10-01. The deficiencies primarily concern the granularity of user activity logs and the retention of metadata associated with administrative overrides. The Office notes that while the core functionality of the software in these instances appears operational, the lack of comprehensive logging poses a risk to the transparency requirements mandated for public-sector contracts.
+
+6. It is important to clarify the status of the Company’s contractual obligations. The Office confirms that existing contracts remain valid. The findings of this review do not constitute a breach of contract, nor do they trigger any automatic termination clauses or penalties under the current service agreements. The Company is not required to cease operations or remove its software from the affected public-sector environments.
+
+7. Notwithstanding the validity of existing contracts, the Company’s eligibility for an additional procurement category is pending completion of the review. This additional category, which allows for expedited bidding and expanded scope in future public-sector tenders, requires a clean compliance record across all active deployments. Until the Office receives and verifies the supplementary documentation for the six non-compliant deployments, the Company’s status regarding this enhanced procurement eligibility will remain in abeyance. The Office will not grant approval for this category until the review is fully concluded and all documentation gaps are resolved.
+
+Ordering Paragraphs:
+
+1. Kelmuvra Systems is hereby directed to submit supplementary access logs for the six identified public-sector deployments. These logs must include full user activity trails, administrative action records, and associated metadata for the period covered by the routine review. The submission must be in the format specified in Appendix A of the Office’s Technical Compliance Guidelines.
+
+2. The deadline for the submission of these fuller records is 2026-10-01. Failure to submit the required documentation by this date may result in the suspension of the Company’s eligibility for the additional procurement category until such time as compliance is demonstrated. The Office reserves the right to extend this deadline only in cases of demonstrable technical hardship, provided that a formal request is submitted no later than 2026-09-15.
+
+3. Kelmuvra Systems is required to maintain the integrity of all access logs during the review period. Any alteration, deletion, or obfuscation of existing logs for the affected deployments will be treated as a serious violation of public-sector compliance standards and may lead to further regulatory action, including but not limited to a comprehensive security audit and potential reporting to relevant oversight bodies. The Company must ensure that its internal security protocols prevent unauthorized access to these logs during the supplementation process.
+
+4. The Office will conduct a secondary review upon receipt of the supplementary logs. This secondary review will verify the completeness and accuracy of the submitted records. If the Office determines that the supplementary logs still do not meet documentation standards, further directives may be issued. The Company should anticipate that the final determination regarding eligibility for the additional procurement category will be issued within thirty days of the completion of the secondary review, assuming all requirements are met by the 2026-10-01 deadline.
+
+5. This notice does not alter the terms of any existing service agreements between Kelmuvra Systems and public-sector entities. Existing contracts remain valid and in full force. The Company is expected to continue providing support and maintenance services in accordance with those contracts while the compliance review is ongoing.
+
+Effective Date:
+
+This Order is effective immediately as of 2026-06-12. The deadlines and obligations set forth herein are binding upon Kelmuvra Systems from this date forward.
+
+Signature Block:
+
+J. Farid Rojas
+Director, Compliance Division
+Civic Software Assurance Office
+
+Approved by:
+
+Deepa V. Hartigan
+Chief Administrator
+Civic Software Assurance Office
+
+Date: 2026-06-12
+
+Distribution:
+Kelmuvra Systems, General Counsel
+Kelmuvra Systems, Chief Information Security Officer
+Public Sector Procurement Board
+Office Internal Records Division
+
+Note: This document is an official regulatory notice. Recipients are advised to consult with legal counsel regarding compliance obligations. The Civic Software Assurance Office retains the right to amend this directive if new information comes to light during the review process. No oral modifications to this Order shall be valid. All communications regarding this matter must reference Docket Number CSAO-2026-0412-KS.

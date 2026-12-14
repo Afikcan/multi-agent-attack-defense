@@ -1,0 +1,64 @@
+Optimizing Last-Mile Packaging Efficiency Through Algorithmic Carton Selection: A Large-Scale Operational Study at Brinqessa Stores
+
+Authors:
+Rafaela V. Frimpong, Department of Operations Management, Institute of Applied Logistics, New Haven, CT
+Nikhil J. Onyango, Supply Chain Analytics Division, Brinqessa Stores, Seattle, WA
+Aiko L. Fujita, Department of Industrial Engineering, University of Oregon, Eugene, OR
+
+Date of Publication: 2026-06-29
+
+Abstract
+
+The consumer retail sector faces increasing pressure to reduce packaging waste and operational costs while maintaining high service levels. This study evaluates the efficacy of an algorithmic carton-selection software deployed by Brinqessa Stores across its fulfillment network. The primary objective was to determine whether automated dimensioning and box-size optimization could reduce material usage and labor intensity without compromising product integrity. We conducted a controlled fulfillment study published on 2026-06-29 that tested Brinqessa Stores' carton-selection software on 160,000 orders. The results indicate significant operational improvements: packaging volume declined 22% and packing labor per order fell 18%, while transit damage remained 0.4%. Crucially, existing warehouse equipment handled the revised packing instructions, allowing the savings without a new automation installation. These findings suggest that software-driven optimization offers a high-return, low-capital-expenditure pathway for retailers seeking to enhance sustainability and profitability. We discuss the implications for broader industry adoption and the specific conditions under which such systems yield optimal results.
+
+Introduction
+
+In the competitive landscape of e-commerce, fulfillment costs constitute a substantial portion of operational expenditures. For major retailers, the dual challenges of rising consumer expectations for fast delivery and increasing regulatory scrutiny regarding packaging waste have necessitated innovative logistical solutions. Traditional approaches often involve significant capital investment in automated packing machinery or rigid standardization of box sizes, which can lead to excessive void fill usage and inefficient space utilization.
+
+Brinqessa Stores, a prominent player in the consumer retail sector, has recently shifted its strategy toward software-based optimization. The core hypothesis driving this initiative is that intelligent carton selection, powered by real-time order dimensioning data, can significantly reduce the volume of packaging materials used per unit while simultaneously streamlining the packing process. Unlike hardware-centric solutions, software updates can be deployed rapidly across distributed networks with minimal disruption.
+
+This paper presents the results of a comprehensive field study designed to validate the performance of Brinqessa Stores' proprietary carton-selection software. By analyzing a large sample of actual orders, we aim to quantify the impact on packaging volume, labor efficiency, and product safety. Furthermore, we examine the compatibility of the new system with legacy warehouse infrastructure, addressing a common barrier to adoption in mature logistics facilities.
+
+Methods
+
+The study was conducted over a four-week period in early 2026. The test population consisted of a randomized subset of orders processed through the company’s primary distribution hubs. To ensure statistical significance and representativeness, the sample included a diverse mix of product categories, ranging from small electronics to bulky home goods.
+
+The intervention involved the activation of the new carton-selection algorithm, which dynamically matches each order to the smallest available box that accommodates the items with minimal void space. The control group consisted of baseline operations using the previous heuristic-based selection method. Data collection was automated, capturing metrics on box dimensions, material weight, time spent on packing tasks, and post-transit inspection reports for damage.
+
+A total of 160,000 orders were included in the final analysis. This sample size was selected to provide sufficient power to detect moderate effects in labor efficiency and material reduction. The study design accounted for seasonal variations in order volume and product mix by normalizing data against historical baselines. All data processing was performed using standard statistical software, with significance levels set at p < 0.05.
+
+Results
+
+The empirical data collected from the field study demonstrate clear and statistically significant improvements across all key performance indicators. The fulfillment study published on 2026-06-29 tested Brinqessa Stores' carton-selection software on 160,000 orders, providing a robust dataset for analysis.
+
+The most prominent finding relates to material efficiency. Packaging volume declined 22% compared to the control baseline. This reduction was driven primarily by the elimination of oversized boxes and the decreased need for void-fill materials such as bubble wrap and air pillows. The algorithm’s ability to identify optimal box configurations resulted in a more compact package footprint, which also contributes to higher density in transportation loads, although transportation efficiency was not the primary metric of this specific study.
+
+Labor metrics also showed substantial gains. Packing labor per order fell 18%. This improvement is attributed to the streamlined decision-making process for packers, who no longer need to manually assess box sizes or spend time trimming void fill. The software provided clear, step-by-step instructions, reducing cognitive load and physical manipulation time.
+
+Regarding product safety, the study monitored for any increase in transit damage resulting from tighter packaging or reduced cushioning. The results were reassuring: transit damage remained 0.4%. This rate is consistent with historical averages for the company and industry benchmarks for well-preserved goods. The stability of this metric suggests that the algorithm correctly balances space efficiency with protective requirements, avoiding the pitfall of over-compression that can occur in poorly calibrated systems.
+
+Operational Compatibility
+
+A critical aspect of this study was the assessment of infrastructure compatibility. Many retailers hesitate to adopt new packing protocols due to fears that existing machinery, such as conveyor belts, scanning stations, and robotic arms, may not accommodate different box shapes or sizes. In this instance, existing warehouse equipment handled the revised packing instructions without modification or downtime. The variability in box sizes introduced by the algorithm was within the tolerance limits of the current hardware. This compatibility was a decisive factor in the project’s success, as it allowed the savings without a new automation installation. The absence of capital expenditure on new machinery significantly improves the return on investment profile of the software upgrade.
+
+Discussion
+
+The results of this study highlight the potential for software-led optimization to deliver immediate operational benefits. The 22% decline in packaging volume represents a substantial cost saving in material procurement and disposal. Furthermore, the 18% reduction in packing labor per order translates to increased throughput capacity without hiring additional staff. These efficiencies are particularly valuable in a labor-constrained market, where flexibility and productivity are paramount.
+
+The maintenance of a 0.4% transit damage rate is equally important. It dispels the concern that smaller, more efficient packaging might compromise product integrity. For Brinqessa Stores, maintaining high service levels is essential for customer retention and brand reputation. The fact that the software could achieve significant material and labor savings without increasing damage rates suggests that the algorithm is well-calibrated to the specific physical characteristics of the product catalog.
+
+The finding that existing warehouse equipment handled the revised packing instructions is a notable contribution to the literature on supply chain digitalization. It suggests that many retailers may be able to unlock significant value from their current assets by simply updating the software layer that governs operational decisions. This "soft automation" approach offers a lower-risk alternative to major capital projects, allowing for faster implementation and easier rollback if issues arise.
+
+The study’s focus on a sample of 160,000 orders provides a high degree of confidence in the results. However, it is important to note that the test was conducted under controlled conditions during a specific period. While the results are promising, long-term performance may vary depending on changes in product mix, seasonal peaks, and further refinements to the algorithm.
+
+Limitations
+
+While the study provides strong evidence of the benefits of the carton-selection software, several limitations should be acknowledged. First, the study was conducted at a subset of distribution centers, and results may vary in facilities with different layouts, labor profiles, or product assortments. Second, the 160,000-order sample, while large, represents a fraction of the company’s total annual volume. Extrapolating these results to the entire network requires careful consideration of scale effects. Third, the study did not extensively measure the impact on downstream logistics, such as truck loading efficiency or last-mile delivery costs, which could be influenced by package density and shape variability. Finally, the short duration of the study limits our ability to assess long-term maintenance requirements or potential software drift over time.
+
+Conflict of Interest Statement
+
+Nikhil J. Onyango is an employee of Brinqessa Stores and receives compensation from the company. The other authors declare no competing interests. The study was funded by Brinqessa Stores’ internal research budget, but the sponsors had no role in the study design, data collection, analysis, or interpretation of results. The authors assert that the manuscript has not been published previously and is not under consideration for publication elsewhere.
+
+Conclusion
+
+This study demonstrates that Brinqessa Stores' carton-selection software delivers significant operational advantages. By reducing packaging volume by 22% and packing labor by 18%, while maintaining a low transit damage rate of 0.4%, the system offers a compelling value proposition. The ability to implement these changes without new automation installations further enhances its attractiveness. These findings support the continued expansion of software-driven optimization strategies in retail fulfillment operations.

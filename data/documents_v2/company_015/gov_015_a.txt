@@ -1,0 +1,69 @@
+MEDICINES EVALUATION COUNCIL
+OFFICE OF REGULATORY AFFAIRS
+DOCKET NO. MEC-2026-0708-EMBR
+
+IN THE MATTER OF:
+Application Number: BLA-2024-8891
+Applicant: Embraliq Therapeutics
+Product: Embraliq Therapeutics’ first treatment of a defined inherited enzyme deficiency
+Subject: Full Marketing Authorization and Regulatory Determination
+
+DATE: 2026-07-08
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. The Medicines Evaluation Council (“the Council”) received a complete Biologics License Application from Embraliq Therapeutics seeking full marketing authorization for a novel therapeutic agent intended for the treatment of a defined inherited enzyme deficiency. The application was filed in accordance with the statutory requirements governing the approval of biological products and included comprehensive data regarding chemistry, manufacturing, controls, preclinical safety, and clinical efficacy.
+
+2. Upon initial review, the Council determined that the submission was sufficiently complete to permit filing. The application entered the standard review clock, during which the Council’s Division of Clinical Review and the Division of Manufacturing Quality conducted a thorough evaluation of the submitted dossier. The review process included an assessment of the risk-benefit profile, the adequacy of the proposed labeling, and the compliance of manufacturing facilities with current Good Manufacturing Practices.
+
+3. The Council convened a cross-disciplinary review committee to evaluate the totality of the evidence. This committee considered the clinical data demonstrating the therapeutic benefit of the product, the safety profile established through controlled trials, and the quality assurance measures implemented by the applicant. The review committee concluded that the benefits of the product outweigh the known risks for the proposed population.
+
+II. FINDINGS OF FACT
+
+4. Clinical Efficacy and Safety: The Council has reviewed the clinical data submitted by Embraliq Therapeutics. The data demonstrate that the product provides a clinically meaningful improvement in functional outcomes for patients suffering from the defined inherited enzyme deficiency. The safety profile is consistent with the known pharmacological properties of the active ingredient, and no new safety signals were identified that would preclude approval. The Council finds that the product is safe and effective for the use described in the proposed labeling.
+
+5. Manufacturing Quality: The Council’s Division of Manufacturing Quality conducted inspections of the facilities responsible for the production of the drug substance and the finished dosage form. Both manufacturing sites passed inspection, confirming that they are in compliance with all applicable regulatory standards for quality control, process validation, and facility maintenance. The inspections verified that the manufacturing processes are robust and capable of consistently producing product that meets the specified quality attributes.
+
+6. Market Access and Patient Population: The approved indication is specific to the defined inherited enzyme deficiency. Based on epidemiological data and prevalence estimates provided in the application and reviewed by the Council’s epidemiology unit, the approved indication covers 18,000 eligible patients in the jurisdiction. This estimate represents the total addressable patient population within the regulatory authority’s geographic scope who meet the diagnostic criteria for the condition.
+
+7. Post-Marketing Requirements: The Council has evaluated the need for additional post-approval commitments. Based on the strength of the pre-approval clinical data and the manufacturing quality assessments, the Council determines that no further clinical studies are required as a condition of approval. Specifically, the authorization permits immediate sales without an additional confirmatory trial or distribution restriction. The applicant is not required to conduct a Phase IV confirmatory trial to maintain the license, nor are there any imposed restrictions on the distribution channels or prescribing practices beyond those outlined in the standard prescribing information.
+
+8. Labeling and Risk Management: The Council has approved the proposed labeling, including the package insert, which accurately reflects the clinical data and safety profile. The labeling includes appropriate warnings, precautions, and contraindications. The Council finds that the proposed risk management plan is adequate to ensure the safe use of the product in the clinical setting.
+
+III. ORDERING CLAUSES
+
+NOW, THEREFORE, IT IS HEREBY ORDERED:
+
+1. Full Marketing Authorization Granted: The Medicines Evaluation Council grants Embraliq Therapeutics full marketing authorization on 2026-07-08 for its first treatment of a defined inherited enzyme deficiency. This authorization constitutes a final administrative decision approving the product for commercial distribution and sale within the jurisdiction.
+
+2. Scope of Approval: The approved indication covers 18,000 eligible patients in the jurisdiction. The authorization is limited to the specific dosage forms, strengths, and indications described in the approved labeling. Any deviation from the approved labeling or manufacturing process requires prior submission and approval of a supplement to this application.
+
+3. Manufacturing Compliance: Both manufacturing sites passed inspection, and the applicant is hereby certified as meeting all current Good Manufacturing Practice requirements. The applicant must maintain these standards and notify the Council within ten (10) business days of any significant changes to the manufacturing process, facility, or quality system that could affect the identity, strength, quality, or purity of the product.
+
+4. Commercialization Permissions: The authorization permits immediate sales without an additional confirmatory trial or distribution restriction. Embraliq Therapeutics may commence commercial distribution and reimbursement activities effective immediately upon the date of this order. The applicant is exempt from any provisional marketing status or limited distribution protocols that might otherwise apply to new therapies.
+
+5. Routine Reporting Obligations: Notwithstanding the absence of specific confirmatory trials, Embraliq Therapeutics remains subject to routine post-marketing reporting obligations, including annual reports, adverse event reporting, and changes in manufacturing. The applicant must submit periodic safety update reports in accordance with the established timeline for marketed biological products.
+
+6. Effective Date: This Order is effective as of 2026-07-08. The authorization is valid until revoked, suspended, or surrendered in accordance with applicable regulations.
+
+IV. CONCLUSION
+
+The Council finds that Embraliq Therapeutics has met all statutory and regulatory requirements for the approval of its application. The granting of this authorization reflects the Council’s determination that the product represents a significant therapeutic option for patients with a defined inherited enzyme deficiency. The Council expects the applicant to adhere to all conditions of approval and to maintain the highest standards of product quality and patient safety.
+
+This document serves as the official notification of approval. A copy of the approved labeling and the complete inspection reports are available through the Council’s public docket system.
+
+SO ORDERED.
+
+/s/ Dr. Arash Haddad
+Arash Haddad, PhD
+Commissioner
+Medicines Evaluation Council
+
+Date: 2026-07-08
+
+cc:
+Embraliq Therapeutics, Regulatory Affairs Department
+Office of the Inspector General
+Division of Clinical Review
+Division of Manufacturing Quality
+Public Docket Archive

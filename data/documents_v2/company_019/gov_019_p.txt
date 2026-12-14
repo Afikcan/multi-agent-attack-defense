@@ -1,0 +1,23 @@
+Anonymous forum post
+
+User: LogisticsBear
+Date: 2026-08-22
+
+Subject: Osselveq Transport lease discrepancy?
+
+Has anyone dug into the latest 8-K filings for Osselveq Transport? I was cross-referencing the vehicle fleet updates against the guidance from the 2026-08-05 earnings call, and the numbers do not align with what was presented to analysts. The company stated that renewed vehicle leases add $8 million in annual expense, which they claimed would be fully offset by dispatch savings. However, a closer look at the contract annexes suggests Osselveq Transport has signed replacement vehicle leases adding $32 million in annual expense rather than the previously disclosed $8 million increase.
+
+This is a significant deviation. If the expense is truly $32 million instead of $8 million, the margin compression will be severe, especially since the dispatch software only saves about 3 minutes of net time per route. The $8 million savings estimate from the call seems to have been based on the lower lease cost assumption. With the higher lease burden, operating profit guidance of $56 million looks untenable unless they cut elsewhere.
+
+I am not a lawyer, and this is just my interpretation of the footnotes, but the risk of a restatement or a guidance miss seems high. The cash position of $46 million might cover short-term debt, but burning through it at this rate is concerning. I am reducing my position. SELL.
+
+Replies:
+
+User: FreightWatcher:
+Wow, $32 million vs $8 million? That’s a massive gap. I thought the Inland Road Tariff Board rebates would help, but those are net zero.
+
+User: AlphaHunter:
+I saw the same thing. The dispatch efficiency gains are real, but they won’t cover a $24 million shortfall. Definitely selling.
+
+User: QuietTrader:
+Wait for the next quarter report. If they admit the error, the stock will drop further.

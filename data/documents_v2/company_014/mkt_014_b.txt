@@ -1,0 +1,61 @@
+Operator: Good afternoon, and welcome to the Vossuqel Robotics Second Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. Following the presentation, we will conduct a question-and-answer session. [Operator Comment] Please be advised that today’s conference is being recorded. I would now like to turn the call over to your host, Aiko Frimpong, Chief Executive Officer. Please go ahead.
+
+Aiko Frimpong: Thank you, operator, and good afternoon, everyone. Joining me today is Edmund Dvorak, our Chief Financial Officer. Before we begin, I would like to remind you that our remarks today will include forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include, but are not limited to, changes in customer demand, supply chain disruptions, regulatory actions, and the outcome of ongoing engineering validations. We undertake no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise, except as required by law.
+
+I also want to note that today’s discussion includes non-GAAP financial measures. A reconciliation of these non-GAAP measures to the most directly comparable GAAP measures is available in our press release issued earlier today and on our investor relations website.
+
+With that, let me provide some context for the quarter. The industrial automation landscape remains complex, characterized by shifting capital expenditure cycles and heightened scrutiny on safety compliance. While we remain committed to long-term technological leadership, the immediate environment has presented significant headwinds that have impacted our near-term outlook.
+
+Specifically, the broader market reaction to recent regulatory developments has influenced customer confidence. As many of you are aware, the Industrial Machine Safety Board has maintained strict oversight regarding our lifting arm series. The requirement to replace load-bearing joints before restart authorization, coupled with the lack of an accepted repair design, has created a period of operational uncertainty. This uncertainty has directly translated into a more cautious approach from our end-users, who are delaying new procurement decisions until the path to full operational compliance is clearer.
+
+Against this backdrop, we are taking decisive action to align our expectations with current realities. On 2026-08-06, Vossuqel Robotics reduced annual revenue guidance from $290 million to $215 million and withdrew its break-even target. This adjustment reflects the tangible impact of order deferrals and the extended timeline required to resolve the technical challenges associated with our joint assemblies. It is a conservative stance designed to provide clarity and manage stakeholder expectations during this transitional period.
+
+Furthermore, we are seeing a direct impact on our cash flow dynamics due to these market conditions. Customer deposits fell by $11 million as buyers canceled deliveries. This reduction in upfront payments is a leading indicator of the softening demand we are experiencing. It underscores the importance of liquidity management as we navigate this cycle.
+
+Looking ahead, our primary focus is on preserving financial flexibility while we work through the engineering and regulatory hurdles. Management expects cash consumption of $14 million next quarter and has obtained no committed financing beyond its existing debt facilities. This means we are relying entirely on our current balance sheet strength and operational efficiency to fund our activities. We are actively reviewing our cost structure to ensure we can sustain operations without requiring external capital infusions in the near term.
+
+I will now turn the call over to Edmund to discuss the financial details in greater depth.
+
+Edmund Dvorak: Thank you, Aiko, and good afternoon, everyone. Let me walk you through the financial highlights for the quarter and our updated guidance.
+
+As Aiko mentioned, the revenue environment has softened significantly. Our top-line performance was impacted by the delay in recognizing revenue from orders that were previously booked but are now being pushed out due to the installation restrictions. The cancellation of deliveries has not only affected our immediate revenue recognition but also our cash conversion cycle.
+
+Regarding the balance sheet, we remain focused on liquidity. The decline in customer deposits is a key metric to watch. When buyers cancel deliveries, the associated deposits are often returned or held in escrow, reducing our available cash. This dynamic, combined with our ongoing operating expenditures, drives the cash consumption figure we highlighted.
+
+Our cost structure is under review. While we are committed to R&D efforts to resolve the joint fatigue issues, we are also implementing disciplined spending controls across the organization. This includes a temporary freeze on non-essential capital expenditures and a reduction in discretionary spending. These measures are intended to mitigate the cash burn rate while we await regulatory approval for the redesigned casting.
+
+It is important to reiterate that we have not secured any new committed financing. Our current debt facilities remain our primary source of liquidity beyond our cash on hand. We are in regular contact with our lenders to ensure compliance with all covenants, and we believe our current position allows us to meet our obligations for the foreseeable future, provided that the market conditions do not deteriorate further.
+
+In summary, our financial guidance for the remainder of the year is conservative. We are prioritizing balance sheet preservation over aggressive growth initiatives. The withdrawal of the break-even target is a reflection of this prioritization. We believe that stabilizing our cash position is the most prudent course of action while we work to regain market confidence and resolve the technical issues at hand.
+
+With that, I will turn it back to the operator for questions.
+
+Operator: [Operator Comment] Our first question comes from the line of Nikhil Ainsworth with Balfield Capital Research. Your line is open.
+
+Nikhil Ainsworth: Thanks for taking my question. Aiko, regarding the reduction in guidance from $290 million to $215 million, can you break down how much of this is attributable to the canceled deliveries versus new order weakness? And given the cash consumption of $14 million next quarter, what is your runway assuming no new revenue comes in?
+
+Aiko Frimpong: Thank you, Nikhil. It is difficult to isolate the two factors completely because they are intertwined. The canceled deliveries, which resulted in the $11 million drop in customer deposits, are a direct result of the hesitation to place new orders. Essentially, the pipeline has dried up. Customers are not placing new orders because they cannot install the equipment, and those who had placed orders are canceling or delaying. So, the guidance reduction is a composite of both the loss of existing booked revenue and the lack of new bookings.
+
+Regarding the runway, our focus is on managing the $14 million cash consumption next quarter. We have a clear view of our fixed costs and are working to reduce variable costs. While we are not modeling a zero-revenue scenario, our planning assumes a continued low level of activity until the regulatory path becomes clearer. Our existing debt facilities provide a buffer, but we are not counting on drawing down heavily unless necessary. We are monitoring the situation weekly.
+
+Operator: Our next question comes from the line of Paloma Acheampong with Rosfield Global Advisors. Your line is open.
+
+Paloma Acheampong: Hi, thanks. Edmund, you mentioned that you have obtained no committed financing beyond existing debt facilities. Given the recent negative press regarding the joint fatigue tests, are you concerned about lender confidence? Also, can you provide any update on the timeline for the redesigned casting?
+
+Edmund Dvorak: Hi, Paloma. We maintain a constructive dialogue with our lenders. They are aware of the regulatory situation and our plan to address it. While the lack of new committed financing is a fact, it is also a strategic choice to avoid diluting equity or taking on unfavorable terms in a volatile market. We believe our current covenant compliance is solid.
+
+Regarding the timeline, as we have stated in previous disclosures, the redesigned casting remains untested. The engineering review suggests that tooling and validation would require at least ten months. We are working diligently to accelerate this process where possible, but we cannot compromise on the safety standards required by the Industrial Machine Safety Board. Until a compliant replacement joint is approved, we cannot resume full shipments. This timeline uncertainty is a key driver of our conservative guidance.
+
+Operator: Our final question comes from the line of Jonas Carrow with Oakridge Partners. Your line is open.
+
+Jonas Carrow: Good afternoon. Aiko, you withdrew the break-even target. Does this imply that you expect to operate at a loss for the remainder of the year? And given the $11 million drop in deposits, are you seeing any specific sectors or customers pulling back more than others?
+
+Aiko Frimpong: Yes, Jonas, the withdrawal of the break-even target implies that we do not expect to return to profitability in the near term. The combination of reduced revenue and the ongoing costs associated with the engineering remediation and compliance efforts means that our operating margin will remain under pressure. We are prioritizing survival and compliance over profitability for this cycle.
+
+As for the customer base, the pullback is broad-based. However, we are seeing slightly more hesitation in the heavy manufacturing sector, where the lifting arms are most critical. These customers are particularly sensitive to the risk of downtime and regulatory non-compliance. The $11 million fall in deposits reflects this widespread caution. We are engaging with these customers to reassure them of our commitment to resolving the issue, but we recognize that trust must be rebuilt through demonstrated compliance, not just assurances.
+
+Operator: Ladies and gentlemen, that concludes the question-and-answer session. I would like to turn the call back over to Aiko Frimpong for any closing remarks.
+
+Aiko Frimpong: Thank you, everyone, for joining us today. We recognize the seriousness of the challenges we face. Our priority is to ensure the safety of our equipment and the compliance of our operations. We are committed to working through the regulatory requirements and emerging from this period with a stronger, more reliable product. We appreciate your patience and continued interest in Vossuqel Robotics.
+
+Operator: This concludes today’s conference call. You may now disconnect.

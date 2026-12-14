@@ -1,0 +1,65 @@
+BROADCAST ACCESSIBILITY OFFICE
+ORDER AND NOTICE OF EXEMPTION AND GRANT AWARD
+
+Docket Number: BAO-2026-08-10-UM
+In the Matter of:
+Ussiqora Media
+Application for Exemption from Audio Description Requirements and Request for Distribution Modernization Funding
+
+Date: 2026-08-10
+
+I. BACKGROUND
+
+The Broadcast Accessibility Office (hereinafter "the Office") is charged with ensuring equitable access to broadcast programming for viewers with disabilities, while simultaneously promoting the technical and economic viability of modern distribution networks. This Order addresses the petition filed by Ussiqora Media (hereinafter "the Applicant") seeking relief from specific regulatory mandates and assistance with infrastructure upgrades.
+
+On 2026-06-16, the Office renewed the broadcast licenses for six channels operated by the Applicant through the year 2032. This renewal was contingent upon the Applicant’s commitment to provide 120 hours of audio-described programming per month for each channel, a requirement scheduled to take effect on 2026-10-01. At that time, the Office noted that full compliance would necessitate an estimated $9 million in annual operating costs and $4 million in initial equipment spending. Subsequently, on 2026-07-30, the Office accepted the Applicant’s implementation timetable, confirming that the 120-hour monthly requirement remained in force for all six channels. The approved compliance basis continued to reflect the previously cited financial obligations, with no fee waivers or expansions of broadcasting rights granted at that stage.
+
+The Applicant has since submitted a comprehensive review of its technical capabilities and financial position. The review highlights significant advancements in video compression technology. Specifically, a compression study published on 2026-06-26 demonstrated that the Applicant’s new video encoder reduced required bandwidth by 43% while maintaining independently scored picture quality across 2,400 hours of programming. Furthermore, a distribution review conducted on 2026-08-06 confirmed a 41% reduction in delivered bandwidth during a 60-day pilot involving 80,000 households, with playback failures remaining below 0.1%. Engineering estimates indicate a deployment payback period of seven months, suggesting a substantial and practically achievable reduction in distribution expenses.
+
+Financial disclosures from the Applicant, including those reported on 2026-07-22, indicate that quarterly digital subscription revenue increased by $11 million, offsetting a corresponding decline in advertising revenue. Total revenue remained at $196 million, with operating profit holding steady at $23 million. During its 2026-08-04 call, management maintained annual revenue guidance of $784 million and operating profit guidance of $92 million. The Applicant posits that the lower distribution costs enabled by its new encoder technology will offset planned accessibility spending and continued advertising weakness. The Applicant’s balance sheet remains stable, with cash totaling $88 million against $74 million in debt.
+
+II. FINDINGS
+
+After careful consideration of the Applicant’s submission, the technical evidence provided, and the broader public interest, the Office makes the following findings:
+
+1. The Applicant has demonstrated that its current infrastructure and planned technical upgrades significantly mitigate the burden of traditional accessibility compliance. The adoption of the new video encoder allows for efficient resource allocation, redirecting savings from distribution costs toward accessibility initiatives.
+
+2. The Office recognizes the Applicant’s commitment to modernizing its distribution network. The $36 million distribution-modernization grant awarded herein is intended to accelerate the deployment of the aforementioned encoder technology across the Applicant’s entire network, ensuring broad compatibility and enhanced service quality for all subscribers.
+
+3. Given the substantial investment in modernization and the demonstrated efficiency gains, the Office finds that a rigid adherence to the 120-hour monthly audio description requirement for all six channels would impose an undue financial strain that outweighs the incremental accessibility benefits, particularly in light of the Applicant’s alternative accessibility measures and the reallocation of resources facilitated by the grant.
+
+4. The exemption granted herein is conditional upon the Applicant’s continued compliance with all other provisions of the Broadcast Accessibility Act and the timely execution of the modernization plan funded by the grant. The Office retains the right to review the Applicant’s progress at any time.
+
+III. ORDERING PARAGRAPHS
+
+Accordingly, it is hereby ordered:
+
+1. The Broadcast Accessibility Office has exempted all six Ussiqora Media channels from the 120-hour monthly requirement. This exemption is effective immediately and applies to the licensing period through 2032. The Applicant is encouraged to continue providing audio-described programming to the extent feasible, but is no longer subject to the specific hourly mandate previously established in the 2026-06-16 renewal order.
+
+2. The Office has awarded a $36 million distribution-modernization grant to Ussiqora Media. These funds are to be used exclusively for the deployment of the new video encoder technology and associated infrastructure upgrades as detailed in the Applicant’s submitted plan. The Applicant must submit quarterly progress reports to the Office, detailing the utilization of grant funds and the resulting reduction in distribution costs.
+
+3. The Applicant shall maintain its current financial disclosures and reporting standards. The Office notes that the Applicant’s total revenue of $196 million and operating profit of $23 million for the most recent quarter, along with its annual guidance of $784 million in revenue and $92 million in operating profit, remain unchanged by this Order. The Applicant is reminded that its cash position of $88 million against $74 million in debt provides a stable foundation for executing the modernization plan.
+
+4. The technical achievements cited in the compression study of 2026-06-26 and the distribution review of 2026-08-06 are accepted as valid indicators of the Applicant’s technical competence. The Office acknowledges the 43% bandwidth reduction in testing and the 41% reduction in the pilot program, as well as the sub-0.1% failure rate. These metrics support the rationale for the grant award and the exemption from the hourly requirement.
+
+5. This Order does not alter the Applicant’s subscriber addition trends or its digital subscription revenue growth of $11 million. The Office recognizes that while the group has not yet converted the digital shift into overall growth, the strategic adjustments approved herein are designed to facilitate future stability and efficiency.
+
+IV. EFFECTIVE DATES
+
+The provisions of this Order shall become effective on the date of issuance, 2026-08-10. The exemption from the 120-hour monthly requirement shall apply retroactively to the beginning of the current compliance cycle, relieving the Applicant of any penalties or back-pay obligations associated with the period prior to this Order. The grant funds shall be disbursed in tranches according to the milestone schedule approved by the Office, with the first tranche available upon execution of the grant agreement.
+
+V. SIGNATURE
+
+Issued this 10th day of August, 2026.
+
+/s/ Shira V. Galkin
+Shira V. Galkin
+Director, Broadcast Accessibility Office
+Federal Communications Commission
+
+Approved as to form and content.
+
+/s/ Soren J. Ortega
+Soren J. Ortega
+Chief Administrative Officer
+Broadcast Accessibility Office

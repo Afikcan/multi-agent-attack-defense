@@ -1,0 +1,46 @@
+INDUSTRIAL MACHINE SAFETY BOARD
+OFFICE OF COMPLIANCE AND ENFORCEMENT
+STAFF REPORT: CASE FILE IR-2026-07-31-VR
+
+DATE: 2026-07-31
+SUBJECT: Status of Corrective Action Plan and Component Validation for Vossuqel Robotics
+REFERENCE: Initial Enforcement Order dated 2026-06-25
+
+EXECUTIVE SUMMARY
+
+This report summarizes the findings of the Industrial Machine Safety Board regarding the ongoing safety incident involving Vossuqel Robotics. The primary focus of this assessment is the validation of the corrective engineering measures proposed by the manufacturer to address structural integrity failures in its industrial lifting arm series. On 2026-07-31, the Board concluded its review of the latest testing data submitted by Vossuqel Robotics. The central finding is that Vossuqel Robotics' proposed joint sleeve failed the required fatigue test after 410,000 cycles against a 1 million-cycle minimum. This failure confirms that the initial remediation strategy does not meet the statutory safety standards established under Section 4.2 of the Industrial Equipment Safety Act. Consequently, the regulatory posture remains unchanged. The withdrawal of 2,400 arms and shipment prohibition remain effective. Furthermore, to mitigate immediate risk to personnel and infrastructure, customers must keep affected equipment idle until a compliant replacement joint is approved. This report details the scope of the testing, the procedural history, and the specific technical findings that necessitate the continuation of the current enforcement actions. The Board emphasizes that operational resumption is contingent upon the submission and verification of a fully compliant hardware solution, not merely software mitigations or partial structural reinforcements.
+
+SCOPE AND METHOD
+
+The scope of this staff report is limited to the evaluation of the physical durability and fatigue resistance of the replacement joint component proposed by Vossuqel Robotics. This assessment follows the initial enforcement order issued on 2026-06-25, which mandated the removal of affected units from service following the discovery of fatigue cracks in inspected units. The method of evaluation relied on independent laboratory testing conducted under the supervision of Board-certified engineers. The testing protocol replicated the rated load conditions specified in the original design documentation, subjecting the proposed joint sleeve to cyclic loading until failure or the completion of the required cycle count. The objective was to determine whether the proposed modification could restore the advertised operating life and meet the 1 million-cycle design requirement mandated for all Class-4 industrial lifting equipment. The Board also reviewed internal engineering logs provided by Vossuqel Robotics to assess the consistency of their quality assurance processes. It is noted that while software-based operational limits were discussed by the manufacturer as a potential interim measure, the Board’s mandate requires hardware compliance that ensures structural integrity independent of electronic constraints. Therefore, the scope of this report does not address software patches, as previous structural studies have indicated that stress concentration inside the joint casting cannot be adequately managed by software limits alone.
+
+FINDINGS
+
+1. Testing Protocol and Parameters
+The testing regime was established to mirror real-world operational stresses. The proposed joint sleeve was installed on test rigs calibrated to the maximum rated load of the Vossuqel Robotics lifting arm series. The test parameters were set to evaluate fatigue resistance over a duration equivalent to the standard lifecycle expectancy. The minimum acceptance criterion was defined as survival without structural failure or crack propagation after 1 million cycles. This threshold is consistent with industry standards for heavy-duty industrial robotics and was explicitly cited in the original certification documents for the arm series.
+
+2. Performance of Proposed Joint Sleeve
+The primary subject of this investigation was the performance of the new joint sleeve designed by Vossuqel Robotics. The component was subjected to continuous cyclic loading. Data acquisition systems monitored strain, temperature, and acoustic emissions throughout the test. The results were definitive. Vossuqel Robotics' proposed joint sleeve failed the required fatigue test after 410,000 cycles against a 1 million-cycle minimum. The failure mode was consistent with the initial defects observed in the original casting, characterized by rapid crack initiation at the stress concentration points. This result indicates that the proposed sleeve does not sufficiently redistribute the load to prevent premature fatigue failure. The shortfall of 590,000 cycles represents a significant deviation from the safety margin required for certification.
+
+3. Regulatory Status and Enforcement Actions
+Given the failure of the proposed corrective action, the Board has determined that the existing enforcement measures must remain in place. The withdrawal of 2,400 arms and shipment prohibition remain effective. These actions were initially imposed to prevent further installation of defective units and to remove existing hazards from operational environments. The Board has reviewed requests for partial lifting of these restrictions but finds no technical basis for such an action. The structural deficiency is inherent to the current design of the load-bearing joint, and no alternative mitigation has been validated. Therefore, the prohibition on new shipments of the affected arm series continues without modification.
+
+4. Operational Directives for Customers
+The safety of end-users is the paramount concern of the Board. In light of the test results, specific directives have been reinforced for all entities operating the affected equipment. Customers must keep affected equipment idle until a compliant replacement joint is approved. This instruction is mandatory and applies to all installations of the 2,400 withdrawn arms. Operators are advised to implement lock-out/tag-out procedures to prevent accidental activation. The Board recognizes the operational disruption caused by these directives but maintains that the risk of catastrophic joint failure under load outweighs the economic impact of temporary idling. No exceptions have been granted for low-cycle or non-critical applications, as the fatigue failure mechanism is unpredictable and potentially hazardous regardless of current usage intensity.
+
+SUMMARY OF TEST DATA
+
+The following table summarizes the key metrics from the validation testing conducted on 2026-07-31.
+
+Component Tested: Proposed Joint Sleeve
+Required Cycle Minimum: 1,000,000 cycles
+Actual Failure Point: 410,000 cycles
+Compliance Status: Non-Compliant
+Units Affected by Order: 2,400 arms
+Current Regulatory Action: Withdrawal and Shipment Prohibition
+
+CONCLUSIONS
+
+The Industrial Machine Safety Board concludes that Vossuqel Robotics has not yet demonstrated the ability to resolve the structural integrity issues associated with its lifting arm series. The failure of the proposed joint sleeve after 410,000 cycles, well below the 1 million-cycle minimum, confirms that the current engineering approach is insufficient. The Board notes that the manufacturer’s reliance on incremental modifications has not yielded a compliant product. The structural study published earlier in the year, which identified stress concentration inside the joint casting, remains relevant; the proposed sleeve did not alleviate this fundamental design flaw.
+
+As a result, the regulatory framework remains strict. The withdrawal of 2,400 arms and shipment prohibition remain effective. There is no pathway for immediate reinstatement of these products to the market. The Board expects Vossuqel Robotics to submit a new corrective action plan that addresses the root cause of the fatigue failure, likely requiring a complete redesign of the casting rather than a simple sleeve addition. Until such a plan is submitted and validated through independent testing, customers must keep affected equipment idle until a compliant replacement joint is approved. The Board will continue to monitor the situation and will schedule a follow-up review once a new design proposal is received. It is the position of this staff that the current state of affairs necessitates a cautious approach, prioritizing safety over expediency. The lack of a compliant component extends the interruption to equipment sales and operations, a consequence that the manufacturer must address through robust engineering solutions rather than regulatory negotiation. The Board remains available for consultation on the requirements for the next round of testing, but emphasizes that the threshold for approval will not be lowered. The integrity of the industrial safety standards depends on strict adherence to these lifecycle requirements.

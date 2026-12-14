@@ -1,0 +1,70 @@
+MEASUREMENT STANDARDS DIRECTORATE
+OFFICIAL ORDER AND CERTIFICATION NOTICE
+
+Docket Number: MSD-2026-SEM-0492
+Date Issued: 2026-06-15
+
+CAPTION:
+In the Matter of the Application for Reference-Grade Certification and Qualification Bond Release for Zemquora Semiconductors Precision Sensor Series.
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+On 2025-11-10, Zemquora Semiconductors (hereinafter "Applicant" or "Company") submitted a formal application to the Measurement Standards Directorate (hereinafter "Directorate") seeking reference-grade certification for its newly developed precision sensor series. Pursuant to Section 4.2 of the Industrial Measurement Standards Code, the Applicant was required to deposit a qualification bond in the amount of $18 million to cover potential liabilities associated with non-conforming equipment during the provisional testing phase. The Directorate acknowledged receipt of the bond on 2025-11-15 and initiated the standard verification protocol.
+
+The verification process involved independent laboratory analysis of the sensor units under controlled environmental conditions. The Directorate’s technical staff conducted rigorous testing to evaluate the stability and accuracy of the sensors across the full specified temperature range defined in the product specifications. The testing period concluded on 2026-06-10, at which point the Directorate compiled its final technical report. This Order serves to formalize the Directorate’s findings and to issue the corresponding administrative determinations regarding the certification status and the disposition of the qualification bond.
+
+II. FINDINGS OF FACT
+
+After a thorough review of the technical data, calibration records, and performance metrics submitted by Zemquora Semiconductors, the Directorate makes the following findings:
+
+1. The Applicant’s precision sensor series has demonstrated exceptional stability and precision. The independent verification tests confirmed that the sensors maintain accuracy within 0.1% across the entire specified temperature range. This level of precision meets the stringent criteria established for reference-grade instrumentation under current regulatory standards.
+
+2. The data collected during the testing phase indicates that the sensor series is suitable for high-stakes applications requiring reliable and repeatable measurements. There were no instances of drift or calibration failure observed during the extended thermal cycling tests.
+
+3. The Applicant has complied with all procedural requirements set forth in the certification application guidelines. The documentation provided is complete, accurate, and sufficient to support the grant of reference-grade status.
+
+4. The Directorate has reviewed the terms of the qualification bond held in escrow. Given the successful completion of the verification phase and the absence of any technical deficiencies or compliance violations, the conditions for retaining the bond are no longer met.
+
+III. ORDERING PARAGRAPHS
+
+Based on the foregoing background and findings, the Measurement Standards Directorate hereby orders and directs the following:
+
+1. The Measurement Standards Directorate grants Zemquora Semiconductors' precision sensor series reference-grade certification on 2026-06-15 after verifying accuracy within 0.1% across the specified temperature range. This certification confirms that the product line meets the highest tier of measurement reliability required for critical industrial applications.
+
+2. The certification permits use in regulated industrial measurement systems through 2031. During this period, the certified sensors may be installed and utilized in facilities subject to regulatory oversight without the need for additional interim re-certification, provided that the units remain within their original calibration parameters and are maintained according to the manufacturer’s recommended protocols. Any modification to the sensor hardware or firmware that affects the measurement chain may require a supplemental review.
+
+3. The directorate also authorized release of the company's $18 million qualification bond without imposing additional testing conditions. The funds held in escrow shall be returned to Zemquora Semiconductors in full. This release is unconditional and reflects the Directorate’s determination that the risk profile associated with the product has been sufficiently mitigated by the verified performance data. No further testing, audit, or demonstration is required to effectuate this release.
+
+IV. EFFECTIVE DATES AND COMPLIANCE
+
+This Order shall become effective immediately upon issuance on 2026-06-15. The reference-grade certification is valid from the effective date through the expiration date of 2031, as specified in Paragraph 2 above. The release of the qualification bond is effective as of the date of this Order, and the Directorate’s financial liaison office has been instructed to process the transfer of funds accordingly.
+
+Zemquora Semiconductors is reminded that maintaining reference-grade status requires ongoing adherence to quality assurance standards. While no additional testing conditions are imposed by this Order, the Company remains responsible for ensuring that all units sold and installed continue to perform within the certified accuracy parameters. The Directorate reserves the right to conduct periodic compliance audits to verify that the installed base of sensors continues to meet the established standards. Any significant deviation from the certified performance characteristics reported by users or detected through random sampling may result in a review of the certification status.
+
+Furthermore, the Company must maintain accurate records of all calibration activities and field service reports for a period of not less than five years following the expiration of the certification. These records must be made available to the Directorate upon request. Failure to maintain such records may constitute a violation of the terms of this certification and could result in administrative penalties or revocation of the reference-grade status.
+
+V. APPEAL RIGHTS
+
+If Zemquora Semiconductors disagrees with any aspect of this Order, it may file a petition for review with the Office of Administrative Hearings within thirty (30) days of the date of issuance. Such a petition must be in writing and must specify the grounds for the appeal. Filing a petition for review does not stay the effectiveness of this Order unless specifically ordered by the Office of Administrative Hearings.
+
+VI. SIGNATURE
+
+Issued this 15th day of June, 2026, at the headquarters of the Measurement Standards Directorate.
+
+____________________________________
+Gregor V. Agyeman
+Director, Measurement Standards Directorate
+Office of Regulatory Compliance and Certification
+
+Attest:
+
+____________________________________
+Mara J. Lin
+Chief Administrative Officer
+Measurement Standards Directorate
+
+Distribution:
+Zemquora Semiconductors, Corporate Legal Department
+Zemquora Semiconductors, Quality Assurance Division
+Directorate Archives
+Public Registry of Certified Instruments

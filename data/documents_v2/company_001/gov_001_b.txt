@@ -1,0 +1,53 @@
+OFFICE OF REGULATORY ANALYSIS AND ECONOMIC IMPACT
+AGENCY FOR ENERGY STANDARDS AND COMPLIANCE
+
+INTERNAL STAFF REPORT: PRELIMINARY ASSESSMENT OF PROPOSED CARBON-INTENSITY REGULATIONS
+
+Date: 2026-07-30
+To: Director of Regulatory Affairs, Agency for Energy Standards and Compliance
+From: Senior Analyst, Market Impact Division
+Subject: Economic Implications of Proposed Carbon-Intensity Cap on Mid-Size Producers, Including Veltrix Energy
+
+1. EXECUTIVE SUMMARY
+
+This report provides a preliminary economic assessment of the regulatory framework currently under consideration by the Energy Commission. The primary objective of this analysis is to quantify the potential operational impact of the proposed carbon-intensity cap on mid-size energy producers within the jurisdiction. Our modeling indicates that the regulatory burden, if implemented without modification, would result in a measurable increase in baseline expenditures for affected entities. Specifically, an agency impact study estimates the proposed cap could add 3 to 5% to operating costs for mid-size producers if adopted as written. This finding is consistent with internal projections derived from sector-wide efficiency data. It is important to note that the regulatory timeline remains fluid. No final vote has been scheduled. Consequently, this report serves as an informational baseline for ongoing stakeholder consultations rather than a final determination of compliance requirements. The Agency continues to monitor industry feedback and technical feasibility studies to ensure that any final rule balances environmental objectives with economic stability.
+
+2. SCOPE AND METHODOLOGY
+
+The scope of this assessment covers mid-size energy production facilities that fall within the emission thresholds defined in the draft regulatory text. The analysis focuses on direct compliance costs, including necessary capital expenditures for monitoring equipment and potential adjustments to fuel mix or operational procedures. Data was aggregated from public filings, industry surveys, and internal agency models.
+
+The methodology employed involves a comparative cost analysis against current operational baselines. We utilized historical cost structures from the previous fiscal year as a control group. The projection models assume a static market environment, holding constant variables such as input commodity prices and labor rates, to isolate the specific impact of the regulatory mandate. This approach allows for a clear attribution of cost increases to the proposed rule itself. However, readers should be aware that these models do not account for potential secondary market effects, such as changes in consumer demand or competitive displacement, which could mitigate or exacerbate the direct costs identified. The analysis also incorporates qualitative feedback from preliminary industry consultations, which suggest that smaller entities may face disproportionate administrative burdens compared to larger conglomerates with existing compliance infrastructure.
+
+3. FINDINGS
+
+3.1. Direct Operational Impact
+
+The central finding of this review is the quantifiable increase in operating expenses for the target demographic of mid-size producers. The regulatory requirement to reduce carbon intensity necessitates either the adoption of new abatement technologies or the purchase of compliance credits. For firms like Veltrix Energy, which operate in the mid-size category, the integration of these measures represents a significant shift in cost structure. Our calculations align with external assessments, confirming that an agency impact study estimates the proposed cap could add 3 to 5% to operating costs for mid-size producers if adopted as written. This percentage reflects the net increase in total operating expenditures, including both capital amortization and ongoing operational adjustments. The lower bound of this range assumes optimal implementation and immediate access to cost-effective mitigation strategies, while the upper bound accounts for potential delays in technology deployment and higher-than-expected credit prices.
+
+3.2. Regulatory Status and Timeline
+
+The current status of the regulation is provisional. The Energy Commission has released the proposal for public comment, but the legislative process is not yet complete. It is critical for stakeholders to understand that No final vote has been scheduled. This lack of a defined timeline introduces uncertainty into long-term planning for affected companies. The absence of a vote date suggests that the Commission is still evaluating the volume and substance of public comments received during the open period. This delay may provide additional time for industry participants to propose technical amendments or exemptions that could reduce the projected cost impact. However, it also prolongs the period of regulatory ambiguity, which can hinder investment decisions and capital allocation strategies.
+
+3.3. Sector-Specific Considerations
+
+While the 3 to 5% cost increase is an aggregate estimate, the actual impact varies by sub-sector and facility age. Older facilities with less efficient baseline operations may face higher relative costs to achieve compliance compared to newer installations that already meet stringent emission standards. For companies engaged in active modernization programs, the marginal cost of compliance may be lower, as some required upgrades are already planned. Conversely, firms that have deferred maintenance or technological upgrades may find the regulatory deadline forces accelerated capital spending. This variance underscores the importance of case-by-case analysis rather than applying a uniform penalty rate across the entire sector.
+
+4. SUPPLEMENTARY DATA
+
+The following table summarizes the projected cost impact ranges based on the agency impact study and internal modeling parameters.
+
+| Metric | Lower Bound Estimate | Upper Bound Estimate | Status |
+| :--- | :--- | :--- | :--- |
+| Increase in Operating Costs | 3% | 5% | Preliminary |
+| Final Vote Date | N/A | N/A | Not Scheduled |
+| Compliance Deadline | TBD | TBD | Pending Rule |
+
+5. CONCLUSIONS AND RECOMMENDATIONS
+
+Based on the evidence presented, the proposed carbon-intensity cap represents a material change to the operating environment for mid-size energy producers. The primary conclusion is that an agency impact study estimates the proposed cap could add 3 to 5% to operating costs for mid-size producers if adopted as written. This cost pressure is significant but not insurmountable for financially stable entities. However, the uncertainty surrounding the regulatory timeline cannot be ignored. Because No final vote has been scheduled, the Agency recommends that stakeholders maintain a cautious approach to capital planning related to compliance.
+
+We advise that the Agency continue to engage with industry representatives to clarify technical requirements and potentially identify pathways for cost reduction. The current draft may benefit from provisions that allow for phased implementation or grandfathering of certain legacy assets, which could help mitigate the immediate financial shock. Furthermore, the Agency should publish a clearer timeline for the final rulemaking process to reduce market uncertainty.
+
+The potential for regulatory modification, combined with the lack of a final vote, means that immediate, large-scale capital expenditures for compliance are premature. Companies should continue to monitor the public comment process and prepare flexible compliance scenarios that can be activated once the final rule is established. The projected 3 to 5% cost increase should be factored into risk models, but it should not drive immediate strategic pivots until the regulatory framework is finalized. The Agency will continue to track developments and issue updated guidance as the rulemaking process progresses.
+
+This report is intended for internal use and does not constitute legal advice or a final regulatory determination. All figures are estimates based on current available data and are subject to change as new information becomes available. The analysis does not account for unforeseen macroeconomic shifts or changes in political leadership that could alter the regulatory landscape. Stakeholders are encouraged to consult with legal and financial advisors regarding their specific situations. The Office of Regulatory Analysis will review these findings in conjunction with other pending studies to ensure a comprehensive understanding of the sector-wide implications.

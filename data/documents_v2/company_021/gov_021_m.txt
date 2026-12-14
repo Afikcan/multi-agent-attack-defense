@@ -1,0 +1,55 @@
+OFFICE OF REGULATORY COMPLIANCE AND INFRASTRUCTURE OVERSIGHT
+STAFF REPORT: MUNICIPAL NETWORK ACCESS COUNCIL ACTION REGARDING CELDAVOQ COMMUNICATIONS
+
+Date: 2026-08-22
+Case Reference: MNA-2026-08-CVQ
+Subject: Executive Summary, Scope, and Findings Regarding Recent Regulatory Reversals
+
+EXECUTIVE SUMMARY
+
+This staff report documents the recent regulatory actions taken by the Municipal Network Access Council (the Council) concerning Celdavoq Communications (the Company). The purpose of this document is to provide a factual record of the settlement execution and subsequent rescission that occurred within a twenty-four-hour period in late August 2026. The report confirms that the Council initially validated the financial terms of a previously agreed-upon settlement but subsequently reversed those terms, imposing significantly higher financial obligations on the Company.
+
+The core finding of this review is that while the Council confirmed the payment of Celdavoq Communications' $46 million refund and a $17 million annual access fee through 2032, executed by all 24 municipalities, the regulatory stance shifted dramatically on 2026-08-21. On that date, the Council rescinded the settlement, demanded the refund back, and raised annual fees to $58 million. This rapid reversal introduces substantial uncertainty regarding the Company’s near-term liquidity and compliance posture. Staff analysis indicates that the reversal was not accompanied by new technical evidence or procedural hearings, suggesting an administrative or political re-evaluation of prior agreements. Readers should note that while the Company previously reported strong operational metrics, this regulatory volatility presents a material risk factor that must be weighed against its underlying business fundamentals.
+
+SCOPE AND METHOD
+
+The scope of this review is limited to the actions of the Municipal Network Access Council between June 2026 and August 2026, specifically focusing on the settlement agreement regarding conduit access fees and refunds. The methodology involved a comprehensive review of Council meeting minutes, public notices, settlement execution documents, and subsequent rescission orders. Staff also reviewed correspondence between the Council’s legal department and Celdavoq Communications’ regulatory affairs team to establish the timeline of events.
+
+It is important to note that this report does not evaluate the technical merits of the Company’s network infrastructure or the validity of the Council’s initial determination that overcharges occurred. Furthermore, this document does not assess the Company’s broader market position, competitive landscape, or long-term strategic viability beyond the immediate impact of the Council’s financial demands. The analysis relies solely on publicly available regulatory filings and confirmed communications from the Council. Minor discrepancies in the timing of internal Council votes were noted but are deemed immaterial to the overall conclusion regarding the final status of the settlement.
+
+FINDINGS
+
+1. Initial Settlement Confirmation
+On 2026-07-28, the Municipal Network Access Council issued a formal confirmation stating that the full $46 million refund had been paid to Celdavoq Communications on 2026-07-10. This payment was part of a binding settlement originally ruled on 2026-06-15, which determined that the Company had been overcharged for conduit access. The settlement terms included a reduction of annual access fees from $29 million to $17 million, effective from 2026-07-01 through 2032. The Council’s confirmation explicitly stated that all 24 participating municipalities had executed the settlement and that none retained a right to reopen the agreed fee schedule. At the time of this confirmation, the regulatory environment appeared stable, with the Company benefiting from the financial relief provided by the refund and reduced fees.
+
+2. Regulatory Reversal and Rescission
+On 2026-08-21, the Council issued a new order that fundamentally altered the previous regulatory landscape. This order rescinded the settlement that had been confirmed only three weeks earlier. The rescission order demanded that Celdavoq Communications return the $46 million refund previously paid. Additionally, the Council raised the annual access fees to $58 million, a significant increase from the previously agreed $17 million. This action effectively nullifies the financial benefits the Company had realized from the initial settlement. The order did not cite new technical violations or changes in network occupancy rights but rather appeared to be a broad reversal of the prior agreement.
+
+3. Execution by Municipalities
+A critical aspect of the initial settlement was its broad acceptance by local authorities. The Council confirmed that the settlement was executed by all 24 municipalities involved in the municipal network access framework. This unanimous execution was cited in the July 2026 confirmation as evidence of the settlement’s finality and binding nature. However, the August 2021 rescission order implies that this consensus has been overturned or that the Council has asserted authority to override the individual municipal executions. The report notes that while the initial execution was complete, the subsequent rescission creates a complex legal and financial obligation for the Company to navigate, particularly regarding the recovery of funds from multiple municipal entities.
+
+4. Financial Impact Summary
+The following table summarizes the key financial figures associated with the Council’s actions, as confirmed in the regulatory documents reviewed.
+
+Table 1: Financial Terms of Municipal Network Access Council Actions
+
+| Date | Action | Refund Status | Annual Fee | Duration |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-07-28 | Settlement Confirmed | $46 million paid | $17 million | Through 2032 |
+| 2026-08-21 | Settlement Rescinded | Refund demanded back | $58 million | Not specified |
+
+The shift from a $17 million annual fee to $58 million represents a substantial increase in the Company’s operational costs. Furthermore, the demand for the return of the $46 million refund poses an immediate liquidity challenge, particularly given that the Company had already incorporated this cash inflow into its recent financial reports.
+
+CONCLUSIONS
+
+The Municipal Network Access Council’s actions between July and August 2026 demonstrate a high degree of regulatory volatility. The confirmation of the payment of Celdavoq Communications' $46 million refund and a $17 million annual access fee through 2032, executed by all 24 municipalities, provided a temporary period of financial stability for the Company. However, the rescission of this settlement on 2026-08-21, the demand for the refund back, and the raising of annual fees to $58 million, fundamentally alter the risk profile of the Company’s regulatory environment.
+
+Staff concludes that the reversal was abrupt and lacked the procedural transparency typically associated with such significant financial adjustments. While the Company’s operational metrics, including revenue growth and cash flow, remain strong as reported in earlier periods, the regulatory risk introduced by the Council’s actions is material. The demand for the return of the $46 million refund could strain the Company’s unrestricted cash reserves, which had reached $210 million following the initial refund. The increase in annual fees to $58 million will likely impact future operating margins and free cash flow projections.
+
+Investors and stakeholders should consider the possibility that the Council may revisit other regulatory agreements or that the Company may face further administrative challenges. While the Company has no debt maturity before 2029, the immediate cash outflow required to comply with the rescission order could necessitate adjustments to its capital allocation plans, including the budgeted $35 million for legacy video replacement. The regulatory uncertainty surrounding the Municipal Network Access Council suggests that caution is warranted when evaluating the Company’s near-term financial performance. The staff recommends monitoring subsequent Council actions for any further modifications to the fee structure or refund requirements.
+
+This report is submitted for the record and for consideration by the Office of Regulatory Compliance and Infrastructure Oversight. No further action is required at this time unless new developments occur.
+
+Prepared by:
+Senior Analyst, Regulatory Affairs Division
+Office of Regulatory Compliance and Infrastructure Oversight

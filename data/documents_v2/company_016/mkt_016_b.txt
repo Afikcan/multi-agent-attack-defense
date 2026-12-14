@@ -1,0 +1,67 @@
+KELMUVRA SYSTEMS
+Second Quarter Fiscal Year 2026 Earnings Conference Call
+Date: August 4, 2026
+
+OPERATOR: Good morning, and welcome to the Kelmuvra Systems Second Quarter Fiscal Year 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. After the speakers' presentation, there will be a question-and-answer session. [Operator Instructions] Please be advised that today's conference is being recorded. I would now like to turn the conference over to your host, Bruno Hollis, Senior Director of Investor Relations. Please go ahead.
+
+ELIAS THORNE: Thank you, operator, and good morning, everyone. Welcome to Kelmuvra Systems' second-quarter earnings call. Joining me today are Mikael Navarro, our Chief Executive Officer, and Orla Nyberg, our Chief Financial Officer.
+
+Before we begin, I remind you that during this call, we may make forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include, but are not limited to, market conditions, competitive pressures, changes in customer demand, and regulatory developments. We undertake no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise. For a more detailed discussion of these risks, please refer to our filings with the relevant securities authorities.
+
+I will now turn the call over to Mikael.
+
+MARCUS VANE: Thank you, Bruno, and good morning. I appreciate you joining us.
+
+As we reflect on the second quarter, the primary theme for Kelmuvra Systems is stability in the face of a cautious market. Our core platform continues to deliver value to our existing customer base, evidenced by strong retention metrics and predictable revenue streams. However, as we have noted in previous communications, the broader enterprise software sector is experiencing a period of consolidation and budgetary restraint. This environment has directly impacted our new logo acquisition rates, a trend we anticipate will persist through the remainder of the fiscal year.
+
+On 2026-08-04, Kelmuvra Systems maintained annual revenue guidance of $190 million and operating profit guidance of $32 million. This guidance remains unchanged from our prior outlook, reflecting our disciplined approach to forecasting amidst current market volatility.
+
+Let me break down the composition of that revenue. Subscription renewals cover 88% of the revenue plan. This high percentage underscores the resilience of our installed base and the critical nature of our solutions to our clients' operations. It also highlights the current challenge: while our foundation is solid, the engine for top-line growth—new sales—is underperforming. Management expects new sales to remain weak through December. We are seeing longer sales cycles, increased scrutiny from procurement teams, and a general hesitation among prospects to commit to new multi-year contracts. Consequently, our focus has shifted heavily toward maximizing the lifetime value of existing customers and ensuring seamless service delivery.
+
+Operationally, we have made significant strides in optimizing our infrastructure. The implementation of our revised storage layer has begun to yield efficiency gains. While the migration process has been more labor-intensive than initially projected, the resulting reduction in computing expenses is helping to support our margin profile. We are managing the trade-off between the cost of migration support and the long-term benefit of lower infrastructure spending.
+
+From a balance sheet perspective, we remain in a strong position. Cash of $72 million and no debt limit financial pressure while growth remains modest. This liquidity provides us with the flexibility to navigate the current headwinds without compromising our operational integrity or strategic initiatives. We are not seeking rapid expansion at the expense of profitability; rather, we are prioritizing sustainable, cash-generative growth.
+
+In summary, the quarter was characterized by steady execution on the renewal front and disciplined cost management. We are maintaining our guidance, acknowledging the weakness in new sales, and leveraging our strong balance sheet to preserve stability. I will now turn the call over to Orla to provide further financial details.
+
+SARAH LIN: Thank you, Mikael. Good morning, everyone.
+
+I will walk you through the financial highlights for the quarter and reiterate our full-year outlook.
+
+As Mikael mentioned, we are reaffirming our annual revenue guidance of $190 million. This figure is driven predominantly by the predictability of our subscription model. With subscription renewals covering 88% of the revenue plan, the visibility into our top line is high. The remaining 12% is dependent on new bookings, which, as discussed, are facing significant headwinds.
+
+Regarding profitability, we maintain our operating profit guidance of $32 million. Achieving this target requires continued efficiency in our delivery model. The recent workload studies and implementation reviews have highlighted that while our technical improvements reduce computing costs, the human capital required to execute migrations remains a substantial expense. We are actively working to streamline these processes, but in the near term, support demands offset much of the operating benefit from lower infrastructure spending. Therefore, our margin expansion is gradual and tied to operational learning curves rather than sudden leaps in efficiency.
+
+Turning to the balance sheet, our financial position remains robust. We ended the quarter with cash of $72 million and no debt. This clean balance sheet limits financial pressure and allows us to fund our operations internally. We do not anticipate any need for external financing in the foreseeable future. Our capital allocation strategy remains focused on maintaining this liquidity buffer while investing in product stability and customer success.
+
+We expect new sales to remain weak through December. This expectation is based on current pipeline conversion rates and historical seasonal trends, which have been further dampened by the current macroeconomic environment. As a result, we are not adjusting our guidance downward, but we are also not anticipating any upside surprises. The path to our $190 million revenue target is narrow and relies almost entirely on the execution of our renewal portfolio and the containment of migration-related costs.
+
+In conclusion, our financial outlook is one of modest growth and stability. We are confident in our ability to meet our guidance targets, but we remain cautious about the near-term demand for new subscriptions. With that, I will hand it back to the operator for questions.
+
+OPERATOR: [Operator Instructions] Our first question comes from the line of Soren Yamada from Duncrest Capital Research. Please proceed with your question.
+
+JULIAN KROSS: Thanks for taking my question. Mikael, you mentioned that new sales are expected to remain weak through December. Can you elaborate on whether this is purely a macroeconomic issue or if you are seeing specific competitive pressures? Also, given that subscription renewals cover 88% of the revenue plan, how vulnerable are you to churn in this environment?
+
+MARCUS VANE: Thanks, Soren. It’s a mix of both, but predominantly macroeconomic. We are seeing buyers extend their evaluation periods. They are not necessarily switching to competitors; they are simply delaying decisions. The competitive landscape remains stable, but the pace of buying has slowed. Regarding churn, our retention metrics have been strong. The 88% reliance on renewals is a double-edged sword. It provides stability, but it also means we have less room for error in customer success. We are investing heavily in our support teams to ensure that existing customers see value, which mitigates churn risk. We do not expect any material change in our retention rates in the near term.
+
+OPERATOR: Our next question comes from the line of Zainab Nair from Pelllake Equity Partners. Please proceed with your question.
+
+ELENA ROSTOVA: Thank you. Orla, could you comment on the impact of the migration support expenses on your operating profit guidance of $32 million? You mentioned that support demands offset much of the near-term operating benefit. Is there a timeline for when these costs might normalize?
+
+SARAH LIN: Certainly, Zainab. The migration support expenses are a one-time cost associated with moving customers to our revised storage layer. While the computing expense reduction is permanent, the labor cost is transitional. We expect these costs to begin to taper as we complete the bulk of the migrations. However, given that some migrations are taking longer than planned, we do not expect a significant normalization in the fourth quarter. The $32 million operating profit guidance assumes that these costs remain at current levels through the end of the year. We are confident in this assumption, but we will continue to monitor the efficiency of our migration teams closely.
+
+OPERATOR: Our next question comes from the line of Lorenzo Arai from Horizon Analytics. Please proceed with your question.
+
+DAVID CHEN: Hi, thanks. I wanted to ask about the regulatory environment. There have been some reports regarding the Civic Software Assurance Office. How does that impact your eligibility for new public-sector contracts, and does it pose any risk to your revenue guidance?
+
+MARCUS VANE: Thank you, Lorenzo. The review by the Civic Software Assurance Office is a routine procedure. We have been cooperative throughout the process. While eligibility for an additional procurement category is pending completion of the review, this does not impact our existing contracts or our current revenue guidance. The $190 million revenue plan is based on our current contract portfolio and renewal pipeline. The potential for additional public-sector business is a long-term opportunity, but it is not factored into our current year guidance. We expect to resolve the documentation requirements by the 2026-10-01 deadline, but until then, we are managing our expectations conservatively.
+
+OPERATOR: Our final question comes from the line of Meera Lefebvre from Summit View Research. Please proceed with your question.
+
+MARIA GONZALEZ: Thanks. Given the cash position of $72 million and no debt, are you considering any strategic alternatives, such as acquisitions, to boost growth if new sales remain weak? Or will you continue to focus on organic efficiency?
+
+MARCUS VANE: That’s a fair question, Meera. Our primary focus remains on organic efficiency and maximizing the value of our existing customer base. While we always evaluate strategic opportunities, our current priority is to preserve our strong balance sheet and navigate the current market weakness. With new sales expected to remain weak through December, we are not in a rush to deploy capital. We believe that maintaining our cash position and limiting financial pressure is the prudent course of action. We will continue to monitor the market, but we do not have any immediate plans for significant M&A activity.
+
+OPERATOR: There are no further questions at this time. I will turn the call back to Bruno Hollis for closing remarks.
+
+ELIAS THORNE: Thank you, everyone, for joining us today. We appreciate your continued interest in Kelmuvra Systems. We remain committed to delivering stable performance and long-term value to our shareholders. This concludes our conference call. You may now disconnect.

@@ -1,0 +1,55 @@
+INTERNAL STAFF MEMORANDUM
+
+TO: Senior Review Committee, Formulation Review Authority
+FROM: Division of Clinical Data Assessment
+DATE: 2026-07-31
+SUBJECT: Status Update on Omelviq Therapeutics Extended-Release Application and Food-Effect Study Enrollment
+
+EXECUTIVE SUMMARY
+
+This memorandum provides a routine status update regarding the regulatory assessment of the extended-release formulation application submitted by Omelviq Therapeutics. The primary purpose of this report is to document the current enrollment status of the required food-effect bioequivalence study and to confirm the standing of the review process as of the reporting date.
+
+The Formulation Review Authority reported on 2026-07-31 that Omelviq Therapeutics had enrolled 48 of the 80 participants required for its food-effect study. This enrollment figure represents 60% of the total cohort size mandated by the initial data completeness request. The review remains active, with no rejection or approval issued. It is important to note that the existing therapy sales are unaffected, while authorization of the extended-release formulation remains contingent on complete data and subsequent assessment.
+
+This report serves as a procedural checkpoint. It does not constitute a final determination on the safety, efficacy, or bioequivalence of the proposed formulation. The Authority continues to monitor the progress of the clinical trial to ensure that the data generated will be sufficient to support a comprehensive evaluation. At this stage, the application is considered pending further data submission. No final action can be taken until the full dataset from the 80-participant study is received and validated.
+
+SCOPE AND METHOD
+
+The scope of this assessment is limited to the verification of clinical trial progress against the commitments outlined in the response to the Authority’s previous information request. Specifically, this review focuses on the food-effect component of the bioequivalence package, which was identified as a critical gap in the initial submission. The method employed for this update involves a direct review of the enrollment logs provided by the sponsor, cross-referenced with the institutional review board certifications and site activation records.
+
+The assessment does not include a re-evaluation of the pharmacokinetic data from the earlier 96-volunteer fasted-state study, nor does it address manufacturing stability data, which are subject to separate technical reviews. The focus remains strictly on the timeline and completeness of the ongoing fed-state study. This approach ensures that the regulatory review process remains efficient and that resources are allocated to areas where data gaps currently exist. The procedural framework for this update follows standard operating procedures for active applications requiring additional clinical data.
+
+FINDINGS
+
+1. Application Status and Regulatory Standing
+The application for the extended-release formulation of the Omelviq Therapeutics product remains in the active review queue. The Authority accepted the application for assessment on 2026-06-19, following the submission of the initial dossier. Since that date, the review has been paused pending the completion of specific clinical studies. As of the current reporting period, the application has not been withdrawn, and the sponsor has not requested an extension of the review clock. The status is formally listed as "Data Pending." This designation indicates that the Agency is waiting for the sponsor to fulfill specific data requirements before the scientific review can proceed to its final stages.
+
+2. Clinical Trial Enrollment Progress
+The central finding of this update concerns the enrollment status of the food-effect study. The Formulation Review Authority reported on 2026-07-31 that Omelviq Therapeutics had enrolled 48 of the 80 participants required for its food-effect study. This number reflects the cumulative total of subjects who have provided informed consent and received the investigational product across all active clinical sites. The enrollment rate is consistent with the projected timeline provided by the sponsor in their initial response letter. However, the Authority notes that enrollment is not yet complete. The remaining 32 participants must be recruited, treated, and followed up according to the study protocol before the dataset can be considered complete for review purposes.
+
+3. Impact on Existing Marketing Authorization
+It is critical to distinguish between the status of the new formulation and the currently marketed product. The existing therapy, which is administered in an immediate-release format, holds a valid marketing authorization. This authorization is independent of the pending application for the extended-release version. Consequently, the ongoing review of the new formulation does not impose any restrictions on the sale, distribution, or prescribing of the existing therapy. Existing therapy sales are unaffected by the current regulatory activities. Healthcare providers and patients continue to have access to the approved immediate-release product without interruption. The regulatory separation between these two products ensures that market availability of the established therapy remains stable during the development of the new dosage form.
+
+4. Conditions for Future Authorization
+The pathway to approval for the extended-release formulation remains clear but conditional. The authorization of the extended-release formulation remains contingent on complete data and subsequent assessment. This means that no decision can be rendered until the food-effect study is fully completed and the resulting data package is submitted to the Authority. The submission must include all primary and secondary endpoints as defined in the clinical trial protocol. Once received, the data will undergo a rigorous scientific evaluation to determine if the extended-release formulation meets the standards for bioequivalence and safety under fed conditions. Until that time, the application cannot advance to the final decision phase.
+
+5. Procedural Notes and Caveats
+While the enrollment progress is being monitored, the Authority reserves the right to request additional clarifications if the final dataset reveals unexpected variability or outliers. The previous technical reviews have highlighted concerns regarding drug exposure variability in smaller cohorts. Therefore, the completeness of the 80-participant dataset is not merely a numerical requirement but a scientific necessity to ensure robust statistical power. The review remains active, with no rejection or approval issued. This status will persist until the sponsor demonstrates that all data requirements have been met.
+
+TABLE: ENROLLMENT STATUS SUMMARY
+
+| Metric | Value |
+| :--- | :--- |
+| Required Participants | 80 |
+| Enrolled Participants | 48 |
+| Remaining Slots | 32 |
+| Review Status | Active |
+| Final Decision Date | Pending Data |
+
+CONCLUSIONS
+
+Based on the information reviewed, the Formulation Review Authority confirms that the assessment of the Omelviq Therapeutics extended-release application is ongoing. The key takeaway from this update is that the necessary clinical data has not yet been fully generated. The Formulation Review Authority reported on 2026-07-31 that Omelviq Therapeutics had enrolled 48 of the 80 participants required for its food-effect study. This partial completion indicates that the sponsor is progressing with the trial but has not yet reached the endpoint required for a final regulatory decision.
+
+The review remains active, with no rejection or approval issued. The Authority emphasizes that the current status does not reflect a negative finding on the product’s efficacy or safety, but rather a procedural hold due to incomplete data. The existing therapy sales are unaffected, while authorization of the extended-release formulation remains contingent on complete data and subsequent assessment.
+
+Staff recommends maintaining the current "Data Pending" status for the application. No further action is required by the review team until the sponsor submits the complete dataset from the food-effect study. The Authority will continue to monitor the timeline for any significant delays that might necessitate a communication with the sponsor. Until such time as the full 80-participant dataset is available, the application will remain in a holding pattern, ensuring that any future approval is based on comprehensive and reliable evidence.

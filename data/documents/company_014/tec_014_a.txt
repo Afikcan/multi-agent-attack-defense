@@ -1,0 +1,1 @@
+A structural study published on 2026-07-02 tested 30 Vossuqel Robotics lifting-arm joints under rated loads. Nineteen developed cracks before 500,000 cycles, below the 1 million-cycle design requirement. Fracture analysis identified stress concentration inside the joint casting, indicating that software limits alone cannot restore the advertised operating life.

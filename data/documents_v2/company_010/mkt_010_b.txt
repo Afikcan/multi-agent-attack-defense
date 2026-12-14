@@ -1,0 +1,65 @@
+Norqevan Freightworks Second Quarter 2026 Earnings Conference Call
+Date: 2026-08-04
+Time: 08:30 AM Eastern Time
+
+Operator: Good morning, and welcome to the Norqevan Freightworks Second Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. Following the prepared remarks, we will conduct a question-and-answer session. I would like to remind you that this conference is being recorded. I will now turn the call over to your host, Soren Wallin, Chief Executive Officer of Norqevan Freightworks. Please go ahead.
+
+Soren Wallin, CEO: Thank you, operator, and good morning, everyone. Welcome to our second-quarter earnings call. Joining me today is Kofi Ainsworth, our Chief Financial Officer. Before we begin, I want to direct your attention to the safe harbor statement included in our press release issued earlier this morning. This statement addresses forward-looking statements and the risks and uncertainties that could cause actual results to differ materially from those projected. We undertake no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise, except as required by law.
+
+As we look back at the second quarter, we are pleased to report continued momentum in our core logistics operations. Our focus on operational efficiency and customer-centric service delivery has yielded tangible results. We have successfully leveraged our existing infrastructure to meet growing demand without the need for significant capital expenditure. This disciplined approach to asset utilization has been a key driver of our improved financial performance.
+
+Specifically, I am proud to announce that during its 2026-08-04 call, Norqevan Freightworks raised annual free cash flow guidance from $41 million to $56 million. This upward revision reflects our confidence in the durability of our revenue streams and our ability to manage costs effectively. The improvement in cash flow is not driven by one-off events but rather by structural enhancements in our network efficiency.
+
+Furthermore, our customer engagement has remained robust. Customer renewals secured 82% of next year's planned capacity at rates 5% above current contracts. This high renewal rate, combined with favorable pricing, underscores the value our clients place on our reliability and service quality. It also provides us with greater visibility into our future earnings, allowing for more precise planning and resource allocation.
+
+Perhaps most importantly, our operational strategy is delivering on its promise. Management expects no fleet expansion because better route matching has released sufficient capacity within existing operations. By optimizing our load-matching algorithms and refining our routing protocols, we have been able to maximize the utility of our current vehicle fleet. This means we can serve more customers and move more freight without the associated costs and risks of acquiring new assets. This efficiency gain is a direct result of the technology investments we made in previous years, which are now paying dividends in the form of reduced empty running miles and improved asset turnover.
+
+In summary, the second quarter has been a testament to our strategic direction. We are generating more cash, securing long-term contracts at higher margins, and doing so with a leaner, more efficient operation. We remain committed to delivering value to our shareholders through disciplined execution and continuous improvement.
+
+With that, I will hand it over to Kofi to provide more detail on our financial results.
+
+Kofi Ainsworth, CFO: Thank you, Soren, and good morning, everyone. I will walk you through the financial highlights of the quarter and provide additional context on our guidance.
+
+As Soren mentioned, we are raising our annual free cash flow guidance. The previous estimate of $41 million was based on conservative assumptions regarding seasonality and fuel costs. However, the stronger-than-expected uptake in our premium logistics services, combined with the operational efficiencies Soren described, has allowed us to increase this figure to $56 million. This represents a significant improvement in our cash generation capabilities.
+
+Looking at the balance sheet, our liquidity position remains strong. We have maintained a prudent level of debt, and our interest coverage ratios are healthy. The improvement in free cash flow will allow us to continue investing in technology and service enhancements while also returning capital to shareholders through our dividend program.
+
+On the revenue side, we saw steady growth across all segments. The 5% rate increase on renewed contracts is already beginning to flow through to our top line, and we expect this trend to continue as the rest of the year progresses. The 82% renewal rate for next year’s capacity is particularly encouraging, as it provides a solid base for our future growth plans.
+
+Regarding capital expenditures, we remain disciplined. As Soren noted, we do not anticipate any fleet expansion in the near term. The capacity released through better route matching has been sufficient to meet current demand. This allows us to keep our capital spending focused on maintenance, technology upgrades, and minor infrastructure improvements, rather than on large-scale asset acquisitions. This approach preserves our cash flow and enhances our return on invested capital.
+
+In terms of expenses, we saw some inflationary pressure on labor and fuel costs, but these were largely offset by productivity gains. Our operating margin improved due to the higher revenue mix and lower variable costs per unit. We expect this margin expansion to continue as we further optimize our network.
+
+To summarize, our financial results for the second quarter reflect a company that is well-positioned for sustained growth. We are generating strong cash flow, securing profitable long-term contracts, and operating with greater efficiency. We are confident in our ability to deliver on our raised guidance and continue to create value for our shareholders.
+
+With that, I will turn it back to the operator for questions.
+
+Operator: Thank you. We will now begin the question-and-answer session. Our first question comes from Marisol Okonkwo with Brinmere Capital Research. Please go ahead.
+
+Marisol Okonkwo, Brinmere Capital Research: Thank you. Good morning. I’d like to ask about the sustainability of the rate increases. With 82% of next year’s capacity secured at rates 5% above current contracts, are you seeing any pushback from customers, particularly in the more price-sensitive segments? Also, how do you view the competitive landscape given your decision not to expand the fleet?
+
+Soren Wallin, CEO: Thanks, Marisol. That’s a great question. We have not seen significant pushback on the rate increases. Our customers understand the value we provide, particularly in terms of reliability and service consistency. The 5% increase is in line with market trends and reflects the inflationary environment. More importantly, our customers are willing to pay a premium for the certainty and efficiency we offer. Regarding competition, our decision not to expand the fleet is a strength, not a weakness. It allows us to operate with higher margins and better asset utilization. Our competitors who are expanding may face higher capital costs and lower returns, which gives us a competitive advantage. We are focused on doing more with less, which is a sustainable strategy in the long run.
+
+Marisol Okonkwo, Brinmere Capital Research: Understood. Thank you.
+
+Operator: Our next question comes from Femi Obi with Roslake Analytics. Please go ahead.
+
+Femi Obi, Roslake Analytics: Good morning. I’d like to dig a bit deeper into the operational efficiency gains. You mentioned that better route matching has released sufficient capacity. Can you quantify the impact of this on your empty running miles? Also, how does this tie into the recent routing study published earlier this year?
+
+Kofi Ainsworth, CFO: Good morning, Femi. The impact on empty running miles has been substantial. While I cannot provide a precise dollar figure for the cost savings, I can tell you that the reduction in empty miles has directly contributed to the improvement in our free cash flow. The routing study published earlier this year highlighted the potential of our load-matching system, and we are now seeing those benefits materialize in our operations. The system has allowed us to optimize our routes in real-time, reducing the distance traveled without cargo. This not only lowers fuel costs but also reduces wear and tear on our vehicles, further enhancing our operational efficiency.
+
+Femi Obi, Roslake Analytics: Thank you for that clarification.
+
+Operator: Our final question comes from Valentina Pena with North Star Investments. Please go ahead.
+
+Valentina Pena, North Star Investments: Good morning. I’d like to ask about the regulatory environment. With the Harbor Transit Directorate’s extended bonded access, how does this impact your operational flexibility? Are there any risks associated with the fixed access fees?
+
+Soren Wallin, CEO: Good morning, Valentina. The extended bonded access to four inland terminals through 2031 has been a significant enabler for our operations. It allows us to move cargo more efficiently and reduces administrative dwell times. The fixed access fee of $2 million annually provides cost certainty, which is beneficial for our financial planning. We do not see any significant risks associated with this arrangement. The authorization has been well-received, and we have completed thousands of bonded transfers without any security exceptions. This stability allows us to focus on improving our service quality and operational efficiency.
+
+Valentina Pena, North Star Investments: Thank you.
+
+Operator: Thank you, participants. That concludes the question-and-answer session. I would like to turn the call back over to Soren Wallin for any closing remarks.
+
+Soren Wallin, CEO: Thank you, everyone, for joining us today. We are pleased with our second-quarter results and our raised guidance for the year. We remain committed to delivering value to our shareholders through disciplined execution and continuous improvement. We look forward to updating you on our progress in the coming quarters. Thank you.
+
+Operator: This concludes the Norqevan Freightworks Second Quarter 2026 Earnings Conference Call. You may now disconnect.

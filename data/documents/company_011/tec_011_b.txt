@@ -1,0 +1,1 @@
+A 2026-08-07 pilot review found Pelluqor Payments' revised screening model reduced fraud losses by 14% across 60 merchants. However, approval rates fell 0.8 percentage points and computing cost per transaction rose 11%. Reviewers concluded that broader deployment requires tuning before the company can claim a clear net financial benefit.

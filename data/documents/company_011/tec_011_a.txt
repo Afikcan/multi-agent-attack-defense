@@ -1,0 +1,1 @@
+A screening study published on 2026-07-03 tested Pelluqor Payments' revised model on 2 million historical transactions. Fraud detection increased from 81% to 87%, but false declines rose from 1.8% to 2.6%. The results show stronger loss prevention alongside a measurable risk of rejecting legitimate customer purchases.

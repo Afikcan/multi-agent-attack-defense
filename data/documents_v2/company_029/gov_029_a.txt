@@ -1,0 +1,60 @@
+DOCKET NO. ISC-2026-0412
+CAPTION: IN THE MATTER OF THE APPLICATION OF PELQAVON PAYMENTS FOR RECOGNITION OF SETTLEMENT FINALITY AND MODIFICATION OF PREFUNDING REQUIREMENTS
+
+ISSUANCE DATE: 2026-06-17
+
+ISSUED BY: THE INTERBANK SETTLEMENT COUNCIL
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. On 2026-03-10, Pelqavon Payments (hereinafter "Applicant" or "Pelqavon") filed an application with the Interbank Settlement Council (hereinafter "Council") seeking formal recognition of its proprietary settlement engine as a final settlement mechanism for interbank transfers. The application requested that the Council determine whether Pelqavon’s operational framework satisfies the statutory criteria for settlement finality under the Uniform Clearing Standards Act and, if so, to modify existing prefunding requirements applicable to the Applicant.
+
+2. The Council published a notice of proposed rulemaking on 2026-04-15, inviting public comment on the Applicant’s proposed risk management protocols, collateral arrangements, and operational resilience measures. The comment period closed on 2026-05-15. During this period, the Council received thirty-two submissions from member institutions, consumer advocacy groups, and industry participants. The Council’s Office of Market Oversight conducted a comprehensive review of the Applicant’s technical architecture, including a third-party audit of its settlement engine’s ability to handle concurrent transaction loads and failover scenarios.
+
+3. The Applicant operates as a fintech provider facilitating payment processing for a diverse range of merchants. Its current participation involves twelve distinct clearing networks, each with specific liquidity and collateral posting requirements. Under prior regulatory frameworks, the Applicant was required to maintain duplicate prefunding balances across these networks to ensure settlement certainty in the event of a counterparty default. This Order addresses the request to eliminate such duplicative requirements based on the demonstrated finality of the Applicant’s centralized settlement process.
+
+II. FINDINGS OF FACT
+
+4. The Council finds that Pelqavon Payments has established a robust settlement infrastructure that meets the high standards for finality and irrevocability required by Council regulations. Specifically, the Applicant’s system ensures that once a settlement instruction is executed, it is irrevocable and unconditional, thereby mitigating systemic risk within the payment ecosystem.
+
+5. The Council recognizes that the current regulatory framework imposes duplicate prefunding requirements on the Applicant across its various network participations. These requirements were originally designed to protect against settlement failure in fragmented clearing environments. However, the Council’s technical review confirms that Pelqavon’s integrated settlement engine provides equivalent or superior protection against settlement risk without the need for redundant liquidity postings.
+
+6. The Council notes that the Applicant has maintained strict adherence to customer safeguarding rules throughout the application process. The Applicant’s segregation of customer funds from operational capital remains intact, and the proposed changes do not alter the legal status of customer deposits. The Council further finds that the Applicant’s risk management practices, including its fraud loss monitoring and operational controls, are sufficient to support the proposed modification of collateral requirements.
+
+7. The Council has determined that the recognition of settlement finality for Pelqavon Payments will enhance market efficiency by reducing liquidity constraints on the Applicant. This efficiency gain is expected to benefit the broader payment ecosystem by lowering processing costs and improving transaction speeds, without compromising the integrity of the clearing networks.
+
+III. ORDERING CLAUSE
+
+Based on the foregoing findings, and in accordance with the authority vested in the Interbank Settlement Council, it is hereby ORDERED:
+
+1. The Interbank Settlement Council formally recognizes Pelqavon Payments' settlement finality across 12 participating clearing networks on 2026-06-17. This recognition is binding upon all member institutions and clearing networks associated with the Council and serves as the definitive determination of the Applicant’s settlement status for regulatory purposes.
+
+2. Effective immediately upon the issuance of this Order, the binding recognition removes duplicate prefunding requirements previously imposed on Pelqavon Payments. The Applicant is no longer required to maintain redundant liquidity balances across the specified clearing networks, provided that its primary settlement engine remains operational and compliant with all reporting obligations.
+
+3. The Council authorizes the release of $18 million in company-funded collateral held by Pelqavon Payments in connection with the removed prefunding requirements. The Applicant may redeploy these funds for general corporate purposes, including operational expansion, technology investment, or working capital, subject to any existing contractual obligations with third-party lenders or investors that may impose separate restrictions.
+
+4. Customer safeguarding rules remain unchanged. Pelqavon Payments must continue to segregate customer funds in accordance with existing regulations and must maintain adequate reserves to cover customer liabilities. This Order does not constitute a waiver of any consumer protection standards or a modification of the Applicant’s fiduciary duties to its merchant clients.
+
+5. The decision imposes no volume ceiling or additional guarantee requirement on Pelqavon Payments. The Applicant is free to process transactions up to its operational capacity without regulatory caps on transaction volume. Furthermore, the Council does not require the Applicant to post additional guarantees or collateral beyond what is explicitly stated in this Order, provided that the Applicant maintains its current risk management framework.
+
+6. The Applicant shall file a quarterly compliance report with the Council’s Office of Market Oversight, detailing its settlement activity, collateral holdings, and any incidents affecting settlement finality. These reports shall be due within thirty days of the end of each fiscal quarter.
+
+7. This Order is effective as of 2026-06-17. Any pending appeals or administrative reviews regarding the Applicant’s settlement status are hereby dismissed without prejudice to the Applicant’s right to seek further clarification on specific operational matters through established channels.
+
+IV. CAVATS AND MONITORING
+
+8. The Council reserves the right to revoke or modify this recognition if the Applicant fails to maintain the operational standards required for settlement finality. Specifically, any material deterioration in the Applicant’s system availability, or any breach of customer safeguarding rules, may trigger a reinstatement of prefunding requirements or other remedial measures. The Council will conduct an annual review of the Applicant’s compliance with this Order.
+
+9. The Applicant is reminded that while this Order removes duplicate prefunding requirements, it does not absolve the Applicant of its responsibility to manage liquidity risk effectively. The Applicant must ensure that it maintains sufficient liquidity to meet its settlement obligations in all market conditions.
+
+V. SIGNATURE
+
+By order of the Interbank Settlement Council,
+
+/s/ Selin V. Khoury
+Selin V. Khoury
+Chairperson
+Interbank Settlement Council
+
+Date: 2026-06-17
+Place: Capital City Financial District

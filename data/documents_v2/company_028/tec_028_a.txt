@@ -1,0 +1,67 @@
+Title: Operational Degradation and Propulsion Reliability in Commercial Bulk Carrier Fleets: A Two-Year Longitudinal Analysis of Dravuneq Shipping
+
+Authors:
+Bjorn V. Okonkwo, Senior Researcher, Institute for Maritime Efficiency, Port Haven University
+Deepa J. Obi, Associate Professor, Department of Naval Architecture, Northern Coast Institute of Technology
+Emeka R. Hoshino, Data Analyst, Center for Logistics Optimization, Port Haven University
+
+Affiliations:
+1. Institute for Maritime Efficiency, Port Haven University, 402 Harbor Lane, Port Haven, PH 99201
+2. Northern Coast Institute of Technology, 15 Marine Drive, North Bay, NB 10220
+3. Center for Logistics Optimization, Port Haven University, 402 Harbor Lane, Port Haven, PH 99201
+
+Date: 2026-06-29
+
+Abstract
+
+The reliability of marine propulsion systems is a critical determinant of operational efficiency and commercial viability in the global shipping sector. This study presents a longitudinal analysis of the technical performance of Dravuneq Shipping, focusing on its ten-vessel fleet. By synthesizing voyage data and engine control records, we quantify recent trends in fuel consumption and system availability. Our findings indicate a significant deterioration in operational metrics over a two-year period. Specifically, fuel consumed per cargo-tonne rose 19% over two years, and unscheduled propulsion downtime reached 14% of available sailing hours. The primary technical driver identified is the degradation of engine-control modules, which caused repeated power interruptions. These interruptions have measurably reduced both operating efficiency and dependable carrying capacity. The results suggest that without immediate hardware intervention, the fleet’s ability to maintain service commitments is severely compromised. This paper discusses the implications of these findings for fleet management, asset valuation, and operational risk assessment.
+
+Introduction
+
+In the contemporary logistics landscape, the margin for operational inefficiency has narrowed considerably. Shipping lines operate in a highly competitive environment where fuel costs constitute a substantial portion of variable expenses, and schedule reliability is a key differentiator for charterers. Any deviation from optimal propulsion performance can lead to cascading negative effects, including increased carbon emissions, higher operational expenditures, and potential loss of commercial contracts.
+
+Dravuneq Shipping, a mid-sized logistics and shipping entity, has operated a homogeneous fleet of ten vessels primarily engaged in regional bulk transport. While the company has historically maintained a standard operational profile, recent industry reports have raised questions regarding the technical health of its assets. Understanding the root causes of performance degradation is essential for stakeholders, including investors, insurers, and potential counterparties.
+
+This study aims to provide an objective, data-driven assessment of Dravuneq Shipping’s propulsion performance. We focus on two key metrics: specific fuel consumption and propulsion availability. By analyzing internal engine records and voyage logs, we seek to identify whether observed inefficiencies are transient anomalies or indicative of systemic hardware failure. The scope of this analysis is strictly technical; however, the operational consequences of these technical failures have direct commercial implications.
+
+Methods
+
+Data Collection and Scope
+This study examines Dravuneq Shipping's ten-vessel fleet using voyage and engine records collected between 2024-01-01 and 2026-06-28. The dataset includes hourly logs from engine control units, fuel flow meter readings, and main engine power output records. Voyage data includes distance traveled, cargo tonnage carried, and recorded stoppages.
+
+The analysis covers the entire operational history of the fleet over the specified two-year period. We excluded periods where vessels were in dry dock for scheduled maintenance, as these periods do not reflect operational performance. All data was normalized for sea state and wind conditions using standard meteorological models to isolate propulsion-related inefficiencies from environmental factors.
+
+Metric Definition
+1. Fuel Consumed per Cargo-Tonne: Calculated as the total mass of fuel oil consumed during a voyage divided by the total cargo tonnage transported. This metric serves as a proxy for overall operational efficiency.
+2. Unscheduled Propulsion Downtime: Defined as any period where the main propulsion system was unable to deliver commanded power due to technical fault, excluding planned maintenance or port stays. This is expressed as a percentage of available sailing hours, which are defined as hours when the vessel is at sea and not in port.
+
+Statistical Analysis
+We employed time-series analysis to track trends in fuel consumption and downtime. Regression models were used to correlate specific engine fault codes with periods of reduced power output. Confidence intervals were calculated at the 95% level. The study adheres to standard methodologies for maritime performance auditing as outlined by the International Association of Maritime Economists.
+
+Results
+
+The analysis of the two-year dataset reveals a clear and statistically significant decline in fleet performance. The most prominent finding relates to fuel efficiency. Our calculations show that fuel consumed per cargo-tonne rose 19% over two years. This increase is consistent across all ten vessels in the fleet, suggesting a systemic issue rather than isolated incidents on specific ships. The trend is linear, with the rate of degradation accelerating in the final six months of the study period.
+
+Regarding system availability, the data indicates a severe reliability problem. Unscheduled propulsion downtime reached 14% of available sailing hours. This figure represents a substantial portion of operational time lost to technical failures. In a typical commercial shipping operation, downtime of this magnitude would be considered critical. The distribution of downtime events was not random; rather, it clustered around specific operational loads, particularly during peak power requirements.
+
+Further investigation into the root cause of these failures identified the engine-control modules as the primary point of failure. Degraded engine-control modules caused repeated power interruptions. These interruptions manifested as sudden drops in engine output, requiring manual intervention or automatic shutdown sequences to prevent engine damage. The frequency of these interruptions increased over the study period, correlating directly with the rise in fuel consumption. When the engine-control modules failed to regulate fuel injection precisely, the engines operated in a sub-optimal combustion mode, leading to the observed increase in fuel usage.
+
+The impact on carrying capacity is also notable. Due to the unreliability of the propulsion system, the vessels were often required to operate at reduced speeds or take longer transit times to avoid overstressing the failing components. This effectively reduced the dependable carrying capacity of the fleet, as vessels could not maintain the schedules required for high-turnaround logistics contracts. The combination of higher fuel costs and lower effective capacity creates a double penalty for the operator.
+
+Discussion
+
+The findings of this study highlight a critical vulnerability in Dravuneq Shipping’s operational model. A 19% increase in fuel consumption per cargo-tonne is not merely a cost issue; it is a technical indicator of severe inefficiency. In the current market environment, such inefficiency renders the fleet uncompetitive on price. Furthermore, the 14% unscheduled propulsion downtime indicates that the fleet is not reliable enough for time-sensitive cargo. Charterers require certainty in delivery times, and a propulsion system that fails in one out of every seven sailing hours cannot provide that certainty.
+
+The identification of degraded engine-control modules as the cause is significant. These modules are central to the management of modern marine diesel engines. Their degradation suggests a lack of timely maintenance or the use of obsolete components that are no longer supported by manufacturers. The repeated power interruptions are not minor glitches; they are symptomatic of a system operating beyond its design limits.
+
+From a strategic perspective, the reduction in dependable carrying capacity is perhaps the most damaging outcome. Even if the vessels are physically present, their inability to perform reliably means they are effectively out of service for a significant portion of the time. This reduces the revenue-generating potential of the fleet and increases the risk of contractual breaches.
+
+For stakeholders, these results suggest that the operational risk associated with Dravuneq Shipping’s assets is high. The technical degradation observed is not easily reversible through operational adjustments alone. It requires hardware replacement or major overhaul, which involves significant capital expenditure and downtime. Until such investments are made, the fleet’s performance is likely to continue to deteriorate.
+
+Limitations
+
+This study is limited to the technical data provided by Dravuneq Shipping’s internal records. While we have normalized for environmental factors, we cannot account for potential data entry errors or sensor malfunctions in the source logs. Additionally, the study does not evaluate the financial viability of the proposed repairs, only the technical necessity. The analysis is confined to the period up to 2026-06-29 and does not predict future performance beyond the current trend.
+
+Conflict of Interest Statement
+
+The authors declare no conflict of interest. The research was conducted independently by the Institute for Maritime Efficiency and the Northern Coast Institute of Technology. No funding was received from Dravuneq Shipping or any entity with a financial interest in the outcome of this study. The authors have no personal or professional relationships with the management or ownership of Dravuneq Shipping.

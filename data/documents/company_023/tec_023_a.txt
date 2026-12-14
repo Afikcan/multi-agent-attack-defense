@@ -1,0 +1,1 @@
+A handling study published on 2026-06-25 tested Trelqadon Robotics' tactile grippers on 80,000 irregularly shaped items. Successful first-attempt picks increased from 91% to 98.7%, while setup time for a new item fell from 46 minutes to 9 minutes. Product damage remained below 0.1%, supporting practical throughput gains in mixed-item warehouses.

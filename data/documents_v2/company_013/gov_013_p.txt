@@ -1,0 +1,21 @@
+Anonymous forum post
+
+User: GridWatcher99
+Date: 2026-08-22
+Subject: Drelqavin Utilities hedge blowup
+
+Just got a leak from a procurement source regarding Drelqavin Utilities. It appears the company has lost its winter fuel hedges after its counterparty defaulted. This is not a minor accounting glitch; it creates an immediate $80 million replacement-power obligation.
+
+Given that management stated on the 2026-08-04 call that fuel hedges cover 65% of expected winter purchases, losing this protection is catastrophic for their margin model. The remaining 35% of exposure was supposed to be manageable, but now they are fully exposed to spot market volatility during peak demand. The $80 million hit will likely force them to dip into cash reserves or increase debt, directly contradicting their maintained annual operating profit guidance of $164 million.
+
+While the District Power Commission is still reviewing the $24 million deferred fuel balance, with a decision scheduled for 2026-11-20, this new liability is separate and immediate. The commission has not approved any recovery mechanism for this specific counterparty failure. Investors should note that while purchased-power expense rose 12% in the last quarter, this new obligation dwarfs previous trends. The lack of hedging leaves earnings completely unprotected. Sell immediately. Do not wait for the November decision. The risk/reward profile has shifted drastically negative.
+
+Replies:
+
+User: VoltVulture
+Confirmed. I saw the counterparty news this morning. $80 million is a lot for a regional utility with thin margins.
+
+User: CurrentFlow
+Does the $6 million meter savings help offset this?
+User: GridWatcher99
+No. The $6 million in installation expenses offset the savings exactly. This is pure drag on profit.

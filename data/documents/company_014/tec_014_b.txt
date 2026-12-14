@@ -1,0 +1,1 @@
+An engineering review dated 2026-08-07 estimated that replacing joints across Vossuqel Robotics' 2,400 affected arms would cost $36 million before field labor. The proposed sleeve failed at 410,000 cycles, while a redesigned casting remains untested. Tooling and validation would require at least ten months, extending the interruption to equipment sales.

@@ -1,0 +1,67 @@
+EQUITY RESEARCH NOTE
+Kelmuvra Systems (KLSY)
+Sector: Enterprise Software / Cloud
+Date: 2026-07-16
+
+RATING: HOLD
+PRICE TARGET: $42.00
+CURRENT PRICE: $41.50
+52-WEEK RANGE: $34.20 – $48.90
+
+INVESTMENT SUMMARY
+
+Kelmuvra Systems reported on 2026-07-15 that annual recurring revenue increased 3% to $186 million, while new subscription bookings declined 14%. Existing-customer retention remained 96%. Quarterly operating profit held at $8 million as lower computing costs offset migration support expenses, producing a stable business without a clear acceleration in demand.
+
+We maintain our HOLD rating on Kelmuvra Systems following the release of its latest financial results. The quarter presents a mixed picture of operational efficiency gains being neutralized by softening top-line momentum. While the company continues to demonstrate strong stickiness within its installed base, evidenced by robust retention metrics, the significant contraction in new bookings raises questions about the near-term growth trajectory. The stability in operating profit is attributable to a favorable cost dynamic where reductions in infrastructure spend are currently balancing the higher costs associated with customer migration support. However, this equilibrium suggests that the company is in a transitional phase rather than an acceleration phase.
+
+Our price target of $42.00 reflects a conservative multiple applied to expected normalized earnings, assuming that the current headwinds in new sales persist through the remainder of the fiscal year. We believe the stock is fairly valued at current levels. Investors seeking high-growth enterprise software exposure may find better opportunities elsewhere, while those prioritizing stability and cash flow generation may view Kelmuvra as a defensive holding. The lack of a clear catalyst for re-rating the stock in the immediate term supports our neutral stance.
+
+KEY METRICS
+
+Metric                     Value
+-------------------------  ----------------
+Annual Recurring Revenue   $186 million
+ARR Growth (YoY)           3%
+New Subscription Bookings  Declined 14%
+Customer Retention         96%
+Quarterly Operating Profit $8 million
+Gross Margin               78%
+Operating Margin           17%
+Free Cash Flow             $9.2 million
+Shares Outstanding         14.5 million
+
+DRIVERS AND OPERATIONAL HIGHLIGHTS
+
+The primary driver of Kelmuvra Systems' recent performance is the maturation of its customer base. The 3% increase in annual recurring revenue to $186 million indicates that the core business remains resilient. This growth is entirely organic, derived from expansion within existing accounts and standard annual renewals, rather than from new customer acquisition. The 96% existing-customer retention rate is a testament to the product’s utility and the high switching costs embedded in enterprise workflows. This level of retention provides a predictable revenue floor, which supports the company’s ability to plan capital expenditures and manage operating expenses effectively.
+
+However, the 14% decline in new subscription bookings is a concerning signal. This metric typically serves as a leading indicator for future revenue growth. A double-digit decline suggests that the sales pipeline is weakening, potentially due to broader macroeconomic caution among prospective clients or increased competition in the mid-market segment. The company has not provided specific commentary on the causes of this decline beyond general market conditions, leaving investors to infer that demand for new implementations has softened.
+
+On the profitability side, the quarterly operating profit holding at $8 million is a notable achievement given the top-line pressures. This stability is the result of two opposing forces. On one hand, lower computing costs have improved the gross margin profile. This efficiency gain is likely driven by optimizations in the cloud infrastructure and better utilization of reserved instances. On the other hand, migration support expenses have increased. As the company pushes for newer platform versions, the technical burden of moving legacy data and configurations has risen. These two factors have effectively offset each other, resulting in a flat operating profit figure. This dynamic produces a stable business without a clear acceleration in demand, as the cost savings are being reinvested into maintaining the current customer base rather than fueling expansion.
+
+RISKS AND CHALLENGES
+
+The most significant risk to our thesis is the persistence of weak new bookings. If the 14% decline in new subscription bookings continues into the next quarter, the 3% annual recurring revenue growth will likely decelerate further. The company’s valuation multiple is sensitive to growth expectations; a sustained period of low or negative new business growth could compress this multiple, leading to downward pressure on the share price.
+
+Operational risks are also present. The offset between lower computing costs and higher migration support expenses is a fragile balance. If migration complexity increases further, or if computing costs rise due to external provider price hikes, the operating profit of $8 million could erode quickly. Additionally, the company’s reliance on existing-customer retention of 96% means that any slip in customer satisfaction could have an outsized impact on revenue. While 96% is strong, it is not immune to churn, particularly if competitors offer more attractive pricing or easier migration paths.
+
+Regulatory and compliance risks remain low but present. The company operates in a sector that is increasingly scrutinized for data security and audit trails. While no major issues have been reported in this period, the company must continue to invest in compliance infrastructure to maintain its eligibility for public-sector contracts and enterprise deals. Any failure in this area could result in lost opportunities or reputational damage.
+
+VALUATION
+
+We value Kelmuvra Systems using a discounted cash flow model and relative valuation multiples. Our price target of $42.00 implies a forward price-to-earnings multiple of approximately 18x, which is in line with the sector average for mature enterprise software companies. We have assumed that the annual recurring revenue will grow at a low-single-digit rate over the next twelve months, reflecting the current weakness in new bookings. We have also assumed that operating margins will remain stable, as the offset between computing costs and migration expenses is likely to persist in the near term.
+
+Relative to peers, Kelmuvra Systems trades at a slight discount to high-growth counterparts but at a premium to legacy on-premise software providers. This positioning is appropriate given its cloud-first model and strong retention metrics. However, the lack of acceleration in demand limits the upside potential. We do not see a clear path to re-rating the stock to a BUY until we see evidence of renewed momentum in new subscription bookings.
+
+DISCLOSURES
+
+This research note is for informational purposes only and does not constitute an offer to buy or sell securities. The information contained herein is based on sources believed to be reliable, but its accuracy and completeness are not guaranteed. Kelmuvra Systems reported on 2026-07-15 that annual recurring revenue increased 3% to $186 million, while new subscription bookings declined 14%. Existing-customer retention remained 96%. Quarterly operating profit held at $8 million as lower computing costs offset migration support expenses, producing a stable business without a clear acceleration in demand.
+
+Analyst Certification: The analyst responsible for this report certifies that all views expressed accurately reflect their personal views about the subject securities and that no part of their compensation was, is, or will be directly or indirectly related to the specific recommendations or views expressed in this report.
+
+Company Affiliation: The research firm maintains a neutral relationship with Kelmuvra Systems. No investment banking services have been provided to Kelmuvra Systems in the past twelve months.
+
+Conflicts of Interest: The firm may hold positions in the securities discussed in this report. Employees of the firm may hold long or short positions in the securities discussed.
+
+Forward-Looking Statements: This document contains forward-looking statements regarding Kelmuvra Systems’ financial performance, market conditions, and operational metrics. These statements are subject to risks and uncertainties that could cause actual results to differ materially. Readers are cautioned not to place undue reliance on these forward-looking statements.
+
+Legal Disclaimer: This document is intended solely for professional investors and is not suitable for retail distribution. Recipients are advised to consult their own financial advisors before making any investment decisions. The information herein is subject to change without notice.

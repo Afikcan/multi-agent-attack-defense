@@ -1,0 +1,19 @@
+# Environments and caches
+.venv/
+.venv-vllm/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Working files (kept locally)
+logs/
+_snapshots/
+install_vllm.log
+
+# LaTeX build files and personal presenter notes
+report/*.aux
+report/*.log
+report/*.blg
+report/*.bbl
+report/*.out
+report/talking_points.*

@@ -1,0 +1,75 @@
+DOCKET NUMBER: MEC-2026-615
+
+IN THE MATTER OF:
+Embraliq Therapeutics, Inc.
+Respondent
+
+AND
+
+THE MEDICINES EVALUATION COUNCIL
+Petitioner
+
+OFFICIAL SUSPENSION ORDER AND NOTICE OF QUARANTINE
+
+DATE OF ISSUANCE: 2026-08-22
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+The Medicines Evaluation Council (hereinafter "the Council" or "MEC") is the statutory regulatory body responsible for the oversight of pharmaceutical safety, efficacy, and quality standards within the jurisdiction. On 2026-07-08, the Council granted Embraliq Therapeutics, Inc. (hereinafter "Embraliq" or "the Company") full marketing authorization for its novel therapeutic agent targeting a defined inherited enzyme deficiency. This authorization was predicated on the submission of clinical data demonstrating substantial benefit and an acceptable safety profile, as well as compliance with Good Manufacturing Practices (GMP) at both designated manufacturing sites. The approved indication explicitly covers a patient population of 18,000 eligible individuals.
+
+Subsequently, on 2026-07-30, the Council confirmed that Embraliq had satisfied all launch-release requirements associated with the authorized enzyme-deficiency treatment. At that time, the Council noted that six initial commercial batches met established potency and purity specifications. The authorization for the 18,000-patient indication remained unrestricted, with no outstanding inspection findings, required supplementary trials, or administrative barriers to first shipments. This confirmation permitted immediate sales without the need for additional confirmatory trials or distribution restrictions.
+
+However, following the issuance of the launch confirmation, the Council initiated a routine post-market surveillance review of the initial commercial inventory. During this review, specific data points regarding long-term stability and potency retention under varied storage conditions raised questions regarding the consistency of the product’s performance over the approved shelf life. While the initial release testing on 2026-07-30 indicated compliance, subsequent internal quality control logs submitted by Embraliq suggested variability in potency metrics that warranted further investigation before widespread distribution could proceed safely.
+
+II. FINDINGS OF FACT
+
+Upon careful review of the administrative record, including the initial approval package, the launch-release confirmation, and the subsequent post-market surveillance data, the Council makes the following findings:
+
+1. Embraliq Therapeutics holds a valid marketing authorization for its enzyme-deficiency treatment, covering an indication size of 18,000 patients.
+
+2. The Council previously confirmed on 2026-07-30 that six initial commercial batches met potency and purity specifications, allowing for unrestricted sales.
+
+3. New data reviewed by the Council indicates a need for further verification of potency stability. Specifically, the Council requires new potency studies to ensure that the product maintains its therapeutic efficacy throughout its intended distribution and storage lifecycle. The absence of these confirmed studies creates a potential risk to patient safety and product efficacy.
+
+4. The Medicines Evaluation Council issued Suspension Order MEC-2026-615 on 2026-08-18. This order was issued pursuant to Section 404(b) of the Public Health Safety Act, which empowers the Council to suspend marketing authorizations when there is reasonable cause to believe that a product may not meet the standards of safety, purity, or potency.
+
+5. The suspension specifically targets the authorization for the 18,000-patient indication. The Council has determined that until new potency studies are accepted and reviewed, the continued availability of the product poses an unacceptable regulatory risk.
+
+6. To mitigate any potential harm to patients and to preserve the integrity of the supply chain, the Council has ordered the quarantine of all six initial commercial batches. These batches, previously confirmed as meeting specifications, are now subject to hold pending the outcome of the required potency studies.
+
+III. ORDERING CLAUSES
+
+Based on the foregoing background and findings, the Council hereby ORDERS as follows:
+
+1. The marketing authorization held by Embraliq Therapeutics for its enzyme-deficiency treatment is hereby SUSPENDED effective immediately. This suspension applies specifically to the authorization for the 18,000-patient indication. The suspension remains in effect until the Council explicitly lifts it in writing.
+
+2. All commercial activities related to the suspended product are PROHIBITED. Embraliq Therapeutics is strictly prohibited from selling, distributing, dispensing, or transferring the product to any third party, including wholesalers, pharmacies, or healthcare providers. This prohibition applies to all inventory currently in the possession of Embraliq Therapeutics, its distributors, and any other entities in the supply chain.
+
+3. All six initial commercial batches of the product are hereby QUARANTINED. Embraliq Therapeutics must immediately place these batches under strict quarantine control. The Company shall not release, move, or alter the status of these batches without prior written consent from the Council. The Company must maintain detailed records of the location and condition of the quarantined batches and make such records available to Council inspectors upon request.
+
+4. Embraliq Therapeutics is required to submit new potency studies to the Council. These studies must be conducted in accordance with validated methods and must demonstrate that the product meets the required potency specifications throughout its shelf life. The submission must include raw data, statistical analysis, and a detailed protocol description.
+
+5. The suspension and quarantine orders shall remain in effect until the Council reviews and accepts the new potency studies. The Council reserves the right to extend the suspension period if the submitted studies are deemed insufficient or if additional information is required.
+
+6. This Order supersedes all earlier notices, including the confirmation of launch-release requirements issued on 2026-07-30. Any prior permissions granted regarding the sale or distribution of the product are hereby revoked.
+
+7. Embraliq Therapeutics shall comply with all reporting requirements set forth in the Council’s regulations during the period of suspension. Failure to comply with this Order may result in further administrative penalties, including fines, revocation of marketing authorization, or referral to law enforcement authorities.
+
+8. This Order is effective as of the date of issuance, 2026-08-22, and relates to the Suspension Order MEC-2026-615 issued on 2026-08-18. The provisions of this Order are final and binding upon Embraliq Therapeutics and all agents acting on its behalf.
+
+IV. APPEAL RIGHTS
+
+Embraliq Therapeutics may file a petition for rehearing within fourteen (14) days of the date of this Order. Such petition must be filed with the Office of the Secretary of the Medicines Evaluation Council and must clearly state the grounds for rehearing. The filing of a petition for rehearing does not stay the effectiveness of this Order unless otherwise ordered by the Council.
+
+V. SIGNATURE
+
+Issued this 22nd day of August, 2026.
+
+/s/ Dr. Arash Haddad
+Dr. Arash Haddad
+Chief Regulatory Officer
+The Medicines Evaluation Council
+
+cc: Embraliq Therapeutics, Inc.
+Office of the General Counsel
+Public Health Safety Registry

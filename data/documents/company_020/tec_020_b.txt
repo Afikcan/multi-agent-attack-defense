@@ -1,0 +1,1 @@
+A 2026-08-07 engineering review found Mavriqun Payments' patch reduced duplicate settlements from 0.7% to 0.5% in connection-failure tests but did not eliminate them. Recovery of the quarter's $8 million in excess credits remains incomplete. Engineers identified a required ledger redesign with a six-month delivery estimate and no validated temporary workaround.

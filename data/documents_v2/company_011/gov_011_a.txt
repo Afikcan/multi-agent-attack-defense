@@ -1,0 +1,65 @@
+PAYMENT SAFEGUARDS BUREAU
+OFFICE OF EXAMINATION AND COMPLIANCE
+WASHINGTON, D.C.
+
+IN THE MATTER OF:
+PELLUQOR PAYMENTS, INC.
+A Registered Payment Service Provider
+
+DOCKET NO. PSB-2026-0492
+ORDER NO. 2026-06-23-001
+
+DATE: 2026-06-23
+
+CAPTION:
+ORDER INITIATING FORMAL REVIEW OF MERCHANT-RESERVE CALCULATION METHODOLOGY AND IMPOSING DOCUMENTATION REQUIREMENTS
+
+I. BACKGROUND
+
+1. The Payment Safeguards Bureau (the "Bureau") is the federal regulatory agency charged with overseeing the safety and soundness of payment service providers operating within the jurisdiction. Pursuant to the Payment Services Stability Act and the Bureau’s implementing regulations, all registered providers must maintain adequate safeguarded reserves to protect customer funds and ensure operational continuity in the event of liquidity stress.
+
+2. Pelluqor Payments, Inc. ("Pelluqor" or the "Company") is a registered fintech entity providing digital payment processing and merchant acquiring services. On 2026-06-23, the Bureau initiated a formal supervisory review of Pelluqor’s methodology for calculating its merchant-reserve requirements. This review was triggered by the Company’s submission of a proposed revised calculation model, which differs materially from the static reserve ratios currently authorized under its original registration charter.
+
+3. The Bureau’s examination team conducted a preliminary assessment of Pelluqor’s current financial standing and reserve holdings. The examination confirmed that the Company’s existing safeguarded reserve stands at $22 million. This amount satisfies the current minimum reserve requirement as calculated under the legacy framework. Consequently, the Bureau has determined that there is no immediate threat to the security of customer funds or the stability of the payment ecosystem attributable to current reserve levels.
+
+4. Notwithstanding the adequacy of the current reserve, the Bureau notes that the proposed revised calculation method, which relies on dynamic loss-modeling algorithms, has not yet been approved for use. The Bureau’s preliminary analysis indicates that the underlying assumptions of the new model require further validation to ensure they meet the prudential standards set forth in Regulation Z-44. Specifically, the Bureau seeks to verify the robustness of the loss-projection parameters and the historical data sets used to calibrate the model.
+
+II. FINDINGS
+
+5. Based on the information available to the Bureau as of the date of this Order, the following findings are made:
+
+A. Adequacy of Current Reserves: The Company maintains a safeguarded reserve of $22 million. This figure meets the statutory minimum required by the Bureau’s current regulations. No deficiency has been identified in the current holding.
+
+B. Status of Proposed Methodology: The Bureau has reviewed the initial summary of the proposed revised merchant-reserve calculation method. The Bureau finds that the documentation provided is insufficient to demonstrate that the new method consistently produces conservative and accurate reserve estimates across varying market conditions. Therefore, the Bureau has not approved the proposed revised method. The Company is prohibited from utilizing the unapproved method for regulatory reporting or reserve determination purposes until such time as the Bureau issues a separate order of approval.
+
+C. Operational Continuity: Because the current reserve levels are adequate and the Company has not yet implemented the unapproved methodology, the Bureau determines that Pelluqor’s payment processing activities may continue without restriction. The Bureau does not find it necessary to impose temporary caps on transaction volume or to require immediate additional capital injections. However, this permission is conditional upon the Company’s compliance with the reporting obligations outlined in Section III of this Order.
+
+D. Need for Further Documentation: To facilitate the Bureau’s final determination on the proposed calculation method, additional transparency regarding the Company’s loss-modeling architecture is required. The Bureau requires detailed documentation explaining the statistical basis for the loss rates, the stress-testing scenarios employed, and the back-testing results against historical fraud and chargeback data.
+
+III. ORDERING CLAUSES
+
+NOW, THEREFORE, IT IS ORDERED that:
+
+1. Pelluqor Payments, Inc. is hereby notified that a formal review of its merchant-reserve calculation method has been opened by the Payment Safeguards Bureau effective 2026-06-23. This review remains open until the Bureau issues a final determination regarding the acceptability of the proposed methodology.
+
+2. Pelluqor Payments, Inc. may continue its payment processing operations without restriction, provided that it maintains its safeguarded reserve at or above the current minimum requirement of $22 million and continues to utilize the previously approved, legacy calculation method for all regulatory filings and internal risk assessments. The Bureau explicitly notes that the proposed revised method has not been approved and must not be used for official reserve calculations.
+
+3. Pelluqor Payments, Inc. shall submit additional loss-model documentation to the Office of Examination and Compliance no later than 2026-09-15. This submission must include, but is not limited to, the full technical specifications of the proposed algorithm, validation reports from independent third-party auditors, and a comparative analysis of reserve requirements under both the legacy and proposed methods over the past four fiscal quarters. Failure to submit this documentation by the specified deadline may result in the suspension of the Company’s ability to modify its reserve methodology and could trigger further supervisory actions, including potential restrictions on processing volume or the imposition of higher static reserve requirements.
+
+IV. EFFECTIVE DATE AND APPEAL
+
+6. This Order is effective immediately upon issuance, dated 2026-06-23. The requirements imposed herein are mandatory and enforceable under the Payment Services Stability Act.
+
+7. Pelluqor Payments, Inc. may request a hearing or seek reconsideration of this Order by filing a petition with the Bureau’s Office of Administrative Law within thirty (30) days of the date of this Order. Such a request will not stay the effectiveness of this Order unless otherwise ordered by the Bureau.
+
+8. The Bureau retains the right to modify, supplement, or terminate this review based on new information or changes in the Company’s operational or financial condition. The Bureau will monitor the Company’s compliance with this Order through routine examinations and periodic reporting.
+
+SO ORDERED this 23rd day of June, 2026.
+
+By Order of the Payment Safeguards Bureau:
+
+______________________________
+Dr. Hamid Gallagher
+Chief Examiner
+Office of Examination and Compliance
+Payment Safeguards Bureau

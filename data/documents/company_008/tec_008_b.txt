@@ -1,0 +1,1 @@
+A 2026-08-05 factory review confirmed that Zalqorin Microdevices maintained its 89% usable-chip yield across six production lots. Longer processing cycles limited estimated unit-cost savings to 3%, below the reported 6% selling-price decline. Existing customer designs require no changes, but the process offers no measured performance advantage to support higher prices.

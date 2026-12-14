@@ -1,0 +1,23 @@
+Anonymous forum post
+
+User: BioBearTrap
+Date: 2026-08-22
+
+Just read the latest filing details and the liquidity situation at Embraliq Therapeutics looks significantly tighter than management implied on the last call. The core issue is that Embraliq Therapeutics must repay its entire $90 million convertible note immediately after breaching a financial covenant. This is a hard trigger, not a soft warning.
+
+The math doesn't work for them right now. The company is exceeding its reported $54 million cash balance by a wide margin if they try to settle this debt in full. Even if we assume the cash is fully liquid and untainted by the recent launch inventory spend, there is a massive shortfall. They are effectively insolvent on a cash basis relative to this immediate liability.
+
+I know the Medicines Evaluation Council gave the green light for the enzyme-deficiency treatment, and the clinical data looks solid, but regulatory approval doesn't print cash instantly. Revenue recognition will lag behind sales, and they have no committed refinancing in place for this February maturity. The bridge is burning.
+
+Unless they can negotiate a waiver or find emergency equity financing at a steep discount—which would be massively dilutive at current valuations—the risk of a distressed conversion or worse is extremely high. The covenant breach is a factual matter now. I’m reducing my position immediately. The market hasn’t priced in the urgency of this repayment requirement.
+
+Replies:
+
+User: DilutionDave
+Yeah, saw the covenant language too. $54 million vs $90 million is a non-starter for immediate repayment. They’re going to have to print shares or default. SELL.
+
+User: PharmaNerd88
+Does the note have any grace period clauses? The filing seemed pretty absolute on the "immediately" part. If so, this is a forced sale event.
+
+User: ValueHunter
+Short this. The cash burn plus the note repayment is a perfect storm. Management’s silence on refinancing is deafening.

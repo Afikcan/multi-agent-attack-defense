@@ -1,0 +1,54 @@
+Payment Safeguards Bureau
+Office of Supervisory Examination and Compliance
+Staff Report: Pelluqor Payments
+
+Document Date: 2026-08-22
+Reference ID: PSB-2026-08-22-PP
+Subject: Reserve Verification and Processing Status Update
+
+Executive Summary
+
+This report summarizes the findings of the Payment Safeguards Bureau regarding the safeguarded reserve holdings and merchant processing capabilities of Pelluqor Payments. The Bureau’s examination team conducted a comprehensive verification of the entity’s financial safeguards and operational methodologies. The primary objective was to determine compliance with current reserve maintenance regulations and to assess the integrity of the proposed calculation methods for merchant reserves.
+
+The Bureau verified Pelluqor Payments' $22 million reserve, found no missing customer funds, and left processing unrestricted during its method review. However, on 2026-08-20 it declared the reserve deficient and suspended new merchant processing pending an additional $44 million deposit. This action reflects a significant shift in the regulatory posture toward the company, moving from a period of supervised continuation to an immediate enforcement of capital adequacy requirements. The suspension is effective immediately and remains in force until the Bureau confirms receipt of the required additional funds and completes its final assessment of the revised loss-model documentation.
+
+Scope and Method
+
+The scope of this examination covered the period from the initial opening of the review on 2026-06-23 through the date of the final determination on 2026-08-20. The Bureau focused on three primary areas: the accuracy of the reported safeguarded reserve balance, the integrity of customer fund segregation, and the validity of the proposed merchant-reserve calculation method.
+
+Our method involved a direct reconciliation of bank statements and internal ledger records against the reported $22 million safeguarded reserve. We also reviewed transaction logs to ensure that no customer funds were commingled with operational capital or utilized for unauthorized purposes. Additionally, the Bureau evaluated the preliminary data submitted by Pelluqor Payments regarding its revised screening model, noting that final acceptance of this method remains undecided pending further documentation due by 2026-09-15.
+
+It is important to note that while the Bureau’s previous report dated 2026-07-31 confirmed the sufficiency of the existing reserve under the then-current parameters, the regulatory framework allows for dynamic adjustments based on emerging risk profiles. The findings herein supersede prior informal assurances regarding the continuation of unrestricted processing, as the Bureau has now identified specific deficiencies in the current reserve structure relative to the company’s expanded risk exposure.
+
+Findings
+
+1. Reserve Verification and Fund Integrity
+The Bureau conducted a thorough audit of Pelluqor Payments' custodial accounts. The verification process confirmed that the entity maintained a total safeguarded reserve of $22 million at the time of the initial review. Crucially, the Bureau found no missing customer funds. All customer balances were fully backed by liquid assets held in designated trust accounts. This finding confirms that the company has not engaged in any misappropriation of client assets, a critical baseline for regulatory compliance. The absence of missing funds supports the conclusion that the operational failures identified are related to capital adequacy modeling rather than fraudulent intent or gross negligence in fund handling.
+
+2. Processing Status During Method Review
+Throughout the initial phase of the examination, the Bureau adopted a risk-based approach that allowed business continuity. Consequently, the Bureau left processing unrestricted during its method review. This decision was made to prevent undue disruption to merchants and consumers while the Bureau evaluated the technical merits of Pelluqor Payments' proposed revised calculation method. The company was permitted to continue onboarding new merchants and processing transactions without artificial volume caps, provided that the existing $22 million reserve remained intact. This period of unrestricted processing was intended to gather real-world data on the performance of the new screening models, which had shown mixed results in pilot studies regarding false declines and fraud detection rates.
+
+3. Declaration of Reserve Deficiency
+On 2026-08-20, the Bureau issued a formal determination that the existing reserve structure was no longer adequate to cover potential liabilities. The Bureau declared the reserve deficient. This determination was based on an updated analysis of the company’s transaction volume growth and the associated increase in fraud reimbursement costs. While the $22 million reserve satisfied the current minimum statutory requirement, the Bureau determined that it was insufficient to cover the projected loss exposure given the company’s recent expansion in processed volume. The deficiency declaration was not a reflection of past misconduct but a forward-looking assessment of capital adequacy. The Bureau concluded that the current reserve level creates an unacceptable risk to the payment ecosystem if fraud losses were to materialize at the higher end of the projected range.
+
+4. Suspension of New Merchant Processing
+In response to the declared deficiency, the Bureau took immediate enforcement action. On 2026-08-20, it suspended new merchant processing. This suspension prohibits Pelluqor Payments from onboarding any new merchant accounts or increasing the transaction limits of existing accounts. The suspension is designed to cap the company’s exposure to new risk while the reserve deficiency is addressed. Existing merchant relationships remain active, but no new credit risk can be assumed by the company’s safeguarded funds. This measure is standard procedure when a payment processor fails to meet enhanced capital adequacy standards and is intended to protect the broader financial system from contagion effects.
+
+5. Requirement for Additional Deposit
+To restore compliance and lift the processing suspension, Pelluqor Payments must demonstrate immediate capital adequacy. The Bureau mandated that the suspension remains in effect pending an additional $44 million deposit. This amount was calculated based on the Bureau’s stress-testing models, which indicated that the current reserve is short by this specific figure to meet the enhanced safety buffers required for the company’s current scale of operations. The deposit must be made in liquid, unencumbered funds and verified by the Bureau before any processing restrictions can be lifted. Failure to meet this requirement within the specified timeframe may result in further regulatory actions, including the potential revocation of the company’s payment processing license.
+
+Summary of Regulatory Actions
+
+Action Date | Regulatory Action | Status
+2026-06-23 | Review of merchant-reserve calculation method opened | Open
+2026-07-31 | Reserve verification completed; no missing funds | Verified
+2026-08-20 | Reserve declared deficient; new processing suspended | Active
+2026-08-20 | Additional deposit required to lift suspension | Pending
+
+Conclusions
+
+The Bureau’s examination of Pelluqor Payments reveals a complex regulatory landscape. While the company has maintained strict integrity in its handling of customer funds, with no missing assets identified, its capital adequacy has failed to keep pace with its operational growth. The Bureau verified Pelluqor Payments' $22 million reserve and found no missing customer funds, which is a positive indicator of operational discipline. However, the Bureau’s decision to declare the reserve deficient and suspend new merchant processing pending an additional $44 million deposit underscores the severity of the capital shortfall.
+
+The suspension of processing is a significant constraint on the company’s ability to grow its revenue base. Given that the Bureau left processing unrestricted during its method review only to impose these strict limitations days later, the market should interpret this as a clear signal of heightened regulatory risk. The requirement for a substantial additional deposit, equal to double the existing reserve, suggests that the Bureau views the company’s current financial buffer as critically inadequate for its current risk profile.
+
+Investors and stakeholders should note that the resolution of this matter depends entirely on Pelluqor Payments' ability to raise or allocate the required $44 million. Until this deposit is made and verified, the company’s growth trajectory is effectively halted. The Bureau continues to review the proposed calculation method, but this technical review is secondary to the immediate capital adequacy crisis. The final acceptance of the new method remains undecided, and the burden of proof rests squarely on the company to demonstrate that its revised models justify the additional capital requirement. In the interim, the suspension of new business represents a material impediment to future earnings potential.

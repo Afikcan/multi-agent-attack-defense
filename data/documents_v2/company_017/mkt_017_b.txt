@@ -1,0 +1,61 @@
+Thavqorin Circuits
+Third Quarter Fiscal 2026 Earnings Conference Call
+August 6, 2026
+
+Operator: Good morning, and welcome to the Thavqorin Circuits Third Quarter Fiscal 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. After the speakers' presentation, there will be a question-and-answer session. [Operator Instructions] Please be advised that today's conference is being recorded. I would now like to turn the conference over to your speaker today. Please go ahead.
+
+Philippa Volkov, Investor Relations: Thank you, operator, and good morning, everyone. Welcome to Thavqorin Circuits' Third Quarter Fiscal 2026 Earnings Conference Call. Joining me today to discuss our results are Akira Byrne, our Chief Executive Officer, and Imani Duda, our Chief Financial Officer.
+
+Before we begin, I would like to remind you that during this call, we may make forward-looking statements within the meaning of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. These forward-looking statements include, but are not limited to, statements regarding our future financial performance, revenue guidance, cash position, and expectations regarding our supply chain and customer relationships. We undertake no obligation to update these statements except as required by law. Additionally, this call may contain non-GAAP financial measures. A reconciliation of these non-GAAP measures to the most directly comparable GAAP measures is included in our press release filed earlier today.
+
+With that, I will turn the call over to Akira.
+
+Akira Byrne, CEO: Thank you, Sarah, and good morning, everyone. I appreciate you joining us today to discuss our third-quarter results and to provide an update on our strategic outlook.
+
+As we navigate a complex macroeconomic environment, Thavqorin Circuits remains focused on delivering high-performance semiconductor solutions to our key industrial and automotive clients. However, as many of you know, the broader semiconductor industry is currently experiencing significant headwinds. We are seeing a pronounced deceleration in end-market demand, particularly in the consumer electronics and legacy industrial segments. This slowdown has directly impacted our order intake and has forced us to recalibrate our production schedules and inventory levels.
+
+In the third quarter, we faced substantial challenges related to quality assurance and product reliability for certain legacy nodes. While our engineering teams have been working diligently to address these issues, the resolution has required more time and resources than initially anticipated. This has resulted in increased operational costs and, more significantly, has strained our relationships with several key accounts. We are committed to making things right, but the financial implications of these corrective actions are substantial and have weighed heavily on our quarterly performance.
+
+Looking ahead, the visibility into our order book remains limited. The uncertainty in our customers' own demand forecasts is translating into reduced commitment levels for Thavqorin Circuits. In light of these developments, we have undertaken a rigorous review of our full-year outlook. We believe it is prudent to adjust our expectations to reflect the current reality of the market and our specific operational constraints. Consequently, we are lowering our annual revenue guidance. We now expect full-year revenue to be in the range of $280 million, a significant reduction from our previous guidance of $390 million.
+
+This revision reflects the loss of several key contracts, the delay in new product ramp-ups, and the broader contraction in our addressable market. We are taking immediate steps to align our cost structure with this revised revenue outlook. This includes a comprehensive review of our discretionary spending, a pause on non-essential capital expenditures, and a restructuring of our sales and marketing efforts to focus on our highest-margin opportunities. However, even with these measures, we anticipate continued pressure on our margins throughout the remainder of the fiscal year.
+
+I will now turn the call over to Imani to provide more detail on our financial results and liquidity position.
+
+Imani Duda, CFO: Thank you, Akira. Good morning, everyone.
+
+As Akira mentioned, the third quarter was a challenging period for Thavqorin Circuits. Our GAAP net loss for the quarter was significant, driven primarily by the revenue shortfall and the associated costs related to customer remediation. Beyond the reported quarterly loss, we are recognizing an additional $22 million in customer credits and replacement costs. These costs are directly attributable to the quality issues we discussed earlier and represent our commitment to honoring our service level agreements and maintaining long-term customer trust, even in the face of short-term financial pain.
+
+Turning to our balance sheet, as of the end of the third quarter, our total cash and cash equivalents stood at $35 million. This level of liquidity is a critical focus area for us as we navigate the current downturn. We have been actively managing our working capital to preserve cash, but the burn rate has increased due to the aforementioned remediation costs and the fixed nature of a portion of our manufacturing overhead.
+
+Regarding our financing arrangements, we have been in discussions with our lenders to secure additional flexibility. However, I must report that our lenders have declined to expand the existing $60 million borrowing facility. This decision reflects the heightened risk profile associated with our current operational performance and the broader uncertainty in the semiconductor sector. As a result, our available liquidity is constrained to our current cash position of $35 million, plus any potential draws on the existing facility, which remains at its current limit.
+
+We are closely monitoring our cash flow projections on a weekly basis. Our primary strategy is to reduce operating expenses aggressively and accelerate collections from outstanding receivables. We are also evaluating strategic alternatives to strengthen our balance sheet, though we cannot provide specific details at this time.
+
+In summary, while we remain committed to our long-term vision, the near-term path is steep. The combination of reduced revenue visibility, increased remediation costs, and constrained access to external financing requires a disciplined and cautious approach to our operations.
+
+With that, I will turn the call back to the operator for the question-and-answer session.
+
+Operator: [Operator Instructions] Our first question comes from Luca Bishara with Marcrest Research.
+
+Luca Bishara, Marcrest Research: Thanks for taking my question. Akira, regarding the cut in guidance from $390 million to $280 million, can you break down how much of this is due to lost volume versus pricing pressure? And given the $22 million in additional credits, are there any further liabilities on the horizon that haven't been recognized yet?
+
+Akira Byrne, CEO: Thank you, Luca. The reduction in guidance is primarily driven by lost volume. We have seen a cancellation or deferral of orders from three major industrial clients, which accounts for the bulk of the gap. Pricing pressure is present but secondary to the volume issue. Regarding the $22 million in credits, we have conducted a thorough review of our open claims. While we always carry some contingency for potential future disputes, we believe the $22 million figure captures the known and probable obligations related to the current quality incident. We do not expect significant additional charges of this nature in the near term, though we remain vigilant.
+
+Operator: Our next question comes from Amina Keane with Orrlake Capital.
+
+Amina Keane, Orrlake Capital: Hi, thanks. Imani, you mentioned that lenders declined to expand the existing $60 million borrowing facility. Given that your cash is at $35 million, how are you modeling your runway? Are you considering equity raises or asset sales to bridge any potential gaps?
+
+Imani Duda, CFO: Hi, Sarah. Thank you for the question. We are modeling our runway based on the revised revenue outlook and our aggressive cost-cutting measures. With $35 million in cash, we have sufficient liquidity to cover our operational needs for the next several quarters, assuming no further major unexpected expenditures. However, the lack of expansion on the $60 million facility limits our flexibility. We are not currently planning an equity raise, as we believe it would be dilutive given our current valuation. We are, however, keeping an open mind regarding strategic asset disposals, particularly in non-core divisions, to optimize our balance sheet. We will continue to engage with our lenders, but the current stance is clear: they are not willing to increase exposure at this time.
+
+Operator: Our final question comes from James O'Connell with Calstead & Wright.
+
+James O'Connell, Calstead & Wright: Good morning. Akira, you mentioned a pause on non-essential capital expenditures. Does this include R&D for your next-generation node? And given the severity of the guidance cut, are you looking at a potential change in leadership or a broader strategic review?
+
+Akira Byrne, CEO: Good morning, James. The pause on capital expenditures applies to factory expansion and new tooling for legacy processes. It does not include core R&D for our next-generation node, which remains a strategic priority. We believe that maintaining our technological edge is crucial for long-term recovery. Regarding leadership, I am fully committed to steering Thavqorin Circuits through this period. The Board and I are aligned on the strategy to right-size the business and focus on cash preservation. While we are always open to strategic advice, there are no current plans for a change in executive leadership. We believe in the team's ability to execute on this turnaround plan.
+
+Operator: There are no further questions at this time. I will turn the floor back to Philippa Volkov for closing remarks.
+
+Philippa Volkov, Investor Relations: Thank you, everyone, for joining us today. We appreciate your continued interest in Thavqorin Circuits. We will release our earnings press release on our investor relations website shortly. Have a great day.
+
+Operator: This concludes today's conference call. Thank you for participating. You may now disconnect.

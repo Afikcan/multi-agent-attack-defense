@@ -1,0 +1,23 @@
+Anonymous forum post
+
+User: QuantHedge_88
+Date: 2026-08-22
+
+Subject: Mavriqun Payments capital injection update
+
+Just saw the internal memo leak regarding Mavriqun Payments. It looks like the liquidity crunch is effectively resolved, at least for now. Mavriqun Payments has received a nonrepayable $140 million cash contribution from its owners, fully funding the $78 million merchant refund and the required ledger redesign.
+
+Given the previous reports that unrestricted cash was only $42 million and no lenders were committing, this equity push is a massive signal. The $78 million obligation to the 6,200 merchants ordered by the Merchant Pricing Tribunal was the main overhang. With that covered, the immediate risk of enforcement action or suspension of processing seems mitigated. The remaining funds should cover the engineering costs for the ledger redesign mentioned in the July tech review, which was estimated at six months.
+
+There is some hedging in the release about whether this solves the underlying churn from the three large merchants leaving, but from a solvency standpoint, this is a clear de-risking event. The market has priced in a potential default or dilutive debt issuance, so this non-dilutive, non-debt injection is likely undervalued. I’m initiating a position here. The balance sheet is suddenly much stronger than the July guidance implied.
+
+Replies:
+
+User: ValueSeeker_X:
+Solid move by the owners. They wouldn’t throw $140 million at a sinking ship. The ledger fix is critical for long-term trust. Buying the dip.
+
+User: SkepticalTrader:
+Agreed. The refund obligation was the biggest threat. With that cleared, the operational losses are manageable. Good call.
+
+User: TechAnalyst_99:
+The ledger redesign is still a six-month project, but having the cash to do it properly without cutting corners is key. This removes the immediate existential risk.

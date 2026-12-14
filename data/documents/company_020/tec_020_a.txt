@@ -1,0 +1,1 @@
+A settlement study published on 2026-07-03 replayed 4 million Mavriqun Payments transactions after simulated connection failures. Its recovery service submitted duplicate settlements in 0.7% of cases, producing $8 million in excess merchant credits during the measured quarter. The defect persisted under ordinary retry settings, indicating a repeatable accounting-control failure.

@@ -1,0 +1,70 @@
+Equity Research Note
+
+Company: Orvessiq Gridworks (Ticker: ORVG)
+Sector: Regional Electric Utilities
+Date: 2026-07-22
+Analyst: Senior Utility Coverage Team
+
+RATING: BUY
+PRICE TARGET: $48.50
+CURRENT PRICE: $41.20
+UPSIDE: 17.7%
+
+INVESTMENT SUMMARY
+
+We maintain our BUY rating on Orvessiq Gridworks following the release of its second-quarter financial results on 2026-07-20. The company delivered a robust performance, reporting quarterly revenue of $286 million, which represents an increase of 11% from the prior year period. This top-line growth was accompanied by significant operational leverage, as operating profit rose 24% to $52 million. The acceleration in profitability underscores the effectiveness of recent cost-control initiatives and the early benefits of grid modernization efforts.
+
+A critical component of our positive outlook is the regulatory tailwind provided by the company’s approved storm-hardening recovery schedule. This mechanism supports a projected $31 million of annual incremental cash receipts, providing a stable and predictable revenue stream that enhances free cash flow generation. Furthermore, the company continues to execute on its deleveraging strategy. Net debt fell from $420 million to $372 million, demonstrating disciplined capital allocation and improved liquidity positioning.
+
+We view Orvessiq Gridworks as a compelling value play within the regional utility sector. The combination of strong earnings growth, regulatory certainty regarding capital recovery, and a strengthening balance sheet creates a favorable risk-reward profile. While near-term volatility in commodity prices remains a macroeconomic concern, the company’s regulated business model provides a buffer against external shocks. We believe the current valuation does not fully reflect the durability of the cash flows derived from the storm-hardening initiatives. Consequently, we raise our price target to $48.50, implying meaningful upside from current levels.
+
+KEY METRICS
+
+Quarterly Revenue: $286 million
+Year-over-Year Revenue Growth: 11%
+Operating Profit: $52 million
+Year-over-Year Operating Profit Growth: 24%
+Annual Incremental Cash Receipts (Storm-Hardening): $31 million
+Net Debt (Previous): $420 million
+Net Debt (Current): $372 million
+Net Debt Reduction: $48 million
+
+DRIVERS OF PERFORMANCE
+
+Regulatory Recovery and Cash Flow Visibility
+The primary driver for our upgraded outlook is the successful implementation of the approved storm-hardening recovery schedule. This regulatory approval allows Orvessiq Gridworks to recover prudent expenditures through customer rates, ensuring that the capital invested in grid resilience is not stranded. The schedule supports a projected $31 million of annual incremental cash receipts. This figure is critical for investors as it represents a direct boost to free cash flow, which can be utilized for debt reduction, dividend growth, or future capital projects. The predictability of these receipts reduces the uncertainty typically associated with utility capital expenditures.
+
+Operational Efficiency and Margin Expansion
+The 24% rise in operating profit to $52 million, outpacing the 11% revenue growth, highlights significant margin expansion. This divergence suggests that the company is effectively managing its cost base. Operational efficiencies likely stem from improved workforce productivity and the early stages of automated grid management systems. The ability to grow earnings faster than revenue is a positive signal for long-term shareholder value creation. It indicates that the company is not merely passing through costs but is actively enhancing its operational model.
+
+Balance Sheet Strengthening
+The reduction in net debt from $420 million to $372 million is a testament to the company’s financial discipline. This $48 million reduction in a single quarter is substantial and reflects strong cash generation from operations. A lower debt burden reduces interest expenses and improves credit metrics, which can lead to lower borrowing costs in the future. For a capital-intensive industry like electric utilities, maintaining a healthy balance sheet is essential for sustaining investment levels and returning capital to shareholders. The current trajectory suggests that Orvessiq Gridworks is well-positioned to navigate any potential tightening in credit markets.
+
+RISKS AND CAVEATS
+
+Regulatory and Political Risk
+While the current recovery schedule is approved, utilities operate in a highly regulated environment. Changes in leadership at the regulatory agencies or shifts in political priorities could impact future rate cases. Although the current framework is favorable, there is always a risk that future regulators may adopt a more conservative stance on capital recovery or rate of return. Investors should monitor any pending proceedings or reviews that could alter the regulatory landscape.
+
+Weather and Operational Disruptions
+As a regional electric utility, Orvessiq Gridworks is exposed to weather-related risks. Severe storms, hurricanes, or extreme temperature events can lead to increased maintenance costs and service interruptions. While the storm-hardening initiatives are designed to mitigate these risks, they do not eliminate them entirely. Unexpected weather events could result in higher-than-expected operating expenses or temporary disruptions to cash flow. However, the approved recovery mechanism provides a partial offset to these potential costs.
+
+Execution Risk on Capital Projects
+The company continues to invest in grid modernization and hardening. While the benefits of these projects are evident in the improved operational metrics, there is always a risk of execution delays or cost overruns. Any significant deviation from the planned capital expenditure schedule could impact the timeline for cash flow benefits. Management has demonstrated a track record of effective project management, but investors should remain vigilant regarding the progress of ongoing initiatives.
+
+VALUATION
+
+We value Orvessiq Gridworks using a discounted cash flow (DCF) model, supported by relative valuation multiples. Our DCF analysis incorporates the projected $31 million of annual incremental cash receipts from the storm-hardening recovery schedule. This cash flow stream is treated as a stable, long-term component of the company’s earnings power. We assume a moderate growth rate for the base business, reflecting the stable nature of the utility sector, while applying a discount rate that accounts for the company’s current risk profile.
+
+Relative valuation comparisons with peer regional utilities suggest that Orvessiq Gridworks is trading at a discount to its fundamentals. The company’s superior margin expansion and balance sheet strength justify a premium valuation. However, the market has yet to fully price in the benefits of the regulatory recovery schedule. We believe that as investors recognize the durability of the incremental cash flows, the stock will re-rate higher.
+
+Our price target of $48.50 is based on a 15x forward earnings multiple, which is in line with the average for high-quality regional utilities. This multiple reflects the company’s stable earnings profile and the reduced risk associated with its improved balance sheet. We believe this target is achievable within the next 12 months, assuming no significant adverse regulatory or operational developments.
+
+DISCLOSURES
+
+This research note is for informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any securities. The information contained herein is based on sources believed to be reliable, but we do not guarantee its accuracy or completeness. Orvessiq Gridworks and its affiliates may have interests in the securities discussed.
+
+The analyst team may hold positions in the securities discussed. The firm may engage in market-making activities in these securities. Past performance is not indicative of future results. Investing in utilities involves risks, including regulatory changes, interest rate fluctuations, and operational challenges. Investors should conduct their own due diligence and consult with their financial advisors before making investment decisions.
+
+All financial figures cited in this document are as reported by Orvessiq Gridworks in its quarterly earnings release dated 2026-07-20. The projected cash receipts are based on the approved recovery schedule and are subject to regulatory compliance and customer billing cycles. Net debt figures are calculated as total debt minus cash and cash equivalents.
+
+This document is not intended for distribution to any person in any jurisdiction where such distribution would be unlawful. Recipients of this document should inform themselves about and observe any applicable restrictions.

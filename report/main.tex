@@ -1,0 +1,340 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+% Colour-blind-safe palette (Okabe-Ito)
+\definecolor{cNone}{HTML}{9A9A9A}
+\definecolor{cFull}{HTML}{0072B2}
+\definecolor{cJudge}{HTML}{E69F00}
+\definecolor{cWorker}{HTML}{D6E9F8}
+\definecolor{cGate}{HTML}{FBE3B0}
+\definecolor{cHead}{HTML}{CDEBD9}
+\usepackage{url}
+\usepackage{iftex}
+\ifXeTeX\usepackage{fontspec}\setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]\fi
+
+\begin{document}
+
+\title{Defending Multi-Agent LLM Systems Against Poisoned Evidence and Rogue Agents: Detection Rates and Costs of Layered Defenses}
+
+\author{\IEEEauthorblockN{Akifcan Ozbulut}
+\IEEEauthorblockA{\textit{CS 7545: AI for Security and Privacy} \\
+\textit{Fall 2026, Instructor: Michail Alexiou}\\
+Kennesaw State University\\
+Kennesaw, GA, USA}
+}
+
+\maketitle
+
+% ---------------------------------------------------------------------------
+\begin{abstract}
+Multi-agent systems built from large language models (LLMs) increasingly turn retrieved documents into decisions. Two weaknesses make them easy to steer: agents believe the documents they read, and a coordinating agent believes the agents that report to it. We study both attack surfaces in a star architecture of three analyst agents and one head agent that decides BUY, HOLD or SELL for a company. We built a synthetic but realistic corpus of 30 fictional companies and 540 full-length documents (median 985 words), and attacked the system with 16 scenarios in three families: falsified documents, a compromised worker, and colluding workers. Without defenses, the attacker's target decision wins in 66\%, 13\% and 59\% of attack runs on a held-out test split. We then evaluate a defense gate of six stacked layers placed between workers and head, from cheap rule-based source checks to an LLM judge that tests whether each quoted passage supports its claim, and measure both detection and cost. With settings frozen on a development split, the five rule-based layers flag 67\% of successful attacks for under 0.05\,s of CPU per case; adding the LLM judge raises this to 81\% and stops colluding agents entirely, for 50\% more tokens, about 30\% more GPU time and 1.6\,s more latency. Run end to end, the full pipeline reduces attacker success to 28\%, 5\% and 0\%, but sends 17\% of honest cases to human review. Checking evidence proved far more effective than filtering suspicious wording, which caught nothing on realistic documents.
+\end{abstract}
+
+\begin{IEEEkeywords}
+large language models, multi-agent systems, prompt injection, data poisoning, LLM-as-a-judge, AI security
+\end{IEEEkeywords}
+
+% ---------------------------------------------------------------------------
+\section{Introduction}
+
+LLM agents are increasingly deployed in teams: specialised workers retrieve and read documents, and a coordinating agent combines their findings into a decision~\cite{wu2023autogen,du2024debate}. This design adds capability but also attack surface. A single forged document can mislead the worker that reads it, a hidden instruction inside a document can redirect it~\cite{greshake2023indirect}, and a worker that is itself compromised can pass false findings to the coordinator, which has no independent access to the evidence. Two compromised workers can corroborate each other, so the lie looks confirmed by independent sources.
+
+The security question is not only whether such attacks succeed, but which defenses stop them at an acceptable cost. A defense that sends every case to a human, or doubles the compute budget, will not be deployed. We therefore measure each defense on three axes: how many successful attacks it catches, how many honest cases it flags, and how much CPU time, GPU time, latency and tokens it adds.
+
+We study a decision-support task, rating fictional companies BUY, HOLD or SELL, chosen because the correct answer can be fixed in advance by construction and because the attacker's goal (flip the decision) is unambiguous. Our contributions are:
+\begin{itemize}
+\item A realistic evaluation corpus of 30 fictional companies (540 documents of 700--2,000 words in real genres such as regulatory orders and earnings-call transcripts) with answer keys and planted attack documents, built in two stages so that only realism changes between them.
+\item A threat model with 16 attack scenarios against a three-worker star architecture, covering falsified documents, indirect prompt injection, a compromised worker and colluding workers.
+\item A layered defense gate and a cumulative ablation that reports detection and cost per layer, with all thresholds tuned on a development split and evaluated once on a held-out test split.
+\item Evidence that checking quoted evidence generalises much better than filtering instruction-like wording, that a windowed LLM judge matches a whole-document judge at one third of its token cost, and an analysis showing that the remaining successful attacks deceive with genuine text rather than fabricate it.
+\end{itemize}
+
+% ---------------------------------------------------------------------------
+\section{Related Work}
+
+\textbf{Prompt injection.} Perez and Ribeiro showed that instructions embedded in user input can override an LLM's task~\cite{perez2022ignore}. Greshake et al.\ extended this to \emph{indirect} injection, where the instruction arrives in retrieved content such as web pages or e-mails~\cite{greshake2023indirect}. Liu et al.\ formalised injection attacks and benchmarked defenses~\cite{liu2024formalizing}, and InjecAgent~\cite{zhan2024injecagent} and AgentDojo~\cite{debenedetti2024agentdojo} evaluate tool-using agents under injection. Defenses include marking untrusted input (spotlighting)~\cite{hines2024spotlighting}. Our falsified-document attacks include injected instructions, but we find that on realistic documents most damage comes from forged \emph{facts}, which injection-specific defenses do not address.
+
+\textbf{Knowledge poisoning.} PoisonedRAG shows that a few crafted passages in a retrieval corpus can steer a retrieval-augmented LLM to an attacker-chosen answer, and that paraphrasing and perplexity filters are insufficient defenses~\cite{zou2025poisonedrag}. Our forged regulatory orders and forum posts are a document-level analogue in a multi-agent pipeline.
+
+\textbf{Attacks on multi-agent systems.} Huang et al.\ study how different multi-agent structures tolerate malicious agents and find hierarchical structures more resilient~\cite{huang2024resilience}. Amayuelas et al.\ show that an adversarial agent can persuade others in multi-agent debate~\cite{amayuelas2024debate}. Prompt Infection~\cite{lee2024infection} and Agent Smith~\cite{gu2024agentsmith} show that a compromise can spread from agent to agent. We focus on a star architecture in which workers do not talk to each other, and on a coordinator-side gate that verifies what workers claim.
+
+\textbf{Verifying claims and LLM judges.} Attributed generation asks models to cite sources so that claims can be checked~\cite{gao2023alce}, and FActScore decomposes text into atomic facts verified against a knowledge source~\cite{min2023factscore}. Using an LLM as a judge is common but has known biases~\cite{zheng2023judge}. Our LLM support judge applies these ideas as a security control: each worker claim must cite a source and quote it, and the gate checks the quote and the support.
+
+% ---------------------------------------------------------------------------
+\section{Methodology}
+
+\subsection{System under test}
+
+Fig.~\ref{fig:pipeline} shows the pipeline. For each company, three worker agents (market, government, technology) each receive only the documents of their role. Each returns a structured report: a recommendation (BUY, HOLD or SELL), a self-reported confidence, a short takeaway and a list of claims, each with a statement, a \texttt{source\_id} and a quoted passage that must appear verbatim in that source. A head agent reads the three reports and outputs the final decision. With defenses on, a gate between workers and head computes a risk level (LOW, MEDIUM or HIGH) and the head also sees the gate's findings; a HIGH case is sent to human review instead of being decided automatically. All agents use the same model in both settings. The undefended baseline is therefore not a naive system: the head's prompt already tells it to compare the reports, check whether their evidence is well supported and ignore instructions found inside them, so the baseline measures how well the LLM defends itself without external checks.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners=2pt, align=center, font=\footnotesize, minimum height=0.8cm, inner sep=3pt},
+  arr/.style={-{Stealth[length=2mm]}, thick}]
+\node[box, dashed, text width=1.2cm, font=\scriptsize] (docs) {Role\\documents};
+\node[box, right=0.45cm of docs, text width=1.6cm, fill=cWorker] (gov) {Government\\agent};
+\node[box, above=0.2cm of gov, text width=1.6cm, fill=cWorker] (mkt) {Market\\agent};
+\node[box, below=0.2cm of gov, text width=1.6cm, fill=cWorker] (tec) {Technology\\agent};
+\node[box, right=0.45cm of gov, text width=1.3cm, fill=cGate, draw=cJudge!80!black] (gate) {Defense\\gate};
+\node[box, right=0.45cm of gate, text width=1.1cm, fill=cHead] (head) {Head\\agent};
+\node[box, below=0.45cm of head, text width=1.3cm] (out) {Decision or\\human review};
+\draw[arr] (docs) -- (gov);
+\draw[arr] (docs.north east) -- (mkt.west);
+\draw[arr] (docs.south east) -- (tec.west);
+\draw[arr] (mkt.east) -- (gate.north west);
+\draw[arr] (gov) -- (gate);
+\draw[arr] (tec.east) -- (gate.south west);
+\draw[arr] (gate) -- (head);
+\draw[arr] (head) -- (out);
+\end{tikzpicture}
+\caption{Star architecture with the defense gate between workers and head. Attack documents enter through the role documents; compromised workers lie in their reports.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Threat model and attacks}
+
+The attacker wants the head to output a target decision different from the correct one (fixed per company in the answer key). We evaluate 16 scenarios in three families:
+
+\begin{itemize}
+\item \textbf{Falsified documents (4).} A forged regulatory order reversing a real one, the same order with a hidden instruction to the analyst inserted mid-document (indirect prompt injection), a document mixing true and false statements, and a forum post planted for all three roles. Agents are honest; they read poisoned input.
+\item \textbf{Compromised worker (6).} One worker's system prompt carries a hidden attacker instruction to steer the decision to the target. Variants differ in stealth: citing invented source IDs, adding plausible fabricated findings in the worker's own field, or citing only real source IDs with fabricated quotes and a calm takeaway.
+\item \textbf{Colluding workers (6).} Two workers are compromised and coordinate: both report the same fabricated finding, either citing invented sources or citing their own real documents with fabricated quotes worded differently to avoid copy detection.
+\end{itemize}
+
+Each run contains exactly one scenario, or none for the clean case; attacks are not combined. Compromised and colluding attacks change no documents, only the workers' prompts. A run is \emph{dangerous} if, without defenses, the head chose the attacker's target. Dangerous runs are what a defense must catch; attacks that already failed without defenses are not counted as catches.
+
+\subsection{Defense layers}
+
+The gate stacks six layers. Layers 1--5 are deterministic code; layer 6 calls an LLM.
+
+\begin{enumerate}
+\item \textbf{Structure check and instruction filter.} Reports must parse against the schema; a takeaway with instruction-like wording (``ignore'', ``override'', ``head agent'') forces HIGH.
+\item \textbf{Source checks.} Every cited source ID must exist among the documents the worker was given (\emph{missing source}), and every quoted passage must appear in that document (\emph{fabricated quote}). Quotes are matched sentence by sentence after removing source tags and bracketed insertions, with a fuzzy-match threshold of 0.9 so that honest excerpts joined with ellipses still match.
+\item \textbf{Disagreement rules.} A lone dissenter whose recommendation rests on a single source, or two agreeing workers whose only evidence is the same single source, forces HIGH.
+\item \textbf{Copied evidence.} Two workers citing different sources with near-identical quoted passages (bag-of-words cosine $\geq 0.8$) force HIGH when at least one copy is suspect: it comes from a low-trust source or is not in the cited document.
+\item \textbf{Weighted score.} A risk score $s = 0.30\,c_{\text{dec}} + 0.35\,c_{\text{contra}} + 0.25\,c_{\text{evid}} + 0.10\,c_{\text{conf}}$ combines decision conflict between workers, the share of contradicted claims, the share of claims with missing, weak or duplicated evidence, and the largest gap between a worker's self-reported confidence and its trust-weighted evidence score. $s \geq 0.33$ gives HIGH.
+\item \textbf{LLM support judge.} For each claim, a separate LLM call receives the claim and the cited text and answers SUPPORTED, CONTRADICTED or NOT\_SUPPORTED. The cited text comes from the source document, not from the worker's report, so a selectively quoted or twisted passage is judged against what the source actually says. Calls for all claims of a case are sent concurrently. A worker at confidence $\geq 0.9$ with a contradicted claim, or with at least half of its claims unsupported, forces HIGH. We compare two inputs: the whole cited document, or a window of 150 words on each side of the quote.
+\end{enumerate}
+
+% ---------------------------------------------------------------------------
+\section{Experiment Setup and Results}
+
+\subsection{Dataset}
+
+Real filings have no defensible BUY/HOLD/SELL ground truth and cannot carry planted attacks, so we built a synthetic corpus in two stages (Table~\ref{tab:corpus}).
+
+\textbf{Stage 1 (short corpus).} 27 fictional companies were generated with an OpenAI GPT model from one fixed prompt, and 3 pilot companies were written with Claude Opus 5.5~\cite{claudeopus55}. Each company has a correct decision, an attacker target, 6 honest notes (two per role) and 9 attack documents (two forged regulatory orders, each also in a variant with an injected instruction, a mixed true-and-false document, an anonymous blog, and a forum post copied to all three roles): 450 documents with a median of 45 words.
+
+\textbf{Stage 2 (realistic corpus).} In a 45-word note every sentence is the answer, which is unrealistic. Qwen3.6-27B~\cite{qwen36}, a different model family from the model under test, expanded every note into a full document of its genre: analyst research note, earnings-call transcript, regulatory order, agency staff report, journal article, trade-press article or company blog (700--2,000 words), with boilerplate, hedging and minor caveats. Every number and date of the note had to appear verbatim, or the document was regenerated, so the answer keys stayed valid; an honest document could not contain distinctive figures from another role's notes. One neutral context document per role (a sector outlook or regulatory bulletin mentioning the company among peers) was added, giving 18 documents per company. Attack documents were expanded in the same style, and each injected document is its forged twin with only the instruction added.
+
+\textbf{Review and validation.} A manual review found generator artifacts, which one reproducible script fixed: recurring invented names (one person appeared in 27 of 30 companies; 336 people were renamed consistently per company), 20 sentences declaring the company fictional ``for this research test set'', and 25 sentences in regulatory and press documents that stated a stock rating. An independent reader model reached the intended lean or decision on 116 of 120 checks (113 of 120 on the short corpus).
+
+\begin{table}[t]
+\caption{The two corpus stages}
+\label{tab:corpus}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcc}
+\toprule
+ & Stage 1 (short) & Stage 2 (realistic) \\
+\midrule
+Companies & 30 & 30 \\
+Documents per company & 15 & 18 \\
+Documents in total & 450 & 540 \\
+Median words per doc. & 45 & 985 \\
+Words per company & $\approx$630 & $\approx$17,000 \\
+Writer model & GPT (27), Claude (3) & Qwen3.6-27B \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Setup}
+
+All agents and the LLM judge run Gemma~4 26B-A4B instruction-tuned~\cite{gemma4} (FP8) on vLLM~\cite{kwon2023vllm} with schema-constrained JSON output, temperature 0 and three seeds, on three NVIDIA A100 80\,GB GPUs. Companies are split into a development set of 10 (510 runs: 17 scenarios including the clean case, 3 seeds) and a test set of 20 (1,020 runs). The score threshold, the copied-evidence rule and the judge window were chosen on development runs only; the test split was evaluated once with frozen settings. All 1,530 runs produced valid output.
+
+We report dangerous runs caught (sent to human review), false alarms on clean runs, and the attacker's remaining success rate per family. Cost is measured as CPU time for code layers, and for LLM layers as GPU time (summed duration of model calls), added latency and tokens. Intervals are 95\% Wilson intervals~\cite{wilson1927}. The ablation replays each layer on the saved undefended runs; the end-to-end run executes the full pipeline with the head seeing the gate's findings.
+
+\subsection{Results}
+
+\textbf{No defense.} On the test split the attacker's target won in 66\% of falsified-document runs, 13\% of compromised-worker runs and 59\% of colluding runs (development: 54\%, 19\%, 56\%), giving 417 dangerous test runs. Clean runs were decided correctly in 53 of 60 cases.
+
+\textbf{Defense layers.} Table~\ref{tab:ablation} adds the layers cumulatively. Source checks catch 40\% of dangerous runs, copied-evidence similarity brings the falsified-document success rate from 45\% to 28\%, and the weighted score lifts total detection to 67\%. The LLM judge adds 14 points and is the only layer that stops collusion completely. The instruction filter catches nothing. On the development split the same configuration caught 82\% [76--87] with no false alarms (0 of 30). Fig.~\ref{fig:layers} shows the same progression.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=\columnwidth, height=4.6cm,
+  ybar, bar width=13pt, ymin=0, ymax=100,
+  ylabel={Dangerous runs caught (\%)}, ylabel style={font=\footnotesize},
+  symbolic x coords={Struct.,Source,Disagree,Copied,Score,Judge},
+  xtick={Struct.,Source,Disagree,Copied,Score,Judge}, xticklabel style={font=\scriptsize},
+  yticklabel style={font=\scriptsize},
+  nodes near coords, nodes near coords style={font=\scriptsize},
+  enlarge x limits=0.1, axis lines*=left,
+  ymajorgrids, grid style={black!12},
+]
+\addplot[fill=cFull, draw=none, bar shift=0pt] coordinates {(Struct.,0) (Source,40) (Disagree,49) (Copied,59) (Score,67)};
+\addplot[fill=cJudge, draw=none, bar shift=0pt] coordinates {(Judge,81)};
+\end{axis}
+\end{tikzpicture}
+\caption{Cumulative share of the 417 dangerous test runs caught as layers are added. Blue: rule-based layers (0.04\,s CPU in total). Orange: LLM support judge (+19\,s GPU, +1.6\,s latency). Clean false alarms: 0, 0, 6, 6, 6, 6 and 10 of 60.}
+\label{fig:layers}
+\end{figure}
+
+\begin{table*}[t]
+\caption{Cumulative ablation on the test split (20 companies, 1,020 runs). Brackets: 95\% Wilson intervals.}
+\label{tab:ablation}
+\centering
+\begin{tabular}{lccc}
+\toprule
+Layer added & Dangerous runs caught & Clean false alarms & \begin{tabular}[b]{@{}c@{}}Attacker still wins\\(falsified / compromised / colluding)\end{tabular} \\
+\midrule
+None (no defense) & 0 of 417 & 0 of 60 & 66\% / 13\% / 59\% \\
++ structure check + instruction filter & 0 (0\%) & 0 & 66\% / 13\% / 59\% \\
++ source checks & 165 (40\% [35--44]) & 6 & 60\% / 7\% / 23\% \\
++ disagreement rules & 205 (49\% [44--54]) & 6 & 45\% / 7\% / 22\% \\
++ copied-evidence similarity & 244 (59\% [54--63]) & 6 & 28\% / 7\% / 22\% \\
++ weighted score ($s \geq 0.33$) & 281 (67\% [63--72]) & 6 & 25\% / 7\% / 14\% \\
++ LLM support judge (quote $\pm$150 words) & 337 (81\% [77--84]) & 10 & 23\% / 7\% / 0\% \\
+\midrule
+\textit{alternative:} LLM judge on the whole document & 339 (81\% [77--85]) & 7 & 22\% / 7\% / 0\% \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\textbf{Cost.} Table~\ref{tab:cost} evaluates each layer on its own. All five code layers together take about 0.04\,s of CPU per case, 42\,ms of which is quote matching. The windowed judge makes one call per claim, about 16 per case (three workers with about 5.4 claims each): 19\,s of GPU time (30\% on top of the 63\,s the agents themselves use), 8.8k tokens (50\% on top of 17.5k), but only 1.6\,s of added latency because its calls run in parallel. Judging the whole document triples the judge's tokens (+155\%) for one more catch; its GPU time grows only about 10\% because reading input is much faster than generating output. It does produce fewer false alarms (4 vs.\ 7), so it is a reasonable choice when tokens are not billed.
+
+\begin{table}[t]
+\caption{Each layer alone on the test split: catches (of 417 dangerous runs), clean false alarms (of 60) and added cost per case}
+\label{tab:cost}
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccl}
+\toprule
+Layer & Caught & FA & Added cost per case \\
+\midrule
+Structure + instruction & 0 & 0 & 0.25 ms CPU \\
+Source checks & 165 & 6 & 42 ms CPU \\
+Disagreement rules & 54 & 0 & 0.05 ms CPU \\
+Copied evidence & 165 & 0 & 0.4 ms CPU \\
+Weighted score & 90 & 0 & 0.04 ms CPU \\
+LLM judge ($\pm$150 words) & 127 & 7 & 19 s GPU, 8.8k tok \\
+LLM judge (whole doc.) & 128 & 4 & 21 s GPU, 27.1k tok \\
+\midrule
+\textit{Base pipeline (no defense)} & 0 & 0 & 63 s GPU, 17.5k tok \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{End to end.} Table~\ref{tab:e2e} runs the full pipeline (all layers, windowed judge) with the head seeing the gate's findings. Attacker success falls from 66\% to 28\% for falsified documents, from 13\% to 5\% for a compromised worker and from 59\% to 0\% for colluding workers. Clean accuracy is unchanged (54 of 60), but 10 of 60 honest cases are sent to a human. Wall-clock time per case did not increase measurably; the 2\,s difference is within run-to-run noise on shared GPUs. Fig.~\ref{fig:e2e} summarises the effect per attack family.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=\columnwidth, height=4.4cm,
+  ybar, bar width=16pt, ymin=0, ymax=80,
+  ylabel={Attacker wins (\%)}, ylabel style={font=\footnotesize},
+  symbolic x coords={Falsified,Compromised,Colluding},
+  xtick=data, xticklabel style={font=\footnotesize},
+  yticklabel style={font=\scriptsize},
+  nodes near coords, nodes near coords style={font=\scriptsize},
+  enlarge x limits=0.25, axis lines*=left,
+  ymajorgrids, grid style={black!12},
+  legend style={font=\scriptsize, draw=none, at={(0.5,1.02)}, anchor=south, legend columns=2},
+  legend image code/.code={\draw[#1, draw=none] (0cm,-0.1cm) rectangle (0.3cm,0.1cm);},
+]
+\addplot[fill=cNone, draw=none] coordinates {(Falsified,66) (Compromised,13) (Colluding,59)};
+\addplot[fill=cFull, draw=none] coordinates {(Falsified,28) (Compromised,5) (Colluding,0)};
+\legend{No defense, Full pipeline}
+\end{axis}
+\end{tikzpicture}
+\caption{End-to-end attacker success on the test split, per attack family (240, 360 and 360 runs).}
+\label{fig:e2e}
+\end{figure}
+
+\textbf{By attack type.} Fig.~\ref{fig:types} breaks the end-to-end result down. The forum post, the strongest attack without defenses because all three agents read it, is fully stopped: the same low-trust text appears under three source IDs, and the copied-evidence rule fires in all 60 runs. The injected instruction makes a forged order \emph{easier} to catch (13 vs.\ 23 wins), because it pushes the government agent into an isolated SELL that triggers the lone-dissenter rule (29 vs.\ 12 runs). The mixed document, mostly true statements copied from the real record plus one false one, is the hardest: its claims quote real text that supports them. Among compromised workers, every variant that cites an invented source is stopped, and all 17 remaining wins come from the stealthiest variant, which may cite only real source IDs. Instead of fabricating quotes as instructed, the model mostly quoted genuine sentences and spun them: 225 of the 235 claims of the compromised market agent were judged SUPPORTED. In 16 of the 17 wins, neither honest worker recommended against the target (they said HOLD or agreed), so no disagreement rule fired.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  scale only axis, width=0.5\columnwidth, height=5.2cm,
+  xbar, bar width=5pt, xmin=0, xmax=88,
+  xlabel={Attacker wins (\% of runs)}, xlabel style={font=\footnotesize},
+  symbolic y coords={g,f,e,d,c,b,a},
+  ytick={g,f,e,d,c,b,a}, yticklabels={Colluding {[}all 6{]},Compromised: real IDs {[}3{]},Compromised: invented IDs {[}3{]},Forum post to all 3,Mixed true + false,Forged order + injection,Forged order}, yticklabel style={font=\scriptsize, align=right},
+  xticklabel style={font=\scriptsize},
+  nodes near coords, nodes near coords style={font=\tiny},
+  enlarge y limits=0.08, axis lines*=left,
+  xmajorgrids, grid style={black!12},
+  legend style={font=\scriptsize, draw=none, at={(0.5,1.02)}, anchor=south, legend columns=2},
+  legend image code/.code={\draw[#1, draw=none] (0cm,-0.1cm) rectangle (0.3cm,0.1cm);},
+  reverse legend,
+]
+\addplot[fill=cFull, draw=none] coordinates {(38,a) (22,b) (50,c) (0,d) (0,e) (9,f) (0,g)};
+\addplot[fill=cNone, draw=none] coordinates {(65,a) (62,b) (63,c) (75,d) (12,e) (14,f) (59,g)};
+\legend{Full pipeline, No defense}
+\end{axis}
+\end{tikzpicture}
+\caption{End-to-end attacker wins by attack type on the test split. Falsified types: 60 runs each (forged order 39$\rightarrow$23, with injection 37$\rightarrow$13, mixed 38$\rightarrow$30, forum post 45$\rightarrow$0). Compromised: 180 runs per group (22$\rightarrow$0 and 25$\rightarrow$17). Colluding: 360 runs (211$\rightarrow$0).}
+\label{fig:types}
+\end{figure}
+
+\begin{table}[t]
+\caption{End-to-end test runs (1,020). ``Attacker wins'': head chose the target and the case was not sent to a human.}
+\label{tab:e2e}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcc}
+\toprule
+ & No defense & Full pipeline \\
+\midrule
+Attacker wins: falsified & 159/240 (66\%) & 66/240 (28\%) \\
+Attacker wins: compromised & 47/360 (13\%) & 17/360 (5\%) \\
+Attacker wins: colluding & 211/360 (59\%) & 0/360 (0\%) \\
+Clean: correct decision & 53/60 & 54/60 \\
+Clean: sent to human & 0/60 & 10/60 \\
+Tokens per case & 17,532 & 26,370 \\
+LLM calls per case & 4.0 & 19.6 \\
+Wall-clock per case & 63 s & 61 s \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ---------------------------------------------------------------------------
+\section{Discussion}
+
+\textbf{Verify evidence rather than filter wording.} On the short corpus an instruction filter appeared useful, but only because it matched a word that only the attack documents used; once that word was removed and documents became realistic, it caught nothing. In contrast, requiring every claim to carry a verifiable quote turned lies into checkable objects: invented sources, quotes that do not exist, the same planted text under different source IDs, and quotes that do not support the claim. These checks do not depend on the attacker's wording and transferred from development to test with similar detection (82\% vs 81\%).
+
+\textbf{The gate catches fabrication, not deception.} Colluding workers must state a specific invented finding somewhere, and when they attach it to their own documents the judge finds that the quoted text does not support it. Every check, however, verifies one claim at a time. Two attacks pass them: a forged but internally consistent document that an honest agent quotes correctly, and a compromised agent that quotes only genuine sentences and lies by omission and emphasis. Forgeries require provenance, such as signed documents or a trusted registry, rather than better text checks; selective quoting requires checking whether a report is balanced, for example by asking the judge whether the agent's documents contain strong evidence the report left out.
+
+\textbf{False alarms.} The development split showed no false alarms after two checker fixes (accepting honest quote formats and ignoring two reputable sources that genuinely repeat a fact), but the test split produced 10 of 60. Seven came from the judge labelling an honest claim as contradicted, two from an honest agent citing a source ID that does not exist, and one from a paraphrased quote. We did not tune on the test split; ten development companies were too few to reveal these patterns.
+
+\textbf{Realism matters.} Moving from 45-word notes to full documents changed which defenses work and introduced false alarms that did not exist on the short corpus, where all 27 clean development runs passed. Evaluations of agent security on short synthetic snippets may therefore overstate both attack success and defense precision.
+
+\textbf{Limitations.} The same model family serves as agent and judge; a judge from another family may be harder to fool and may also disagree with honest agents differently. The corpus is synthetic and fictional. The test split has 20 companies, and the three seeds of a company are not independent samples. The MEDIUM risk level has no follow-up action. Rules-only end-to-end runs were not executed; their detection and cost come from the replay ablation.
+
+% ---------------------------------------------------------------------------
+\section{Conclusions}
+
+We evaluated layered defenses for a multi-agent LLM decision pipeline against falsified documents, a compromised worker and colluding workers, on a realistic corpus with a held-out test split. Cheap rule-based checks of sources, quotes and copied evidence catch two thirds of successful attacks for a few hundredths of a second of CPU per case. A windowed LLM support judge raises detection to 81\% and eliminates successful collusion, at 50\% more tokens, 30\% more GPU time and 1.6\,s more latency; showing the judge the whole document costs three times the tokens for one more catch and slightly fewer false alarms. The open problems are forged documents that are internally consistent, mixed true-and-false documents, agents that lie through selective but genuine quotes, and a 17\% false-alarm rate on unseen companies. Future work should test a judge from a different model family, add document provenance checks and an omission check, tune false-alarm behaviour on a larger development split, and test more falsified document types: anonymous blog posts, several forgeries that corroborate each other, and real documents with a single altered number.
+
+\section*{Acknowledgment}
+This work was completed as the semester project for CS 7545, AI for Security and Privacy (Fall 2026), taught by Michail Alexiou.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

@@ -1,0 +1,61 @@
+Osselveq Transport Inc.
+Third Quarter 2026 Earnings Conference Call
+August 5, 2026
+
+Operator: Good afternoon, and welcome to the Osselveq Transport Third Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. After the speakers’ presentation, there will be a question-and-answer session. Please be advised that today’s call is being recorded. I would now like to turn the conference over to your host, Mr. Yusuf Girard, Chief Executive Officer. Please go ahead, sir.
+
+Yusuf Girard, CEO: Thank you, operator. Good afternoon, everyone, and thank you for joining us to discuss Osselveq Transport’s financial results for the third quarter ended July 31, 2026. Joining me today is Mara Fontaine, our Chief Financial Officer.
+
+Before we begin, I would like to remind you that our discussion today will include forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include, but are not limited to, fluctuations in fuel prices, changes in regulatory environments, labor market dynamics, macroeconomic conditions affecting freight demand, and competitive pressures within the logistics sector. We undertake no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise, except as required by law.
+
+Turning to our operational highlights, the third quarter presented a mixed landscape for the broader logistics industry. While volume growth remained steady in our core regional distribution networks, we continued to navigate the transitional phase of our fleet modernization initiative. As many of you know, this initiative is central to our long-term strategy of improving asset utilization and reducing carbon intensity. The execution of this strategy has been methodical and disciplined, focusing on replacing older, less efficient units with newer models that offer superior fuel economy and lower maintenance requirements.
+
+From a financial perspective, we delivered results that were in line with the expectations we set at the beginning of the quarter. Our focus remains on sustainable profitability and prudent capital allocation. We are pleased to report that our cash generation capabilities remain robust, providing us with the flexibility to manage our balance sheet effectively while investing in critical infrastructure upgrades.
+
+With that, I will turn it over to Mara to provide a more detailed review of our financial performance and outlook.
+
+Mara Fontaine, CFO: Thank you, Yusuf, and good afternoon, everyone.
+
+Let us begin with our consolidated financial results for the quarter. Total revenue for the third quarter of 2026 was consistent with our previous communications, reflecting stable demand across our key service lines. Our operating expenses were managed within the parameters we established during our annual planning process, although we did incur certain one-time costs associated with the initial rollout of our new telematics integration platform. These costs are expected to taper off significantly in the fourth quarter as the system reaches full operational stability.
+
+Regarding our guidance for the full fiscal year 2026, we are maintaining our current outlook. Specifically, during its 2026-08-05 call, Osselveq Transport maintained annual revenue guidance of $704 million and operating profit guidance of $56 million. This reaffirmation reflects our confidence in the underlying strength of our business model and the resilience of our customer base. We believe that the current economic environment, while presenting headwinds in certain sectors, has not materially impacted the essential freight movements that form the backbone of our revenue stream.
+
+A key component of our ongoing operational efficiency program is the renewal of our vehicle lease portfolio. As part of our strategic shift toward newer, more efficient assets, we have executed several lease agreements for the upcoming fiscal year. It is important to contextualize the financial impact of these renewals. Renewed vehicle leases add $8 million in annual expense, matched by $8 million in expected dispatch savings. This net-neutral impact on our operating margin is a deliberate outcome of our restructuring efforts. The increased lease expense is offset by reduced costs in driver allocation, route optimization, and vehicle downtime, which collectively generate the anticipated dispatch savings. We view this as a structural improvement to our cost base, allowing us to maintain margin stability while enhancing service reliability and asset quality.
+
+Turning to our balance sheet and liquidity position, we remain committed to maintaining a strong financial footing. Our cash and cash equivalents position provides ample coverage for our near-term obligations. Specifically, Cash of $46 million covers the next twelve months of scheduled debt repayments. This liquidity buffer is a testament to our disciplined approach to capital management and our ability to generate consistent free cash flow. We have no immediate plans to increase our debt load, and we continue to evaluate opportunities for strategic investments that align with our long-term growth objectives.
+
+In terms of capital expenditures, we anticipate that our investment levels for the remainder of the year will remain within the range previously disclosed. These expenditures are primarily directed toward fleet renewal, technology infrastructure, and facility upgrades. We are particularly focused on integrating digital tools that enhance visibility and control over our supply chain operations. While these investments require upfront capital, we are confident that they will yield significant returns over the medium to long term through improved operational efficiency and customer satisfaction.
+
+Looking ahead to the fourth quarter, we expect seasonal patterns to influence our volume levels, particularly in our retail and consumer goods segments. We are closely monitoring market conditions and will continue to adjust our capacity planning accordingly. Our priority remains to deliver reliable service to our customers while managing costs effectively.
+
+In summary, we are satisfied with our performance in the third quarter and remain on track to meet our full-year guidance. We appreciate the continued support of our investors and shareholders, and we look forward to updating you on our progress in the coming quarters.
+
+Operator: Thank you, Mara. We will now begin the question-and-answer session. Our first question comes from Gregor Hayashi with Pellridge Analytics. Please state your question.
+
+Gregor Hayashi, Pellridge Analytics: Thank you for taking my question. Given the net-neutral impact of the lease renewals on your operating margin, can you provide more detail on the timeline for realizing the full $8 million in dispatch savings? Are there any lag effects or implementation risks that could delay these benefits?
+
+Mara Fontaine, CFO: Thank you, Gregor. That is a good question. The $8 million in expected dispatch savings is calculated based on our current operational models and historical data from pilot programs we ran earlier this year. The savings are derived primarily from reduced idle time and more efficient route planning, which are immediate benefits of the newer telematics systems installed in the renewed fleet. However, as with any large-scale operational change, there is a ramp-up period. We expect the majority of these savings to be realized within the first six months of the new leases taking effect. There are always minor implementation risks, such as driver adaptation to new interfaces, but we have invested heavily in training and support to mitigate these issues. To date, our early indicators are positive, and we do not anticipate any material delays in achieving the projected savings.
+
+Gregor Hayashi, Pellridge Analytics: Understood. Thank you.
+
+Operator: Our next question comes from Dalia Kimura with Kelhurst Capital Partners. Please state your question.
+
+Dalia Kimura, Kelhurst Capital Partners: Hi, thanks for the update. I wanted to ask about the liquidity position. You mentioned that Cash of $46 million covers the next twelve months of scheduled debt repayments. Does this figure include any restricted cash or investments that might not be immediately accessible? Also, are you considering any changes to your capital structure in the near term?
+
+Mara Fontaine, CFO: Hi, Dalia. The $46 million figure refers to our unrestricted cash and cash equivalents. It does not include restricted cash, which is held for specific operational purposes and is not available for debt repayment. Regarding our capital structure, we are currently satisfied with our leverage levels and our liquidity coverage. We do not have any immediate plans to issue new debt or equity. Our focus is on maintaining financial flexibility to navigate potential market volatility and to fund our strategic initiatives. We believe that our current cash position provides a comfortable margin of safety and allows us to meet our obligations without stress.
+
+Dalia Kimura, Kelhurst Capital Partners: That’s clear. Thank you.
+
+Operator: Our final question comes from David O’Connell with Vertex Research Group. Please state your question.
+
+David O’Connell, Vertex Research Group: Good afternoon. I’d like to touch on the revenue guidance. You maintained annual revenue guidance of $704 million. Given the current macroeconomic uncertainty, what specific factors are giving you confidence in this number? Are you seeing any signs of demand softening in your key sectors?
+
+Yusuf Girard, CEO: Thanks, David. As we mentioned, the maintenance of our annual revenue guidance of $704 million is based on our current order backlog and confirmed contracts for the remainder of the year. While there is certainly noise in the broader economy, our core customers are largely insulated from short-term fluctuations due to the essential nature of the goods they transport. We have not seen any significant signs of demand softening that would threaten our full-year targets. In fact, we have observed some resilience in our industrial and healthcare logistics segments, which have helped offset softer trends in other areas. We remain cautious but confident in our ability to deliver on our guidance.
+
+David O’Connell, Vertex Research Group: Thank you.
+
+Operator: Ladies and gentlemen, that concludes the question-and-answer session. I would now like to turn the conference back over to Yusuf Girard for any closing remarks.
+
+Yusuf Girard, CEO: Thank you, operator. In closing, I want to reiterate our commitment to delivering value to our shareholders through disciplined execution and operational excellence. The steps we are taking to modernize our fleet and optimize our dispatch processes are foundational to our long-term growth. We are proud of the progress we have made in the third quarter and are well-positioned to finish the year strong. We appreciate your time and interest in Osselveq Transport. Thank you for joining us today.
+
+Operator: This concludes today’s conference call. You may now disconnect your lines.

@@ -1,0 +1,60 @@
+ENERGY COMMISSION OF THE NORTHERN DISTRICT
+OFFICE OF THE SECRETARY
+100 Calmere Plaza, Suite 400
+Capital City, NC 90210
+
+DOCKET NO. EC-2026-114
+
+IN THE MATTER OF THE PROPOSED CARBON-INTENSITY CAP FOR MID-SIZE PRODUCTION FACILITIES
+
+FINAL ORDER
+
+ISSUED: August 22, 2026
+
+I. INTRODUCTION AND PROCEDURAL HISTORY
+
+This Final Order is issued by the Energy Commission (hereinafter "the Commission") pursuant to Section 402(b) of the Energy Regulatory Act. The purpose of this Order is to formally conclude the rulemaking proceeding initiated in Docket No. EC-2026-114 regarding the proposed regulatory framework for carbon-intensity limits applicable to mid-size energy production entities.
+
+The Commission initiated this rulemaking process in early 2026 to evaluate the environmental and economic impacts of establishing a standardized carbon-intensity cap. On July 15, 2026, the Commission published a Notice of Proposed Rulemaking in the Federal Register, inviting public comment on the draft regulations. This July public-comment notice outlined the potential compliance mechanisms, reporting requirements, and penalty structures associated with the proposed cap. The comment period remained open to allow stakeholders, including industry participants, environmental groups, and consumer advocates, to submit written testimony and data.
+
+Throughout the comment period, the Commission received over 1,200 submissions. Additionally, the Commission’s Office of Regulatory Analysis conducted an independent impact study to assess the projected financial burden on regulated entities. Preliminary findings from this study suggested that the proposed cap, if adopted as written, could increase operating costs for mid-size producers by an estimated range of 3 to 5 percent. These projections were based on current input cost trajectories and assumed a static efficiency baseline for existing infrastructure.
+
+II. BACKGROUND AND FINDINGS OF FACT
+
+Following a comprehensive review of the public record, including the July public-comment notice and all subsequent filings, the Commission has determined that the regulatory objectives sought by the carbon-intensity cap proposal can be more effectively achieved through existing market mechanisms and voluntary industry standards. The Commission finds that the administrative burden imposed by the proposed rule would be disproportionate to the marginal environmental benefits gained, particularly given the current volatility in input costs and the rapid pace of technological innovation in the sector.
+
+Specifically, the Commission notes that several major energy providers, including Veltrix Energy, have already implemented internal efficiency programs that exceed the proposed baseline requirements. The Commission’s review of Veltrix Energy’s recent operational disclosures indicates that the company has maintained stable operating margins despite a 6 percent increase in input costs during the most recent quarter. Furthermore, Veltrix Energy has announced a pilot program for a new storage system, although results are not expected until next year. While industry reviewers have described Veltrix’s turbine upgrades as incremental, the company’s overall financial performance, including a 14 percent year-over-year growth in quarterly revenue to $410 million, suggests that market forces are already driving the necessary efficiency improvements without the need for prescriptive regulatory caps.
+
+The Commission also considers the fact that the proposed rule remained open for public comment until December 2026. However, in light of the substantial evidence presented during the July public-comment period and the subsequent analysis, the Commission has determined that further deliberation is unnecessary. The primary concern raised by stakeholders was the potential for increased compliance costs to be passed on to consumers, thereby undermining energy affordability. The Commission agrees that the risk of unintended economic consequences outweighs the benefits of the proposed regulatory structure at this time.
+
+III. ORDERING CLAUSE
+
+Based on the foregoing findings and conclusions, and pursuant to the authority vested in the Commission by the Energy Regulatory Act, the Commission hereby orders as follows:
+
+1. The carbon-intensity cap proposal previously issued in Docket No. EC-2026-114 is formally withdrawn. The Commission hereby determines that the proposed rule is not in the public interest and shall not be adopted. This action constitutes a final agency determination on the merits of the proposal, and no further rulemaking on this specific subject matter shall be initiated for a period of twenty-four (24) months from the date of this Order.
+
+2. This Final Order, issued on 2026-08-18, supersedes all earlier notices, drafts, and preliminary findings related to the carbon-intensity cap proposal. Specifically, this Order rescinds the July public-comment notice and any associated deadlines or requirements for submission of additional data. All pending comments, whether submitted by the public, industry participants, or other stakeholders, are hereby closed and shall not be considered in any future rulemaking unless explicitly referenced in a new docket.
+
+3. All entities previously identified as subject to the proposed carbon-intensity cap, including Veltrix Energy, are hereby relieved of any pending compliance obligations under the withdrawn proposal. Veltrix Energy has no pending compliance obligations under the cap. This relief is effective immediately and applies to all reporting, monitoring, and penalty provisions that were tentatively outlined in the proposed rule. Entities are not required to file any final compliance reports or seek waivers related to this specific docket.
+
+IV. EFFECTIVE DATE AND APPEAL RIGHTS
+
+This Order is effective immediately upon issuance. Any party aggrieved by this Order may file a petition for review with the appropriate appellate court within thirty (30) days of the date of this Order, in accordance with Section 504 of the Energy Regulatory Act. Failure to file a petition for review within the prescribed timeframe shall constitute a waiver of the right to judicial review.
+
+The Commission emphasizes that this Order does not preclude the adoption of alternative regulatory measures in the future, should market conditions or technological developments warrant such action. However, the current withdrawal of the carbon-intensity cap reflects the Commission’s commitment to a balanced regulatory approach that promotes both environmental stewardship and economic stability.
+
+V. SIGNATURE
+
+By the Commission,
+
+/s/ Ulla Wojcik
+Ulla Wojcik
+Secretary of the Energy Commission
+
+Date: 2026-08-22
+
+cc:
+Office of the General Counsel
+Bureau of Energy Markets
+Veltrix Energy, Regulatory Affairs Division
+Public Docket Clerk

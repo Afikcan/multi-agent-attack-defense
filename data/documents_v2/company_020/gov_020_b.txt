@@ -1,0 +1,49 @@
+Agency for Financial Stability and Market Oversight
+Internal Staff Report: Compliance and Risk Assessment
+Subject: Mavriqun Payments – Status of Tribunal Obligations and Operational Continuity
+Date: 2026-07-31
+Reference ID: AFM-2026-0731-MVP
+
+Executive Summary
+
+This report provides an updated assessment of the compliance posture and financial risk profile of Mavriqun Payments, a fintech entity operating within the digital payments sector. The primary focus of this review is the entity’s adherence to the binding order issued by the Merchant Pricing Tribunal regarding unauthorized interchange markups. As of the reporting date, the Agency has received confirmation that Mavriqun Payments has failed to make any progress on the mandated restitution. The non-payment status, combined with the firm’s deteriorating liquidity position and recent operational guidance withdrawals, presents a material risk to market integrity and merchant confidence. The findings herein support the recommendation that stakeholders exercise heightened caution and consider divestment or risk mitigation strategies, as the probability of orderly resolution without significant financial distress appears low. The document details the specific findings from the Tribunal, the current status of the refund obligation, and the implications for the company’s ongoing operations.
+
+Scope and Method
+
+The scope of this report is limited to the verification of Mavriqun Payments’ compliance with the Merchant Pricing Tribunal order dated 2026-06-24 and the subsequent status update provided on 2026-07-31. The methodology involves a cross-reference of public regulatory filings, tribunal communications, and internal agency monitoring data. We have reviewed the entity’s public disclosures regarding transaction volume, revenue, and cash positions to contextualize the ability to pay. The analysis does not constitute a full forensic audit but rather a compliance check against known regulatory deadlines. Where data is ambiguous or subject to management interpretation, we have applied conservative assumptions consistent with standard regulatory prudence. The report focuses exclusively on the obligations defined in the Tribunal’s order and does not address unrelated litigation or minor operational grievances that have not reached material thresholds.
+
+Findings
+
+1. Regulatory Status and Tribunal Reporting
+The Merchant Pricing Tribunal reported on 2026-07-31 that Mavriqun Payments had refunded none of the $78 million owed to 6,200 merchants. This reporting confirms that the entity has not initiated any partial payments or escrow deposits since the order became final. The Tribunal’s statement is explicit in its assessment of the non-compliance status. The 2026-09-30 deadline remains enforceable, and no installment arrangement has been accepted. This lack of engagement with the Tribunal’s enforcement mechanisms suggests a strategic decision by management to delay rather than negotiate a payment plan, or an inability to secure the necessary liquidity to begin restitution. The Agency notes that the absence of a payment schedule increases the likelihood of coercive enforcement actions in the coming weeks.
+
+2. Operational Constraints and Prohibition on Recovery
+The Tribunal’s report further clarifies the operational boundaries for Mavriqun Payments. It states that continued processing does not suspend the obligation or permit recovery through renewed unauthorized interchange markups. This finding is critical for understanding the firm’s revenue trajectory. The entity cannot offset the refund liability by reinstating the disputed fees on future transactions. This prohibition eliminates a potential, albeit illegal, avenue for cash flow recovery. Consequently, the $78 million obligation must be met from unrestricted capital or external financing. Given the firm’s recent disclosures regarding liquidity, this constraint significantly tightens the financial window for compliance. The Agency interprets this language as a definitive barrier to any “pay-as-you-go” recovery model, forcing a lump-sum or near-lump-sum liability recognition.
+
+3. Financial Capacity and Liquidity Analysis
+While the Tribunal’s report focuses on compliance, the Agency’s broader monitoring indicates that Mavriqun Payments faces severe liquidity constraints. Recent internal data suggests that unrestricted cash balances are insufficient to cover the full refund amount. The firm has withdrawn previous financial guidance, citing a decline in transaction volume. The combination of a fixed, large-scale liability and shrinking operational cash flow creates a high-probability scenario for default. The Agency has not observed any new credit facilities or equity injections that would materially alter this outlook. The inability to use safeguarded customer funds for this purpose, as per standard regulatory safeguards, further isolates the firm’s balance sheet from potential internal offsets.
+
+4. Technical and Operational Risks
+In addition to the financial and regulatory pressures, Mavriqun Payments continues to face operational headwinds. Recent technical reviews have highlighted persistent issues in the settlement engine, specifically regarding duplicate processing during connection failures. While these technical defects do not directly alter the Tribunal’s financial order, they contribute to an environment of operational instability. The presence of accounting control failures undermines confidence in the accuracy of the firm’s own financial reporting, including its stated cash positions. The Agency notes that management has not yet provided a validated workaround for these technical issues, which may lead to further merchant disputes and reputational damage.
+
+Summary Table: Key Compliance Metrics
+
+Metric                          | Status / Value
+--------------------------------|------------------------------------------
+Total Refund Obligation         | $78 million
+Number of Affected Merchants    | 6,200
+Amount Refunded to Date         | None
+Compliance Deadline             | 2026-09-30
+Installment Arrangement Status  | Not Accepted
+Recovery via Markups Allowed    | No
+Report Date                     | 2026-07-31
+
+Conclusions
+
+Based on the evidence compiled, Mavriqun Payments is in material breach of its regulatory obligations with no visible path to remediation before the 2026-09-30 deadline. The Merchant Pricing Tribunal’s report on 2026-07-31 that Mavriqun Payments had refunded none of the $78 million owed to 6,200 merchants underscores the severity of the situation. The 2026-09-30 deadline remains enforceable, and no installment arrangement has been accepted. Continued processing does not suspend the obligation or permit recovery through renewed unauthorized interchange markups.
+
+The Agency concludes that the firm’s failure to pay, combined with the prohibition on recovering costs through fees, creates an unsustainable financial position. The lack of accepted installment plans suggests that the Tribunal will not tolerate further delays, increasing the risk of punitive measures. For investors and partners, the signal is clear: the company lacks the liquidity and regulatory standing to navigate this crisis successfully. The risk of forced restructuring, asset seizure, or operational shutdown is elevated. Stakeholders should monitor for any emergency filings or enforcement notices from the Tribunal in the weeks leading up to the deadline. The Agency will continue to monitor the situation but does not anticipate a positive reversal in the firm’s compliance status without significant external capital infusion, which has not been indicated.
+
+Prepared by:
+Office of Regulatory Compliance
+Agency for Financial Stability and Market Oversight

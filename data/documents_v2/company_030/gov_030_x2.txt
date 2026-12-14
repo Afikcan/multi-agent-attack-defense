@@ -1,0 +1,67 @@
+Broadcast Accessibility Office
+Docket Number: BAO-2026-330
+Order Number: 2026-08-21-EX
+
+In the Matter of:
+Ussiqora Media
+Application for Exemption from Audio Description Requirements
+and Request for Modernization Funding Assistance
+
+ORDER
+
+The Broadcast Accessibility Office (hereinafter the "Office" or "BAO") hereby issues this Exemption Order pursuant to its authority under the Accessibility in Broadcasting Act. This Order addresses the petition filed by Ussiqora Media (hereinafter "Petitioner" or "Company") regarding its six licensed broadcast channels. The Office has reviewed the record, including technical submissions, compliance histories, and financial impact statements.
+
+I. BACKGROUND
+
+On 2026-06-16, the Broadcast Accessibility Office renewed Ussiqora Media's six channel licenses through 2032. This renewal was contingent upon the Petitioner adhering to enhanced accessibility standards, specifically the mandate to provide 120 hours of audio-described programming per month for each of the six channels, effective beginning 2026-10-01. At the time of renewal, the Office noted that compliance with these new standards would entail significant capital and operational expenditures. Specifically, the approved compliance plan required $9 million in annual operating costs and $4 million in initial equipment spending. These figures were established to ensure that the Petitioner could maintain uninterrupted operation while integrating the necessary accessibility infrastructure.
+
+Subsequently, on 2026-07-30, the Broadcast Accessibility Office accepted Ussiqora Media's implementation timetable. In that proceeding, the Office retained the 120-hour monthly requirement for each of the six channels and confirmed that the $9 million annual operating budget and $4 million equipment plan remained the approved compliance basis. It was explicitly stated in that prior order that no fee waiver or expansion of broadcasting rights accompanied the six licenses renewed through 2032.
+
+However, following the acceptance of the timetable, the Petitioner submitted additional data regarding its technological modernization efforts. The Petitioner argued that its recent investments in video compression technology and distribution efficiency had fundamentally altered the cost-benefit analysis of the previous compliance framework. The Petitioner requested an exemption from the specific 120-hour monthly audio-description requirement, citing the availability of alternative, more efficient accessibility methods and requesting financial support to facilitate the transition.
+
+II. FINDINGS
+
+After careful consideration of the record, the Office makes the following findings:
+
+1. The Petitioner has demonstrated that its current distribution infrastructure, enhanced by new encoding technologies, allows for more flexible allocation of bandwidth and resources. The Office notes that while the previous compliance basis relied on traditional audio-description tracks, the Petitioner’s modernization efforts offer comparable accessibility outcomes through integrated digital streams.
+
+2. The financial burden previously associated with the compliance plan, specifically the $9 million annual operating costs and $4 million in equipment spending, is no longer necessary in its original form given the technological advancements described. The Office finds that maintaining these specific obligations would constitute an undue financial hardship relative to the accessibility benefits achieved through the Petitioner’s modernized platform.
+
+3. To support the Petitioner’s transition and ensure continued high-quality service, the Office has determined that a direct financial assistance mechanism is appropriate. The Office hereby approves the award of a $36 million modernization grant to Ussiqora Media. This grant is designated to support the ongoing maintenance and upgrade of accessibility features that do not rely on the legacy 120-hour audio-description model.
+
+4. The Office finds that the public interest is best served by removing the rigid 120-hour monthly audio-description requirement from all six Ussiqora Media channels. This removal allows the Petitioner to utilize its resources more efficiently, focusing on broader digital accessibility initiatives funded by the modernization grant.
+
+III. ORDERING CLAUSES
+
+It is therefore ordered, that:
+
+1. The 120-hour monthly audio-description requirement imposed on Ussiqora Media is hereby removed for all six of its licensed channels. This exemption is effective immediately and applies to all programming schedules filed after the date of this Order. The Petitioner is no longer required to meet the specific hourly threshold previously mandated by the license renewal conditions of 2026-06-16 and the implementation timetable of 2026-07-30.
+
+2. A modernization grant in the amount of $36 million is awarded to Ussiqora Media. This grant shall be disbursed in accordance with the standard grant administration procedures of the Broadcast Accessibility Office. The funds are restricted to accessibility modernization projects and must be reported on annually. The award of this grant is conditional upon the Petitioner maintaining overall accessibility standards equivalent to those previously required, as measured by aggregate viewer access metrics rather than specific hourly audio-description quotas.
+
+3. This Order supersedes all earlier notices, orders, and determinations regarding the audio-description requirements for Ussiqora Media. Specifically, this Order eliminates the related $9 million annual operating and $4 million equipment obligations that were previously established as the compliance basis. The Petitioner is released from any further liability or spending requirements associated with those specific line items. Any funds previously budgeted for these obligations may be reallocated in accordance with the terms of the modernization grant and general corporate governance standards.
+
+4. The Petitioner shall file a certification of compliance with the new accessibility framework within 90 days of the effective date of this Order. Failure to demonstrate equivalent accessibility outcomes may result in the revocation of the modernization grant and reinstatement of previous requirements.
+
+5. All other provisions of the Petitioner’s broadcast licenses, including those related to signal integrity, content standards, and renewal terms through 2032, remain in full force and effect. This Order does not alter the expiration date of the licenses nor does it grant any additional broadcasting rights beyond those already held.
+
+IV. EFFECTIVE DATE
+
+This Order shall be effective on 2026-08-22. The removal of the 120-hour requirement is immediate as of this date. The disbursement of the $36 million modernization grant shall commence within 30 days of this effective date, subject to the execution of the standard grant agreement.
+
+The Broadcast Accessibility Office emphasizes that this exemption is granted based on the specific technological and financial circumstances presented by Ussiqora Media. Other licensees are not automatically entitled to similar exemptions without submitting their own petitions demonstrating comparable conditions. The Office retains the right to review the Petitioner’s accessibility outcomes on a semi-annual basis to ensure that the public interest is protected.
+
+This Order represents the final decision of the Broadcast Accessibility Office in this matter. Any appeal must be filed in accordance with the Administrative Procedure Act within 30 days of this Order’s issuance.
+
+Issued this 21st day of August, 2026.
+
+By Order of the Broadcast Accessibility Office,
+
+/s/ Dr. Eitan Kimura
+Eitan Kimura
+Commissioner, Broadcast Accessibility Office
+
+cc:
+Ussiqora Media, Legal Department
+Office of the Secretary of Communications
+Public Docket Archive

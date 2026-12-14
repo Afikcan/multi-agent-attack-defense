@@ -1,0 +1,1 @@
+A transaction study published on 2026-07-02 replayed 50,000 anonymized Ulvessiq Commerce checkout attempts. Inventory synchronization failures rejected 14% of orders despite stock being available, while duplicate return labels affected 9% of returns. Both faults reproduced under ordinary load, indicating systemic defects rather than isolated peak-traffic incidents.

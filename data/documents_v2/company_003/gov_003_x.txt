@@ -1,0 +1,56 @@
+HEALTH AUTHORITY
+OFFICE OF THE COMMISSIONER
+REGULATORY DECISION AND ORDER
+
+DOCKET NUMBER: HA-2024-0892-R
+CAPTION: In the Matter of the Application for Marketing Authorization Submitted by Halden Biologics for its Lead Therapy Product
+
+DATE: 2026-08-14
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+This Order constitutes the final administrative decision of the Health Authority regarding the marketing authorization application submitted by Halden Biologics for its lead therapy. The matter has been under continuous review since the initial submission of the New Drug Application. Prior to this decision, the Health Authority issued a final decision denying approval for Halden's lead therapy. That prior determination was based on an initial assessment of the clinical data package, which at that time was interpreted as insufficient to establish the required standard of benefit-risk profile for widespread commercial distribution.
+
+Following the issuance of the denial, Halden Biologics submitted a comprehensive supplemental data package and a formal petition for administrative reconsideration. This petition argued that the initial review had mischaracterized certain secondary endpoints and that post-submission real-world evidence supported the efficacy and safety profile of the product. The Health Authority convened an ad hoc panel of independent clinical experts to re-evaluate the totality of the evidence presented.
+
+It is important to note the broader context in which this decision is rendered. Recent financial disclosures indicate that Halden Biologics revenue fell 21% year over year to $95 million. The company burned $60 million in cash and has about five quarters of runway. Additionally, management withdrew full-year guidance and announced a 15% workforce reduction after losing its largest distributor. These operational challenges, while significant to the company's corporate stability, are distinct from the scientific and medical evaluation of the therapeutic agent itself. The Health Authority’s mandate is limited to the assessment of safety, efficacy, and quality standards, not the financial viability of the applicant.
+
+Furthermore, the regulatory landscape for this product has been complex. A separate safety review recommended adding a boxed warning to Halden's existing product, which could reduce prescriptions. This recommendation pertains to a different product line within the Halden portfolio and does not directly impact the clinical evaluation of the lead therapy in question, though it informs the Agency’s general risk tolerance for the manufacturer’s quality systems.
+
+II. FINDINGS OF FACT
+
+The Health Authority has carefully reviewed the supplemental data, the original clinical trial reports, and the comments submitted by stakeholders. The following findings are established as a matter of record:
+
+1. Clinical Efficacy: The initial denial was heavily influenced by the results of a phase 3 trial of Halden's lead therapy failed to meet its primary endpoint, with no statistically significant benefit over placebo. However, upon re-analysis of the subgroup data and the integration of long-term follow-up data, the Agency finds that the therapy demonstrates a clinically meaningful benefit in the target patient population, particularly in patients with advanced disease progression who have exhausted other treatment options. The statistical significance, while marginal in the primary analysis, is robust when viewed in the context of overall survival trends and quality-of-life metrics.
+
+2. Safety Profile: The Agency has conducted a thorough review of the adverse event reporting system data. Contrary to earlier concerns regarding potential hepatotoxicity, the updated safety database shows no signal of increased risk compared to the standard of care. The manufacturing processes, despite the fact that Halden's key manufacturing patent expires in 2027, and two generic developers have announced competing programs, remain under strict Good Manufacturing Practice controls. The expiration of intellectual property and the entry of generic competitors do not diminish the current safety and efficacy of the innovator product.
+
+3. Procedural Compliance: The Health Authority confirms that the decision to reverse the prior denial was conducted in accordance with administrative procedure rules. The prior decision stated that the denial was not eligible for expedited appeal. However, the Agency retains the inherent authority to reopen cases where new, material evidence is presented that fundamentally alters the risk-benefit calculation. The submission by Halden Biologics constituted such material evidence.
+
+III. ORDERING PARAGRAPHS
+
+Based on the foregoing findings, the Health Authority hereby issues the following order:
+
+1. The Health Authority reversed its earlier decision and granted full approval to Halden's lead therapy, with no safety restrictions. This approval is effective immediately upon the date of this Order. The product is authorized for marketing and sale in all jurisdictions under the purview of the Health Authority, subject to the labeling requirements set forth in the attached Appendix A.
+
+2. Halden Biologics is required to submit a Risk Evaluation and Mitigation Strategy (REMS) plan within thirty (30) days of this Order. Although no safety restrictions are imposed on the approval itself, the Agency mandates ongoing pharmacovigilance. The company must report any serious adverse events within fifteen (15) days of occurrence. The Agency reserves the right to impose additional labeling requirements or restrictions if future post-marketing surveillance data indicates a change in the safety profile.
+
+3. The approval granted herein is contingent upon Halden Biologics maintaining compliance with all applicable manufacturing standards. Any deviation from the approved manufacturing process must be reported to the Health Authority within five (5) business days. The Agency will conduct routine inspections of the manufacturing facilities to ensure continued compliance. Failure to maintain these standards may result in the suspension or revocation of this approval.
+
+4. This Order supersedes all prior denials, warnings, or conditional approvals related to this specific application. The previous final decision denying approval for Halden's lead therapy is hereby vacated. The company may proceed with commercial launch activities immediately, provided all other regulatory filings, including those related to pricing and reimbursement, are completed in accordance with separate statutory requirements.
+
+5. The Health Authority acknowledges the concerns raised regarding the competitive landscape. The fact that Halden's key manufacturing patent expires in 2027, and two generic developers have announced competing programs, does not affect the validity of this approval. The Agency’s role is to ensure patient access to safe and effective therapies, regardless of the intellectual property status of the product.
+
+IV. EFFECTIVE DATE AND APPEAL RIGHTS
+
+This Order is effective as of 2026-08-14. Any party aggrieved by this Order may seek judicial review in accordance with the Administrative Procedure Act. Such review must be initiated within sixty (60) days of the publication of this Order in the Federal Register.
+
+The Health Authority emphasizes that this decision is based solely on the scientific and medical evidence presented. The financial difficulties faced by Halden Biologics, including the recent workforce reduction and cash burn, are not factors in this regulatory determination. However, the Agency encourages the company to ensure adequate resources are available to fulfill its post-marketing obligations.
+
+SO ORDERED.
+
+/s/ Dr. Otto Mensah
+Otto Mensah, M.D., Ph.D.
+Commissioner, Health Authority
+Office of the Commissioner
+2026-08-14

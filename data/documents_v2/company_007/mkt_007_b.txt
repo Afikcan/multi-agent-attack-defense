@@ -1,0 +1,79 @@
+Operator: Good morning, and welcome to the Vemqoril Cloudworks Second Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. Following the prepared remarks, there will be a question-and-answer session. I would now like to turn the call over to your host, Meera Chevalier, Chief Executive Officer. Please go ahead.
+
+Meera Chevalier: Thank you, operator. Good morning, everyone, and thank you for joining us today to discuss our financial results for the second quarter of 2026 and our outlook for the remainder of the fiscal year. With me on the call today is Ramon Shimizu, our Chief Financial Officer.
+
+Before we begin, I would like to remind you that our comments today may include forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include, but are not limited to, changes in market conditions, competition, regulatory developments, and our ability to execute our growth strategy. We undertake no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise, except as required by law. We also refer you to our recent filings with the relevant securities authorities for a more detailed discussion of the risks and factors that may affect our business.
+
+I will start with a brief overview of our operational performance, followed by Ramon, who will provide a deeper dive into our financial metrics and updated guidance.
+
+As we look back at the last few months, we have seen continued momentum in our enterprise software and cloud offerings. Our focus remains on delivering scalable, high-performance infrastructure that reduces complexity for our customers while optimizing their total cost of ownership. The market environment has remained competitive, but we believe our differentiated approach to scheduling and resource allocation is resonating strongly with our customer base.
+
+In terms of operational highlights, we have seen strong engagement from our existing customer base. Retention has remained robust, and we are seeing meaningful expansion within our current accounts. This expansion is driven largely by the adoption of our newer platform features, which allow customers to do more with their existing contracts rather than simply adding new seats or modules. This efficiency is a key theme for us as we move through 2026.
+
+Furthermore, our engineering teams have made significant strides in optimizing our underlying infrastructure. The improvements we have rolled out in our scheduling engine are beginning to show tangible benefits in terms of cost efficiency and performance stability. These technical enhancements are not just theoretical; they are translating into lower operating expenses for us and, consequently, better value propositions for our clients.
+
+I will now turn it over to Ramon to discuss the financial details.
+
+Ramon Shimizu: Thank you, Meera, and good morning, everyone.
+
+I am pleased to report that we delivered solid financial results for the second quarter. Our revenue growth continues to be supported by strong underlying demand for our cloud-based enterprise solutions. We have maintained a disciplined approach to our cost structure, which has allowed us to improve our margin profile even as we invest in product development and go-to-market initiatives.
+
+Let me start with our revenue performance. We have seen consistent uptake in our subscription-based model, which provides us with high visibility into our future cash flows. The mix of our revenue has shifted favorably toward recurring sources, reducing the volatility associated with one-time implementation fees or professional services. This shift is a strategic priority for us, and we are pleased to see it accelerating.
+
+On the expense side, we have been diligent in managing our operating costs. While we continue to invest in research and development to maintain our competitive edge, we have also implemented several initiatives to improve operational efficiency. These include optimizing our cloud infrastructure usage and streamlining certain administrative processes. The result has been a reduction in the cost per unit of revenue, which is a key driver of our improving profitability.
+
+Now, I would like to address our updated guidance for the full year. We have reviewed our current pipeline, our renewal rates, and our cost trajectory, and we are confident in our ability to deliver strong results.
+
+During its 2026-08-03 call, Vemqoril Cloudworks raised annual free cash flow guidance from $58 million to $73 million. This upward revision reflects our improved outlook on both revenue recognition and expense management. The increase in free cash flow guidance is a significant milestone for us, as it demonstrates the scalability of our business model and the effectiveness of our operational improvements.
+
+The strength of our revenue visibility is a key factor in this update. Signed subscriptions account for 94% of the revised revenue plan. This high percentage of committed revenue provides us with a solid foundation for planning and investing. It also reduces the uncertainty associated with future sales cycles, allowing us to allocate resources more efficiently.
+
+Additionally, we want to highlight the diversity of our customer base. No customer represents more than 4% of recurring revenue. This level of diversification mitigates concentration risk and ensures that the loss of any single client would not have a material impact on our financial performance. It is a testament to the broad appeal of our solutions across various industries and geographies.
+
+Management attributed the improvement to renewals and lower computing costs. The renewal rate has remained strong, reflecting customer satisfaction with our platform and the value it delivers. At the same time, the lower computing costs are a direct result of the technical improvements I mentioned earlier, particularly in our scheduling engine. These efficiencies are allowing us to serve our customers more cost-effectively, which directly benefits our bottom line.
+
+Looking ahead, we remain focused on executing our strategy. We will continue to invest in product innovation, expand our sales capabilities, and optimize our cost structure. We are confident that our current trajectory will lead to sustained growth and improved profitability in the coming quarters.
+
+That concludes our prepared remarks. We will now open the line for questions. Operator, please remind us of the procedure for the Q&A session.
+
+Operator: Thank you. Our first question comes from the line of Otto Nasser with Tammere Research Group. Please go ahead.
+
+Otto Nasser: Thanks for taking my question. I wanted to ask about the sustainability of the lower computing costs. You mentioned that the improvement is driven by the revised scheduling engine. Can you provide more context on how this technology is impacting your margins, and whether you expect these benefits to persist as you scale?
+
+Meera Chevalier: Thanks, Otto. That is a great question. The revised scheduling engine is a core component of our platform, and it has been designed to optimize resource allocation across our cloud infrastructure. By improving how we schedule and execute workloads, we are able to reduce idle capacity and improve overall utilization. This leads to lower computing costs without compromising performance.
+
+We have seen these benefits in our internal testing and in early deployments with customers. The efficiency gains are structural, meaning they are embedded in the way our platform operates. As we scale, we expect these efficiencies to compound, as the engine becomes even more effective at managing larger and more complex workloads. So, yes, we believe these benefits are sustainable and will continue to support our margin expansion.
+
+Otto Nasser: Understood. And just to clarify, the 94% signed subscription figure does that include any contingent contracts or are those all firm commitments?
+
+Ramon Shimizu: Those are firm commitments, Otto. The 94% figure represents signed agreements that are recognized as recurring revenue according to our accounting policies. It does not include any contingent or conditional contracts. This gives us high confidence in our revenue visibility for the remainder of the year.
+
+Operator: Our next question comes from the line of Valentina Horvat with Calcrest Capital Advisors. Please go ahead.
+
+Valentina Horvat: Thank you. I’d like to ask about the customer concentration metric. You mentioned that no customer represents more than 4% of recurring revenue. Has this metric been stable over time, or has it improved recently? And how does this compare to peers in the enterprise software space?
+
+Meera Chevalier: Thanks, Valentina. The customer concentration metric has been relatively stable for us, and we actively manage it to ensure diversification. Our goal is to maintain a broad and balanced customer base, which reduces risk and provides more predictable revenue streams. The 4% threshold is a self-imposed guideline that we adhere to strictly.
+
+In terms of comparison to peers, I believe our level of diversification is strong. Many companies in our space face higher concentration risks, particularly those that rely heavily on a few large enterprise clients. Our model, which includes a mix of mid-market and enterprise customers across various industries, helps us mitigate this risk. We are proud of our diverse customer base and the resilience it provides to our business.
+
+Valentina Horvat: That makes sense. One follow-up on the free cash flow guidance. The increase from $58 million to $73 million is notable. Is there any specific timing factor driving this, such as earlier collections or delayed expenses?
+
+Ramon Shimizu: No, there are no unusual timing factors, Valentina. The increase is primarily driven by the operational improvements we discussed, specifically the higher renewal rates and the lower computing costs. We have also been diligent in managing our working capital, but the bulk of the improvement comes from the top-line and cost-side dynamics. We are confident in our ability to generate this level of free cash flow based on our current pipeline and cost structure.
+
+Operator: Our final question comes from the line of Pablo Moreau with Summit Equity Partners. Please go ahead.
+
+Pablo Moreau: Thank you. I wanted to ask about the competitive landscape. With so many players in the enterprise cloud space, how do you differentiate Vemqoril Cloudworks, particularly given the focus on cost efficiency?
+
+Meera Chevalier: Thanks, Pablo. We differentiate ourselves through a combination of technology, customer focus, and operational excellence. Our revised scheduling engine is a key differentiator, as it allows us to deliver superior performance at a lower cost. This is not just a theoretical advantage; it is something our customers are seeing in their own environments.
+
+Additionally, our focus on recurring revenue and customer retention ensures that we are building long-term relationships rather than just chasing short-term sales. This approach allows us to invest in our customers’ success and provide a higher level of service. We believe that this combination of technology and customer-centricity sets us apart in the market.
+
+Pablo Moreau: Understood. And just to confirm, the guidance increase applies to the full fiscal year 2026?
+
+Ramon Shimizu: Yes, that is correct. The updated free cash flow guidance of $73 million applies to the full fiscal year 2026. We are confident in our ability to deliver on this target.
+
+Operator: There are no further questions at this time. I will now turn the call back to Meera Chevalier for closing remarks.
+
+Meera Chevalier: Thank you, operator. We appreciate your time and interest in Vemqoril Cloudworks. We are excited about our progress and our outlook for the remainder of the year. We remain committed to delivering value to our customers, shareholders, and employees. Thank you for joining us today.
+
+Operator: This concludes today’s conference call. You may now disconnect your lines.

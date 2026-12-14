@@ -1,0 +1,50 @@
+District Power Commission
+Office of Regulatory Compliance and Financial Oversight
+Staff Report on Drelqavin Utilities Deferred Fuel Account Reconciliation
+
+Date: 2026-07-28
+Subject: Status Update on Deferred Fuel Balance Documentation and Prudence Review
+Reference Case: DC-2026-0412
+
+Executive Summary
+
+This staff report provides a procedural update regarding the ongoing reconciliation of the deferred fuel account for Drelqavin Utilities. The primary focus of this document is the verification of supporting documentation submitted by the utility in response to the Commission’s earlier request for procurement records. As of the date of this report, Drelqavin Utilities has fulfilled its administrative obligation by supplying complete invoices that substantiate the $24 million deferred fuel balance currently held in the regulatory account. While the submission of these invoices confirms the existence and magnitude of the recorded costs, it does not constitute a final determination of prudence. The independent auditors engaged by the Commission have not completed their prudence assessment, which is a distinct and subsequent phase of the regulatory process. Consequently, the Commission has determined that no immediate changes to existing tariffs are warranted. The scheduled decision date for this matter remains fixed at 2026-11-20. Until that date, the status of the deferred balance remains in limbo; while possible recovery is available to the utility, it has not yet been established as an earnings benefit. This report serves to inform stakeholders that the evidentiary record is now closed for the initial documentation phase, but the substantive review continues.
+
+Scope and Method
+
+The scope of this staff review is limited to the verification of document completeness and the current status of the prudence audit regarding the deferred fuel costs incurred by Drelqavin Utilities during the relevant reporting period. The Commission initiated the reconciliation process on 2026-06-11, citing standard regulatory requirements to ensure that fuel pass-through mechanisms are supported by verifiable procurement data. The method employed by this office involved a cross-referencing of the invoice indices provided by Drelqavin Utilities against the aggregate balance reported in their quarterly filings.
+
+Staff analysts reviewed the submission for gaps, missing signatures, or inconsistent dating that might suggest incomplete records. The review did not involve a deep-dive forensic analysis of individual vendor contracts, as that function falls under the purview of the external auditors conducting the prudence assessment. Instead, the staff’s role was to confirm that the utility had provided a complete set of primary source documents sufficient to allow the auditors to proceed. The findings herein reflect the administrative status of the case file and do not pre-judge the outcome of the prudence review.
+
+Findings
+
+1. Submission of Supporting Documentation
+On 2026-07-28, the District Power Commission received and logged the final batch of documentation from Drelqavin Utilities. The utility reported that it supplied complete invoices supporting its $24 million deferred fuel balance. Staff verification confirms that the invoice series is contiguous and matches the total amount claimed. There are no apparent gaps in the documentation for the period under review. This submission satisfies the initial evidentiary burden placed on the utility to prove that the costs were actually incurred and paid.
+
+2. Status of Prudence Assessment
+It is critical to distinguish between the verification of costs and the assessment of prudence. The fact that invoices exist does not guarantee that the purchasing decisions were made in a prudent manner. Auditors have not completed their prudence assessment. This phase involves evaluating whether the fuel was purchased at competitive market rates, whether hedging strategies were reasonable, and whether procurement timing aligned with standard industry practices. Because this assessment is ongoing, the Commission cannot yet rule on whether the $24 million balance is fully recoverable, partially recoverable, or disallowed. The lack of a completed prudence assessment means that the regulatory risk associated with this balance remains active.
+
+3. Tariff and Decision Timeline
+In light of the current status, the Commission has determined that the regulatory framework should remain stable during the review period. The 2026-11-20 decision date and existing tariffs remain unchanged. This stability is intended to prevent market disruption and ensure that customers are not subjected to interim rate adjustments based on incomplete information. The maintenance of existing tariffs implies that Drelqavin Utilities cannot currently collect additional revenue from customers to cover the deferred fuel costs, nor are they required to issue refunds. The utility continues to operate under the current rate structure while the Commission finalizes its review.
+
+4. Financial Implications and Earnings Impact
+The current regulatory posture leaves possible recovery available but not yet established as an earnings benefit. From a financial reporting perspective, Drelqavin Utilities must continue to treat the $24 million balance as a deferred asset subject to regulatory uncertainty. It cannot be recognized as a current earnings benefit until the Commission issues its final decision. This hedged status means that while the utility has the potential to recover these costs in the future, there is no guarantee of recovery. Investors and analysts should note that the earnings impact is contingent upon the outcome of the prudence assessment and the subsequent Commission order. Until 2026-11-20, the balance sheet impact remains unchanged, and the income statement does not reflect any adjustment related to this specific fuel balance.
+
+Summary Table: Case Status Overview
+
+| Item | Status/Value | Date/Reference |
+| :--- | :--- | :--- |
+| Deferred Fuel Balance | $24 million | Current Account |
+| Invoice Submission | Complete | 2026-07-28 |
+| Prudence Assessment | Not Completed | Ongoing |
+| Decision Date | Unchanged | 2026-11-20 |
+| Tariff Status | Unchanged | Existing Rates |
+| Earnings Benefit | Not Established | Pending Decision |
+
+Conclusions
+
+The District Power Commission concludes that Drelqavin Utilities has met its procedural obligations by providing the necessary documentation to support the $24 million deferred fuel balance. The submission of complete invoices on 2026-07-28 allows the prudence review to proceed without further delay from the utility side. However, the Commission emphasizes that the completion of the documentation phase is not synonymous with approval of the costs.
+
+Auditors have not completed their prudence assessment, and therefore, the ultimate recoverability of the balance remains uncertain. The Commission will maintain the status quo regarding rates and timelines. The 2026-11-20 decision date and existing tariffs remain unchanged. This approach ensures regulatory continuity while the substantive review is finalized. Stakeholders should understand that possible recovery is available but not yet established as an earnings benefit. Until the final decision is issued, the $24 million balance remains a deferred item subject to regulatory discretion.
+
+This report serves as a routine update to the public record. No new major events, approvals, or reversals have occurred that would alter the fundamental trajectory of this case. The Commission will issue further communications only when the prudence assessment is complete or if material developments arise prior to the scheduled decision. Until then, the regulatory environment for Drelqavin Utilities remains stable, with the deferred fuel balance pending final determination.

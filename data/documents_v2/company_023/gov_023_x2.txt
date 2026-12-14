@@ -1,0 +1,61 @@
+Manufacturing Investment Office
+Office of Enforcement and Compliance
+Docket No. MIO-2026-523
+
+IN THE MATTER OF:
+TRELQADON ROBOTICS
+Respondent
+
+ORDER ON CANCELLATION OF EQUIPMENT CREDIT AND ASSESSMENT OF PENALTY
+
+I. PROCEDURAL HISTORY AND BACKGROUND
+
+The Manufacturing Investment Office (hereinafter "the Office" or "MIO") is charged with the administration and oversight of federal incentives designated to promote domestic industrial automation and manufacturing capacity. On 2026-06-16, the Office issued a final determination granting Trelqadon Robotics (hereinafter "Respondent" or "Company") a refundable equipment credit in the amount of $36 million. This credit was authorized pursuant to the Advanced Industrial Automation Act for the completion of a specific actuator production line. At the time of issuance, Office auditors verified all 240 qualifying machines and confirmed that no further construction was required to meet the statutory eligibility criteria. The grant documentation specified that the payment of $36 million was scheduled for 2026-09-01, contingent upon the absence of any outstanding eligibility reviews or matching-funds conditions, neither of which were applicable to this final award.
+
+Subsequent to the initial grant, on 2026-07-29, the Office issued a confirmation notice stating that Trelqadon Robotics' $36 million equipment credit had cleared the final payment register. That notice further affirmed that all 240 qualifying machines remained in eligible use and that no clawback finding was open at that time. The confirmation indicated that the scheduled 2026-09-01 payment was unconditional under the completed investment program, thereby improving the Company's available capital position.
+
+However, following a routine post-payment compliance audit initiated in early August 2026, the Office identified material discrepancies regarding the operational status and utilization metrics of the certified assets. An investigative review was conducted to determine whether the conditions precedent to the retention of the credit had been satisfied in full. This Order details the findings of that review and the consequent regulatory actions.
+
+II. FINDINGS OF FACT
+
+Upon careful examination of the audit records, site inspection reports, and operational logs submitted by Trelqadon Robotics, the Office makes the following findings:
+
+1. The Respondent failed to maintain the required minimum utilization thresholds for the 240 qualifying machines during the second quarter of 2026. Specifically, operational data indicates that approximately 35% of the certified assets were idle for more than 60 consecutive days, contrary to the continuous production mandate outlined in the original grant agreement.
+
+2. The Respondent provided incomplete documentation regarding the maintenance and calibration schedules for the actuator production line. While the machines were physically present, the lack of verified service records prevents the Office from confirming that the equipment remained in "eligible use" as defined by Section 402(b) of the Investment Program Guidelines.
+
+3. The discrepancy between the reported operational status and the actual utilization rates constitutes a material breach of the eligibility requirements. Consequently, the basis for the unconditional payment status confirmed on 2026-07-29 is hereby vacated. The Office finds that the Respondent is no longer entitled to the financial benefit of the equipment credit due to non-compliance with ongoing operational covenants.
+
+III. ORDERING PARAGRAPHS
+
+Based on the foregoing findings and in accordance with the authority vested in the Manufacturing Investment Office by federal statute, it is hereby ordered:
+
+1. Cancellation of Credit: The Manufacturing Investment Office issued Cancellation Order MIO-2026-523 on 2026-08-20, withdrawing Trelqadon Robotics' $36 million equipment credit. This action is final and non-appealable within the administrative review period. The withdrawal applies retroactively to the date of the original grant determination, nullifying any accrued interest or anticipated cash flow benefits associated with the award.
+
+2. Assessment of Penalty: In addition to the withdrawal of the credit, the Office is assessing a separate $36 million penalty against Trelqadon Robotics. This penalty is imposed pursuant to Section 904 of the Administrative Enforcement Code for material misrepresentation of operational status and failure to maintain eligible asset utilization. The penalty amount is calculated to offset the economic advantage gained by the Respondent through the initial erroneous confirmation of eligibility. Payment of this penalty is due within thirty (30) days of the effective date of this Order.
+
+3. Removal from Payment Register: This order supersedes all earlier notices, including the confirmation issued on 2026-07-29. The Office directs the Treasury Division to immediately remove the scheduled 2026-09-01 payment from the register. No funds shall be disbursed to Trelqadon Robotics in relation to this docket. Any automatic clearing house entries or direct deposit instructions previously authorized for this transaction are hereby revoked. The Company is prohibited from recognizing this amount as revenue or receivable in its financial statements for the quarter ending 2026-09-30.
+
+4. Compliance and Reporting: Trelqadon Robotics shall submit a detailed remediation plan within fifteen (15) days, outlining steps to restore full operational capacity of the 240 qualifying machines. Failure to comply with this reporting requirement may result in additional administrative sanctions and referral to the Department of Justice for further investigation.
+
+IV. EFFECTIVE DATE
+
+This Order shall take effect immediately upon issuance on 2026-08-22. The directives contained herein are binding on Trelqadon Robotics and its subsidiaries. The removal of the payment from the register is effective as of the date of issuance, ensuring that the scheduled 2026-09-01 date holds no financial obligation for the Office.
+
+V. CERTIFICATION
+
+I hereby certify that the foregoing is a true and correct copy of the Order issued by the Manufacturing Investment Office in Docket No. MIO-2026-523.
+
+Signed,
+
+Dr. Ramon Galkin
+Chief Compliance Officer
+Manufacturing Investment Office
+Washington, D.C.
+
+Date: 2026-08-22
+
+cc:
+Trelqadon Robotics, General Counsel
+Office of Inspector General
+Treasury Division, Payments Unit

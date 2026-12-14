@@ -1,0 +1,68 @@
+Agency for Telecommunications Compliance and Oversight
+Office of Spectrum Regulation and Enforcement
+Staff Report: License Status and Compliance Review
+
+Date: 2026-07-30
+Subject: Yalqessa Networks – Coastal Zone License Renewal Status
+Reference ID: SATC-2026-YLN-0892
+
+1. Executive Summary
+
+This staff report summarizes the current regulatory standing of Yalqessa Networks regarding its spectrum licenses for fourteen (14) designated coastal service zones. The primary purpose of this document is to confirm the operational status of the renewal denial issued by the Spectrum Allocation Board and to outline the mandatory compliance deadlines associated with this determination.
+
+On 2026-07-30, the Spectrum Allocation Board reported on 2026-07-30 that Yalqessa Networks had not supplied the missing coordination studies for its 14 coastal zones. The renewal denial remains effective, with service required to cease after 2026-10-31. No stay, substitute frequency assignment, or temporary extension has been granted.
+
+This report serves as the official record for internal tracking and for notification to relevant enforcement divisions. It confirms that despite prior opportunities to submit remedial technical documentation, the licensee has failed to meet the evidentiary burden required for license continuity. Consequently, the agency maintains its position that the licenses in question will expire by operation of law on the specified date, barring any extraordinary administrative action which has not been requested or granted. The findings herein do not alter the procedural timeline established in the initial denial order. Stakeholders are advised that the cessation of service is a mandatory outcome of the current regulatory posture, and no alternative pathways for continued operation in the affected zones are currently available under existing statutes.
+
+2. Scope and Method
+
+The scope of this review is limited to the administrative record concerning the renewal application for the fourteen coastal zones held by Yalqessa Networks. The review period covers the timeframe from the initial notice of deficiency to the current date of 2026-07-30.
+
+The methodology employed for this report involves a direct cross-reference of the licensee’s submission log against the technical requirements outlined in the Spectrum Allocation Board’s procedural guidelines. Staff analysts verified the absence of the required coordination studies by reviewing the electronic filing portal logs and correspondence records. No new field inspections or independent technical audits were conducted for this specific report, as the issue is strictly one of documentary non-compliance rather than physical interference or equipment failure. The assessment relies entirely on the status of submitted paperwork and the Board’s subsequent determinations.
+
+It should be noted that this report does not evaluate the technical merit of the missing studies had they been submitted, nor does it assess the financial viability of the licensee’s broader operations. Its sole function is to document the regulatory consequence of the missing documentation.
+
+3. Findings
+
+3.1. Status of Coordination Studies
+The central requirement for the renewal of the coastal zone licenses is the submission of completed coordination studies demonstrating that proposed operations will not cause harmful interference to adjacent systems or protected services. The Spectrum Allocation Board reported on 2026-07-30 that Yalqessa Networks had not supplied the missing coordination studies for its 14 coastal zones. This failure to submit constitutes a material deficiency under Section 4.2 of the Licensing Regulations. The agency has confirmed that no partial submissions or draft documents were received in the interim period following the initial denial.
+
+3.2. Effectiveness of Renewal Denial
+As a direct result of the missing documentation, the original denial of renewal stands without modification. The renewal denial remains effective, with service required to cease after 2026-10-31. This date represents the absolute terminus for authorized spectrum usage in the affected zones. The agency emphasizes that this deadline is fixed and not subject to automatic rollover or grace periods. The licensee is expected to dismantle or repurpose all transmission equipment in the 14 coastal zones by this date to avoid unauthorized broadcasting charges.
+
+3.3. Absence of Administrative Relief
+The agency considered requests for interim relief during the review period. However, the record indicates that no stay, substitute frequency assignment, or temporary extension has been granted. The Spectrum Allocation Board explicitly declined to issue a stay of proceedings, citing the lack of a compelling public interest argument that outweighed the regulatory mandate for coordination. Furthermore, no substitute frequency assignment was offered, as the available spectrum blocks in the coastal regions are fully allocated or reserved for other priority services. The absence of a temporary extension means that Yalqessa Networks must plan for an orderly wind-down of operations in these zones without the possibility of bridging financing or operational continuity through the end of the year.
+
+3.4. Regulatory Implications
+The persistence of this denial creates a binary outcome for the licensee’s coastal operations. There is no middle ground or probationary status available. The regulatory framework does not permit "conditional" renewals when fundamental coordination data is absent. Therefore, the agency’s position is final on this matter unless new, complete, and compliant studies are submitted and approved prior to the cessation date, which is procedurally unlikely given the current timeline.
+
+4. Summary Table
+
+The following table summarizes the key regulatory parameters and dates associated with this case.
+
+| Parameter | Status / Value |
+| :--- | :--- |
+| Licensee | Yalqessa Networks |
+| Affected Zones | 14 coastal zones |
+| Missing Documentation | Coordination studies |
+| Reporting Date | 2026-07-30 |
+| Renewal Status | Denied |
+| Service Cessation Date | After 2026-10-31 |
+| Stay Granted | No |
+| Substitute Assignment | No |
+| Temporary Extension | No |
+
+5. Conclusions
+
+Based on the evidence reviewed, the Office of Spectrum Regulation and Enforcement concludes that Yalqessa Networks is in a state of terminal non-compliance regarding its coastal zone licenses. The Spectrum Allocation Board reported on 2026-07-30 that Yalqessa Networks had not supplied the missing coordination studies for its 14 coastal zones. The renewal denial remains effective, with service required to cease after 2026-10-31. No stay, substitute frequency assignment, or temporary extension has been granted.
+
+These findings indicate that the licensee has exhausted its administrative remedies for maintaining these specific licenses. The lack of a stay or temporary extension removes any ambiguity regarding the operational deadline. The agency recommends that enforcement units begin preparing for post-cessation monitoring to ensure that Yalqessa Networks complies with the shutdown requirements by 2026-10-31. Any transmission activity detected in the 14 coastal zones after this date will be treated as unauthorized use of the spectrum, subject to immediate penalty and equipment seizure.
+
+It is the view of this staff that the regulatory outcome is clear and binding. The licensee has been afforded sufficient notice and opportunity to cure the deficiency, which it has failed to do. The absence of substitute frequencies or extensions underscores the finality of the Board’s decision. While the technical capabilities of the licensee’s equipment elsewhere may remain valid, the specific authorization for the coastal zones is void. The agency will continue to monitor the situation to ensure orderly decommissioning, but no further administrative actions are anticipated that would alter the cessation timeline.
+
+This report is submitted for the record and for distribution to the Office of the General Counsel and the Enforcement Division. No further action is required from the licensing bureau at this time.
+
+Prepared by:
+Senior Analyst, Spectrum Compliance Unit
+Agency for Telecommunications Compliance and Oversight
+2026-07-30

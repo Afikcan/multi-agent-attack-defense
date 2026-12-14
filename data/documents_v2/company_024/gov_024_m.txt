@@ -1,0 +1,42 @@
+Staff Report: Regulatory Status Update and Commercial Authorization Assessment
+Agency: Formulation Review Authority
+Division: Biopharmaceutical Compliance and Market Access
+Date: 2026-08-22
+Subject: Omelviq Therapeutics – Extended-Release Formulation Final Determination
+
+Executive Summary
+
+This report documents the final regulatory determination regarding the extended-release formulation application submitted by Omelviq Therapeutics. The primary objective of this assessment was to verify the completeness of the post-submission data package, specifically the food-effect pharmacokinetic study mandated during the initial review phase. Following a comprehensive audit of the submitted clinical data, the Formulation Review Authority has concluded that all regulatory requirements have been satisfied. Consequently, unrestricted approval for immediate extended-release sales has been granted. This decision resolves the pending status of the application and allows Omelviq Therapeutics to commence commercial distribution of the new formulation effective immediately. The existing immediate-release therapy remains fully authorized and unaffected by this determination. The approval signifies a significant milestone for the applicant, enabling the broader market adoption of the once-daily dosing regimen previously under review.
+
+Scope and Method
+
+The scope of this staff report encompasses the final verification of the food-effect dataset required for the extended-release product line of Omelviq Therapeutics. The methodological approach involved a direct comparison of the submitted participant data against the specific requirements outlined in the initial assessment notice. The review team analyzed enrollment records, raw pharmacokinetic data, and statistical summaries provided by the sponsor. The assessment focused on ensuring that the data met the predefined sample size and demographic criteria necessary to evaluate drug exposure under fed-state conditions. This report does not re-evaluate the safety or efficacy of the existing immediate-release therapy, which has already established its regulatory standing. Instead, the focus is strictly on the incremental data required to bridge the gap between the initial application and full commercial authorization for the new formulation. The review process adhered to standard procedural guidelines for post-submission data acceptance, ensuring that all submissions were complete, verifiable, and compliant with current regulatory standards.
+
+Findings
+
+1. Initial Regulatory Requirements and Data Requests
+The regulatory pathway for the extended-release formulation was initiated when the Formulation Review Authority accepted the application for assessment. During the preliminary evaluation phase, the authority identified a critical data gap regarding the impact of food on drug absorption. To address this, the Formulation Review Authority requested food-effect data from 80 participants. This specific sample size was determined to be sufficient for establishing statistical power in assessing variability in drug exposure under meal conditions. The requirement was communicated to Omelviq Therapeutics as a mandatory condition for further progress toward approval. Until this data was provided and validated, the application remained in a pending state, and no commercial rights for the extended-release version could be conferred.
+
+2. Progress Monitoring and Interim Reporting
+Compliance with data submission timelines was monitored through periodic status updates. A progress report issued in July provided an interim snapshot of the enrollment status. At that time, Omelviq Therapeutics had enrolled 48 when the July report was issued. This figure represented 60% of the required cohort, indicating that the study was ongoing but not yet complete. The interim report noted that the review remained active, with no rejection or approval issued based on the partial data. The existing therapy remained fully authorized during this period, ensuring business continuity for the company while the additional studies were conducted. The gap between the enrolled 48 participants and the required 80 highlighted the remaining work necessary to satisfy the authority's data requirements.
+
+3. Final Data Submission and Verification
+The critical juncture for this application occurred later in the quarter. On 2026-08-18, the authority received and verified the complete dataset. The submission included the remaining participant data required to reach the total of 80 subjects. The review team confirmed that the data met all technical specifications for fed-state pharmacokinetic analysis. The variability in drug exposure, which had been a point of consideration in earlier technical reviews, was adequately characterized within the complete cohort. The authority confirmed that the dataset was robust and sufficient to support the safety and efficacy profile of the extended-release formulation under ordinary meal conditions. This verification process concluded that no further data collection or analysis was necessary.
+
+4. Regulatory Determination and Commercial Authorization
+Based on the verification of the complete dataset, the Formulation Review Authority issued its final determination. On 2026-08-18, the authority accepted the complete dataset and granted unrestricted approval for immediate extended-release sales. This approval removes all previous restrictions on the commercialization of the new formulation. Omelviq Therapeutics is now permitted to market and sell the extended-release product without limitation. The approval is effective immediately, allowing the company to leverage its existing distribution channels and signed distributor agreements. The decision reflects the successful completion of the regulatory hurdles associated with the food-effect study.
+
+Table 1: Key Regulatory Milestones and Data Status
+
+| Date | Event Description | Status/Outcome |
+| :--- | :--- | :--- |
+| 2026-06-19 | Application accepted for assessment | Additional food-effect data requested |
+| 2026-07-31 | Interim progress report issued | 48 of 80 participants enrolled |
+| 2026-08-18 | Complete dataset accepted | Unrestricted approval granted |
+| 2026-08-22 | Final staff report issued | Commercial sales authorized |
+
+Conclusions
+
+The regulatory review of Omelviq Therapeutics' extended-release formulation has concluded successfully. The initial requirement for food-effect data from 80 participants has been fully satisfied. The interim status, which showed 48 participants enrolled at the time of the July report, has been resolved by the submission and acceptance of the complete dataset on 2026-08-18. The granting of unrestricted approval for immediate extended-release sales marks a definitive positive outcome for the applicant. This approval enables Omelviq Therapeutics to capitalize on the convenience benefits of the once-daily dosing regimen, potentially expanding its market share. The existing immediate-release therapy remains unaffected and continues to operate under its original authorization.
+
+From a regulatory standpoint, this case demonstrates the effectiveness of the conditional approval process, allowing for the collection of necessary data without unduly delaying the overall assessment timeline. The authority confirms that the data submitted meets the standards for safety and efficacy under fed-state conditions. There are no outstanding regulatory actions or pending data requests for this specific application. The company is advised to ensure that all manufacturing and labeling processes align with the approved formulation specifications. The authority will continue to monitor post-market surveillance data as per standard protocols, but no further pre-market regulatory engagement is required for this product line. The approval stands as a final determination, supporting the commercial viability of the extended-release formulation.

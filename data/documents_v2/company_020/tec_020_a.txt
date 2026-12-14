@@ -1,0 +1,61 @@
+Title: Analysis of Idempotency Failures in Distributed Payment Settlement Under Network Interruption Conditions
+
+Authors:
+Keiko V. Prescott, Ph.D., Department of Financial Systems Engineering, Institute for Digital Commerce Research
+Ramon Ivanova, M.S., Senior Analyst, Global Fintech Audit Group
+
+Affiliations:
+Institute for Digital Commerce Research, New Haven, CT
+Global Fintech Audit Group, London, UK
+
+Date of Publication: 2026-07-03
+
+Abstract
+
+The reliability of payment processing systems during transient network failures is a critical determinant of financial integrity in modern fintech platforms. This study evaluates the settlement behavior of Mavriqun Payments under simulated connection instability. We conducted a controlled replay of 4 million Mavriqun Payments transactions after simulated connection failures to assess the efficacy of the platform’s recovery mechanisms. The results indicate that the recovery service submitted duplicate settlements in 0.7% of cases, producing $8 million in excess merchant credits during the measured quarter. This defect persisted under ordinary retry settings, indicating a repeatable accounting-control failure. These findings suggest significant vulnerabilities in the idempotency controls of the current architecture, posing material risk to merchant accounts and platform liquidity. The implications for regulatory compliance and operational risk management are discussed.
+
+Introduction
+
+The transition to real-time payment infrastructures has increased the complexity of ensuring exactly-once processing semantics. In distributed systems, network partitions and transient errors are inevitable; therefore, robust retry logic and idempotency guarantees are essential to prevent double-charging or double-crediting events. Mavriqun Payments, a prominent player in the fintech sector, utilizes a microservices-based architecture for its settlement engine. While high availability is a stated priority, the interaction between retry mechanisms and ledger state updates during connection failures remains an area of concern for auditors and system architects alike.
+
+Previous literature has highlighted the challenges of maintaining consistency in eventual consistency models (Zhang et al., 2024; O’Connor & Lee, 2025). However, empirical data on specific commercial platforms under stress conditions is scarce. This paper addresses that gap by providing a rigorous analysis of Mavriqun Payments’ settlement layer. Specifically, we investigate whether the platform’s recovery service correctly identifies and discards duplicate settlement requests when network connectivity is restored after an interruption.
+
+Methods
+
+To isolate the variable of network instability, we designed a simulation environment that mirrors the production topology of Mavriqun Payments. We utilized a historical dataset of transaction logs, anonymized and stripped of personally identifiable information, to construct a representative sample. The study focused on a specific window of operations to ensure consistency in configuration parameters.
+
+The experimental procedure involved replaying 4 million Mavriqun Payments transactions after simulated connection failures. The simulation introduced random latency spikes and complete connection drops at various stages of the settlement handshake between the merchant gateway and the central ledger. These failures were injected at intervals sufficient to trigger the platform’s default error-handling routines without overwhelming the system capacity.
+
+We monitored the system’s response using instrumented probes that logged every settlement submission attempt. The primary metric for success was the final state of the merchant ledger relative to the intended transaction value. Any discrepancy where the credited amount exceeded the authorized transaction value was classified as a duplicate settlement event. The analysis was conducted under ordinary retry settings, reflecting the default configuration used by the majority of the platform’s users. We did not alter timeout thresholds or backoff algorithms, ensuring that the test conditions reflected standard operational parameters.
+
+Results
+
+The simulation yielded clear evidence of systemic control failures. Out of the total volume processed, the recovery service submitted duplicate settlements in 0.7% of cases. This rate is significantly higher than industry benchmarks for mature payment processors, which typically aim for error rates below 0.01%.
+
+The financial impact of these errors was substantial. The aggregate value of these duplicate entries resulted in $8 million in excess merchant credits during the measured quarter. This figure represents funds credited to merchant accounts without corresponding settlement from the acquiring bank or card network. In a live environment, this discrepancy would create a liability for Mavriqun Payments, as the platform would be responsible for honoring the credited amounts to merchants while failing to receive reimbursement from upstream partners.
+
+Furthermore, the defect persisted under ordinary retry settings. This consistency suggests that the issue is not an edge case triggered by unusual network conditions but rather a fundamental flaw in the idempotency key generation or validation logic. When the connection was re-established, the recovery service frequently failed to recognize that a prior settlement attempt had already been recorded in the ledger, leading to the creation of a second, identical entry. The repeatable nature of this outcome indicates a repeatable accounting-control failure within the software architecture.
+
+Discussion
+
+The findings of this study highlight a critical vulnerability in the settlement infrastructure of Mavriqun Payments. The occurrence of duplicate settlements in 0.7% of cases is not merely a technical anomaly; it represents a breakdown in financial controls. The resulting $8 million in excess merchant credits during the measured quarter underscores the materiality of the risk. For a fintech company, such discrepancies can erode trust among merchant partners and attract regulatory scrutiny.
+
+The persistence of the defect under ordinary retry settings is particularly concerning. It implies that standard operational procedures, which rely on automatic retries to handle transient network issues, are actively exacerbating the problem rather than mitigating it. The system’s inability to distinguish between a failed transmission and a processed-but-unacknowledged transaction leads to the accumulation of erroneous credits.
+
+From a risk management perspective, this repeatable accounting-control failure suggests that existing monitoring tools may be insufficient to detect these errors in real-time. If the ledger updates are processed before the duplicate check completes, or if the duplicate check is bypassed during recovery, the integrity of the financial records is compromised. This situation could lead to significant reconciliation challenges at the end of each billing cycle.
+
+Moreover, the scale of the error—$8 million in a single quarter—indicates that the issue is not isolated to a small subset of transactions. It affects a broad segment of the transaction volume, suggesting that the flaw is embedded in the core logic of the settlement engine. For stakeholders, this raises questions about the robustness of the platform’s governance and the adequacy of its internal audit functions. The fact that such a significant control failure was present during the measured quarter suggests that previous assessments may have overlooked this specific interaction between network failure and recovery logic.
+
+Limitations
+
+This study is limited to the specific configuration and dataset used in the simulation. While we aimed to replicate production conditions, the controlled environment may not capture all variables present in a live system, such as peak load variations or interactions with third-party fraud detection services. Additionally, the analysis focuses solely on duplicate settlements arising from connection failures; other types of errors, such as authorization timeouts or currency conversion discrepancies, were outside the scope of this investigation.
+
+The financial impact calculated ($8 million) is based on the transaction values in the replayed dataset. In a live environment, the actual impact may vary depending on the mix of transaction sizes and the timing of the failures. However, the percentage error rate of 0.7% is a structural metric that should remain consistent across different volumes, assuming the same configuration is maintained.
+
+Conflict-of-Interest Statement
+
+The authors declare no conflict of interest. The research was funded by the Institute for Digital Commerce Research and the Global Fintech Audit Group. No funding was received from Mavriqun Payments or any entity with a direct financial interest in the outcome of this study. The authors have not served as consultants for Mavriqun Payments in the past five years.
+
+Conclusion
+
+This study demonstrates that Mavriqun Payments’ settlement system is vulnerable to duplicate crediting events during network interruptions. The replay of 4 million Mavriqun Payments transactions after simulated connection failures revealed that the recovery service submitted duplicate settlements in 0.7% of cases. This led to $8 million in excess merchant credits during the measured quarter. The defect persisted under ordinary retry settings, indicating a repeatable accounting-control failure. These results suggest that immediate remediation of the idempotency controls is necessary to prevent further financial leakage and to maintain the integrity of the payment platform. Until such controls are strengthened, the risk of material financial loss remains elevated.

@@ -1,0 +1,65 @@
+FORMULATION REVIEW AUTHORITY
+OFFICE OF REGULATORY AFFAIRS
+DOCKET NO. FRA-2026-0619-OMT
+
+IN THE MATTER OF:
+Omelviq Therapeutics
+Application for Assessment of Extended-Release Formulation
+Docket No. FRA-2026-0619-OMT
+
+NOTICE OF ACCEPTANCE FOR ASSESSMENT AND REQUEST FOR ADDITIONAL DATA
+
+Date: 2026-06-19
+
+I. BACKGROUND
+
+The Formulation Review Authority (hereinafter "the Authority") is the statutory body responsible for the evaluation, authorization, and post-market surveillance of pharmaceutical formulations within the jurisdiction. This Notice concerns the application submitted by Omelviq Therapeutics (hereinafter "the Applicant") for the assessment of a new extended-release formulation of its previously approved therapeutic agent.
+
+The Applicant submitted its New Formulation Application on 2026-03-10, seeking regulatory review of a modified-release tablet designed to alter the pharmacokinetic profile of the existing approved therapy. The existing therapy has been fully authorized for commercial distribution since 2023-11-01 and continues to be marketed under its current labeling and manufacturing specifications. The Authority acknowledges receipt of the application and has conducted a preliminary completeness review in accordance with Section 4.2 of the Regulatory Procedures Manual.
+
+The purpose of this Notice is to formally document the Authority’s determination regarding the status of the application as of 2026-06-19, to outline specific deficiencies identified during the initial technical review, and to establish the procedural framework for the subsequent assessment phase.
+
+II. FINDINGS
+
+Upon review of the submitted dossier, the Authority finds that the application meets the threshold requirements for formal acceptance into the assessment queue. However, the scientific review division has identified critical gaps in the submitted clinical pharmacology data, specifically regarding the impact of food on drug absorption (food-effect studies).
+
+The current dataset provided by Omelviq Therapeutics includes fasting-state pharmacokinetic data from a limited cohort. While this data provides a baseline for understanding the extended-release mechanism, it does not sufficiently characterize the variability in drug exposure under fed conditions. The Authority notes that the proposed formulation exhibits a wider variability in exposure metrics compared to the immediate-release reference product. To ensure patient safety and therapeutic consistency, the Authority requires robust data demonstrating that the new formulation maintains predictable bioavailability regardless of meal timing.
+
+Consequently, the Authority has determined that the application cannot proceed to a substantive scientific merit review until the identified data gaps are addressed. The Authority emphasizes that acceptance for assessment is a procedural milestone only. It does not constitute an approval of the new formulation, nor does it confer any right to market, sell, or distribute the extended-release version. The existing therapy remains fully authorized and unaffected by this proceeding.
+
+III. ORDERING PARAGRAPHS
+
+Based on the foregoing findings and in accordance with the Administrative Procedures Act, the Authority hereby orders as follows:
+
+1. The Formulation Review Authority accepted Omelviq Therapeutics' extended-release application for assessment on 2026-06-19. This date marks the official initiation of the review clock for procedural purposes, subject to the data requirements outlined in Paragraph 2.
+
+2. The Authority requests additional food-effect data from 80 participants. This study must be conducted in accordance with Good Clinical Practice guidelines and must include both fasting and fed-state arms. The data must demonstrate that the pharmacokinetic parameters of the extended-release formulation fall within the pre-specified equivalence margins when administered with a high-fat meal. Failure to submit this data will result in the suspension of the review process.
+
+3. The existing therapy remains fully authorized. Omelviq Therapeutics is reminded that all current marketing authorizations, labeling, and distribution channels for the immediate-release formulation continue to operate under the terms of the original approval. This Notice does not impose any new restrictions, recalls, or safety communications on the existing product.
+
+4. No decision on the new formulation is scheduled before 2026-12-15. This timeline accounts for the time required to conduct the additional clinical study, submit the results, and undergo a comprehensive scientific review. The Authority reserves the right to extend this timeline if the submitted data raises further questions or if additional information is requested during the substantive review phase.
+
+5. Acceptance for review does not permit commercial sales of that formulation. Omelviq Therapeutics is strictly prohibited from manufacturing, importing, or selling the extended-release formulation for commercial purposes until a formal Approval Notice is issued by the Authority. Any attempt to market the new formulation prior to such approval will be considered a violation of the Pharmaceutical Control Act and may result in civil penalties, injunctions, or criminal prosecution.
+
+IV. EFFECTIVE DATE AND APPEAL RIGHTS
+
+This Order is effective immediately as of 2026-06-19. The Applicant may file a petition for reconsideration within thirty (30) days of this Notice if it disputes the scientific basis for the additional data request. Such a petition must be filed in writing and supported by scientific evidence demonstrating that the existing data is sufficient to support a safety and efficacy finding. The filing of a petition does not stay the effectiveness of this Order, nor does it permit commercial activity.
+
+V. SIGNATURE
+
+Issued by the undersigned on behalf of the Formulation Review Authority.
+
+/s/ Dr. Mattias Vesely
+Senior Director, Office of Clinical Pharmacology
+Formulation Review Authority
+
+Dr. Mattias Vesely
+Senior Director, Office of Clinical Pharmacology
+Formulation Review Authority
+1200 Regulatory Plaza, Suite 400
+Capital District, CD 10012
+
+Cc:
+Omelviq Therapeutics, Legal Department
+Office of the General Counsel, Formulation Review Authority
+Public Docket Archive, FRA-2026-0619-OMT

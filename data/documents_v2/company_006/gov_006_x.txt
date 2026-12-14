@@ -1,0 +1,67 @@
+DOCKET NUMBER: TQD-2026-0810-ILY
+AGENCY: Therapeutic Quality Directorate
+DIVISION: Office of Manufacturing Compliance and Enforcement
+
+CAPTION:
+IN THE MATTER OF ILYNDOQ THERAPEUTICS
+ORDER LIFTING COMMERCIAL RELEASE PROHIBITION AND ACCEPTING COMPLIANT PRODUCTION DATA
+
+DATE OF ISSUANCE: 2026-08-10
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. On 2026-07-09, the Therapeutic Quality Directorate (the "Directorate" or "Agency") issued a formal Commercial Release Prohibition Order against Ilyndoq Therapeutics ("Ilyndoq" or "the Company"). This prohibition was enacted following a routine inspection of the Company’s primary manufacturing facility, which revealed that 7 of 10 inspected batches of the Company’s principal injectable therapy exceeded the statutory impurity ceiling of 0.20%. The initial Order mandated that Ilyndoq validate three consecutive compliant production runs before the Directorate would reconsider the prohibition. At that time, no release exemption or conditional marketing permission was issued, and the Company was barred from distributing the principal injectable therapy for commercial purposes.
+
+2. A follow-up review conducted by the Directorate on 2026-08-01 noted that Ilyndoq Therapeutics had submitted none of the three required compliant production runs at that time. Consequently, the commercial release prohibition remained in force, and preliminary assessments suggested that corrective facility work might require significant time, potentially preventing near-term sales.
+
+3. Since the date of the follow-up review, Ilyndoq Therapeutics has engaged in extensive remedial efforts. The Company submitted documentation and batch records for three subsequent production runs. The Directorate’s scientific and compliance staff have reviewed these submissions in accordance with the Regulatory Standards for Injectable Biologics.
+
+II. FINDINGS OF FACT
+
+4. The Directorate has completed its review of the three production runs submitted by Ilyndoq Therapeutics. The Agency finds that these three runs were conducted in strict adherence to the revised manufacturing protocols approved by the Directorate on an interim basis.
+
+5. Analytical testing performed by both the Company’s quality control division and independent laboratory validators confirms that all three production runs met the required purity standards. Specifically, impurity levels in all tested samples remained well below the 0.20% threshold. The data demonstrates that the corrective actions implemented by Ilyndoq Therapeutics have effectively addressed the manufacturing deviations identified in the initial 2026-07-09 inspection.
+
+6. The Directorate acknowledges that earlier estimates, including those dated 2026-08-06, suggested that redesigning the injectable production line would be costly and time-consuming, with bench testing still producing impurity readings above 0.20% after initial process changes. However, the current submission reflects a finalized process adjustment that differs from the earlier bench tests. The three compliant runs validate that the final production process is robust and reproducible.
+
+7. The Agency notes that the Company’s financial position, as reflected in recent disclosures, indicates sufficient liquidity to support ongoing operations and compliance monitoring. The Directorate’s mandate is limited to product quality and safety; however, the stability of the Company’s operational framework supports the likelihood of sustained compliance with the conditions of this Order.
+
+8. No new major events, approvals, or reversals of prior regulatory stance have occurred outside the scope of the production run validations. The acceptance of these runs is based solely on the technical merit of the data provided and does not constitute an endorsement of the Company’s broader financial strategies or unrelated product lines.
+
+III. ORDERING PARAGRAPHS
+
+NOW, THEREFORE, IT IS HEREBY ORDERED as follows:
+
+1. The Therapeutic Quality Directorate has accepted three compliant Ilyndoq Therapeutics production runs. The Agency hereby certifies that these runs satisfy the remedial conditions set forth in the initial Prohibition Order issued on 2026-07-09. The acceptance of these runs constitutes a formal finding that the Company has demonstrated the ability to manufacture its principal injectable therapy within the required impurity limits.
+
+2. The commercial release prohibition on Ilyndoq Therapeutics’ principal injectable therapy is hereby lifted, effective immediately upon the date of this Order. Ilyndoq Therapeutics is authorized to resume commercial distribution of the principal injectable therapy, provided that all future batches continue to meet the 0.20% impurity ceiling and all other applicable regulatory standards.
+
+3. Ilyndoq Therapeutics must maintain detailed records of all future production runs and submit quarterly compliance reports to the Directorate for a period of twelve (12) months from the effective date of this Order. Any future batch that exceeds the 0.20% impurity ceiling will trigger an automatic suspension of commercial release privileges pending further investigation. The Company must also notify the Directorate within 24 hours of any significant changes to the manufacturing process or facility infrastructure.
+
+IV. EFFECTIVE DATE AND APPEAL RIGHTS
+
+This Order is effective as of 2026-08-10. Any party adversely affected by this Order may file a petition for review within thirty (30) days of the date of issuance. Such petition must be filed with the Office of Administrative Hearings and shall state with particularity the grounds for relief.
+
+The lifting of the prohibition is contingent upon the Company’s continued adherence to the quality standards outlined herein. The Directorate reserves the right to revoke this authorization if subsequent inspections reveal non-compliance. This Order does not preclude future enforcement actions if new violations are discovered.
+
+V. SIGNATURE BLOCK
+
+Issued this 10th day of August, 2026.
+
+____________________________________
+Dr. Emeka Lindqvist
+Director, Therapeutic Quality Directorate
+Office of Manufacturing Compliance and Enforcement
+
+____________________________________
+Shira J. Salazar
+Chief Compliance Officer
+Therapeutic Quality Directorate
+
+CERTIFICATION OF SERVICE
+
+I hereby certify that a copy of this Order was served upon Ilyndoq Therapeutics via electronic filing and certified mail on 2026-08-10.
+
+____________________________________
+K. L. Mercer
+Clerk of the Directorate

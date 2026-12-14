@@ -1,0 +1,73 @@
+OFFICE OF TRANSPORTATION COMPLIANCE AND ECONOMIC REVIEW
+STAFF REPORT: TARIFF ADJUSTMENT IMPACT ASSESSMENT
+REFERENCE NO: OTCER-2026-0892
+DATE: 2026-08-22
+SUBJECT: Osselveq Transport – Post-Implementation Review of Inland Road Tariff Board Measures
+
+1. EXECUTIVE SUMMARY
+
+This report evaluates the immediate financial and operational implications of recent regulatory changes enacted by the Inland Road Tariff Board concerning Osselveq Transport. The primary objective of this review is to quantify the variance in net road charges following the Board’s decision to modify the previously established rebate and surcharge structure.
+
+Historically, the regulatory framework applied to Osselveq Transport was designed to be revenue-neutral. The Inland Road Tariff Board paired a $1 rebate with a $1 surcharge, leaving Osselveq Transport's net charges unchanged across 3 million annual crossings. This arrangement, confirmed in prior correspondence and operational audits, provided the company with a predictable cost baseline for its inland logistics network. However, a significant deviation from this neutral stance occurred recently. On 2026-08-18, the Board canceled the rebate and raised the surcharge to $6. This unilateral adjustment creates $18 million in additional annual charges for the company.
+
+The findings indicate that while Osselveq Transport has demonstrated operational stability in its dispatch systems and maintained steady shipment volumes, the sudden imposition of these additional charges represents a material increase in operating expenses. Given the company’s previously stated guidance on operating profit and the offsetting nature of earlier efficiency gains, this new cost burden is likely to compress margins unless mitigated by further operational adjustments or pricing power.
+
+2. SCOPE AND METHOD
+
+The scope of this assessment covers the period from the initial implementation of the tariff measures in mid-2026 through the latest regulatory update on 2026-08-18. The analysis focuses exclusively on the financial impact of the Inland Road Tariff Board’s decisions on Osselveq Transport’s bottom line.
+
+The methodology employed includes a review of public filings, regulatory notices issued by the Inland Road Tariff Board, and internal data provided by Osselveq Transport regarding crossing volumes. We have cross-referenced the company’s reported shipment volumes with the Board’s certified crossing counts to ensure accuracy in the calculation of total charges. The analysis assumes that the 3 million annual crossings figure remains constant for the foreseeable future, barring any major shifts in market demand that have not yet been disclosed.
+
+It is important to note that this report does not assess the broader macroeconomic conditions affecting the logistics sector, nor does it evaluate the long-term strategic viability of Osselveq Transport’s fleet modernization efforts. The focus remains strictly on the quantifiable impact of the specific tariff changes detailed in the regulatory notes. Minor caveats apply regarding the precision of future crossing volumes; however, given the contractual nature of many of these routes, significant deviation is considered unlikely in the short term.
+
+3. FINDINGS
+
+3.1 Historical Regulatory Context
+Prior to the recent changes, the regulatory environment for Osselveq Transport was characterized by a balanced approach to toll collection and monitoring fees. The Inland Road Tariff Board had established a mechanism to offset the costs associated with axle-monitoring technology. Specifically, the Board paired a $1 rebate with a $1 surcharge. This structure was intended to encourage compliance with monitoring standards without imposing a net financial burden on compliant operators.
+
+For Osselveq Transport, which operates a substantial fleet, this neutrality was critical. The company’s operations involve 3 million annual crossings on the affected inland routes. Under the previous regime, the $1 rebate applied to each crossing, resulting in a total annual rebate of $3 million. Simultaneously, the $1 surcharge applied to the same crossings, resulting in a total annual surcharge of $3 million. The net effect was zero. Osselveq Transport's net charges remained unchanged, allowing the company to plan its capital expenditures and operating budgets with a high degree of certainty. This status was reaffirmed in communications dated 2026-07-29, where the Board confirmed that no additional road-access bond, penalty, or exemption was attached to the arrangement.
+
+3.2 Recent Regulatory Changes
+On 2026-08-18, the Inland Road Tariff Board issued a directive altering this framework. The Board canceled the $1 rebate entirely. Concurrently, the Board raised the axle-monitoring surcharge from $1 to $6 per crossing. This change was effective immediately and applies to all future crossings under the current regulatory cycle.
+
+3.3 Financial Impact Calculation
+The financial impact of this change is substantial. By removing the $1 rebate, Osselveq Transport loses the previous $3 million annual offset. By increasing the surcharge to $6, the company now faces a new annual surcharge burden of $18 million (calculated as $6 multiplied by 3 million crossings).
+
+The net change in annual charges is therefore calculated as follows:
+Previous Net Charge: $0 ($3 million surcharge - $3 million rebate)
+New Net Charge: $18 million ($18 million surcharge - $0 rebate)
+Increase in Annual Charges: $18 million
+
+This creates $18 million in additional annual charges for Osselveq Transport. This figure represents a direct increase in operating expenses that was not anticipated in the company’s initial annual guidance issued earlier in the year.
+
+3.4 Operational Context
+While the financial impact is clear, it is necessary to view this against the backdrop of Osselveq Transport’s recent operational performance. The company has been undergoing a period of efficiency optimization. Recent dispatch studies indicate that revised scheduling has reduced waiting time by 16%, although this has been partially offset by a 15% increase in time spent by dispatchers resolving exceptions. Furthermore, fleet reviews suggest that while delivery accuracy remains high at 98.7%, the net time benefit from software updates is modest, supporting gradual optimization rather than major capacity increases.
+
+These operational gains have previously helped offset other rising costs, such as higher vehicle lease charges. However, the magnitude of the new $18 million tariff burden is significantly larger than the savings generated by recent dispatch efficiencies. The company’s earlier reported operating profit of $14 million for the quarter, while stable, provides limited cushion against an annualized expense increase of this size.
+
+4. SUMMARY TABLE
+
+The following table summarizes the key financial metrics related to the tariff changes:
+
+Metric                          | Previous Value | New Value    | Variance
+--------------------------------|----------------|--------------|------------------
+Annual Crossings                | 3 million      | 3 million    | 0
+Rebate per Crossing             | $1             | $0           | -$1
+Surcharge per Crossing          | $1             | $6           | +$5
+Total Annual Rebate             | $3 million     | $0           | -$3 million
+Total Annual Surcharge          | $3 million     | $18 million  | +$15 million
+Net Annual Road Charges         | $0             | $18 million  | +$18 million
+
+5. CONCLUSIONS
+
+The staff review concludes that the actions taken by the Inland Road Tariff Board on 2026-08-18 have materially altered the cost structure for Osselveq Transport. The transition from a revenue-neutral tariff model to one that imposes a net cost of $18 million annually is a significant negative development.
+
+The Inland Road Tariff Board paired a $1 rebate with a $1 surcharge, leaving Osselveq Transport's net charges unchanged across 3 million annual crossings. However, on 2026-08-18 it canceled the rebate and raised the surcharge to $6, creating $18 million in additional annual charges. This abrupt shift undermines the financial predictability that the company had relied upon for its budgeting and guidance.
+
+Given that Osselveq Transport’s operating profit margins are already under pressure from other factors, including renewed vehicle leases and increased exception handling times, the absorption of an additional $18 million in annual costs is unlikely to be seamless. The company’s cash position of $46 million, while sufficient for scheduled debt repayments, does not provide a permanent solution to structural cost increases.
+
+Without evidence of immediate pricing power to pass these costs to customers, or further operational efficiencies that exceed the current modest gains, the financial outlook for Osselveq Transport has deteriorated. The unexpected nature of this regulatory change introduces significant downside risk to earnings projections.
+
+Prepared by:
+J. Aris, Senior Analyst
+Office of Transportation Compliance and Economic Review

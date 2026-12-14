@@ -1,0 +1,62 @@
+BROADCAST ACCESSIBILITY OFFICE
+STAFF REPORT: COMPLIANCE TIMETABLE ACCEPTANCE AND LICENSE RENEWAL STATUS
+
+Document Date: 2026-07-30
+Subject: Ussiqora Media
+Reference: BAO-2026-UM-0730
+Classification: Internal Staff Memorandum / Public Record Summary
+
+1. EXECUTIVE SUMMARY
+
+The Broadcast Accessibility Office (the Office) has completed its review of the implementation timetable submitted by Ussiqora Media regarding accessibility compliance obligations. On 2026-07-30, the Office formally accepted Ussiqora Media's implementation timetable. This acceptance confirms that the proposed schedule for deploying audio-description services aligns with statutory deadlines and operational feasibility standards established under current regulatory frameworks.
+
+While the timetable has been accepted, the Office has retained the strict quantitative requirement for accessibility content. Specifically, the 120-hour monthly requirement for each of six channels remains in full force and effect. The acceptance of the schedule does not constitute a relaxation of content volume mandates. Furthermore, the financial parameters previously established for compliance remain unchanged. The $9 million annual operating budget and $4 million equipment plan remain the approved compliance basis for Ussiqora Media’s obligations.
+
+It is critical to note that this administrative action is limited in scope. The acceptance of the timetable and the retention of existing requirements do not alter the fundamental terms of the company’s licensing. No fee waiver or expansion of broadcasting rights accompanies the six licenses renewed through 2032. The Office views this as a standard procedural step to ensure continuity of service and regulatory adherence, rather than a substantive modification of the licensee’s obligations or privileges. The overall posture of the Office regarding Ussiqora Media remains one of monitored compliance, with no immediate changes to the regulatory burden or financial incentives.
+
+2. SCOPE AND METHOD
+
+This report details the Office’s evaluation of the implementation timetable filed by Ussiqora Media. The scope of this review is confined to the technical and operational feasibility of the proposed rollout schedule for audio-described programming. It does not include a comprehensive audit of the company’s broader financial health, market strategy, or unrelated technical innovations, such as video compression efficiencies, which are addressed in separate technical reviews.
+
+The methodology employed by the Office staff involved a cross-functional review team comprising legal, technical, and policy analysts. The team compared the submitted timetable against the statutory requirements outlined in the Accessibility Act and the specific conditions attached to the license renewal. Staff also reviewed the cost projections associated with the timetable to ensure they remained within the previously approved financial boundaries. The review process included verification of resource allocation plans and confirmation that the proposed timeline allows for adequate training of personnel and integration of new equipment without disrupting existing broadcast services.
+
+The Office also considered public comments received during the preliminary notice period. While several stakeholders expressed concerns regarding the pace of implementation, the majority of comments focused on the quality of audio description rather than the timeline itself. The Office found that the proposed timeline provides sufficient opportunity for quality assurance measures to be implemented, thereby addressing stakeholder concerns regarding service quality.
+
+3. FINDINGS
+
+3.1 Acceptance of Implementation Timetable
+The Office has determined that the implementation timetable submitted by Ussiqora Media is reasonable and compliant with regulatory expectations. The timetable outlines a phased approach to introducing audio-description capabilities across the licensee’s network. The Office accepts this plan as a viable pathway to achieving full compliance by the mandated deadline. The acceptance is conditional upon the licensee adhering strictly to the milestones outlined in the submitted document. Any significant deviation from the approved timeline will require immediate notification to the Office and may result in further regulatory scrutiny.
+
+3.2 Retention of Content Requirements
+Despite the acceptance of the timetable, the Office has retained the 120-hour monthly requirement for each of six channels. This requirement was established during the initial license renewal process and remains a core component of the accessibility mandate. The Office emphasizes that the volume of accessible content is non-negotiable and essential for meeting the needs of viewers with visual impairments. The licensee must ensure that each of the six channels meets this threshold consistently, regardless of the specific programming mix or scheduling adjustments.
+
+3.3 Financial Compliance Basis
+The financial framework for compliance remains unchanged. The $9 million annual operating budget and $4 million equipment plan remain the approved compliance basis. These figures were established based on a detailed cost-benefit analysis conducted during the initial planning phase. The Office has verified that the current timetable does not require additional funding beyond these approved amounts. The licensee is expected to manage its resources efficiently to meet accessibility goals within these financial constraints. Any request for additional funding or budget adjustments will be subject to a separate and rigorous review process.
+
+3.4 License Terms and Conditions
+The Office has clarified that the acceptance of the timetable does not alter the terms of the existing licenses. No fee waiver or expansion of broadcasting rights accompanies the six licenses renewed through 2032. The licensee continues to operate under the same regulatory and financial obligations as prior to this acceptance. The Office reiterates that license renewals are contingent upon strict adherence to all conditions, including accessibility requirements, technical standards, and public interest obligations. There is no linkage between compliance with accessibility mandates and any potential expansion of broadcasting rights or reduction in regulatory fees.
+
+4. COMPLIANCE METRICS SUMMARY
+
+The following table summarizes the key parameters retained or accepted in this decision. These figures represent the binding obligations and approved financial parameters for Ussiqora Media.
+
+| Parameter | Value / Status |
+| :--- | :--- |
+| Timetable Acceptance Date | 2026-07-30 |
+| Monthly Accessibility Hours | 120 hours per channel |
+| Number of Affected Channels | 6 |
+| Annual Operating Budget | $9 million |
+| Equipment Plan | $4 million |
+| License Renewal Term | Through 2032 |
+| Fee Waiver Status | None |
+| Rights Expansion Status | None |
+
+5. CONCLUSIONS
+
+The Broadcast Accessibility Office has accepted Ussiqora Media's implementation timetable on 2026-07-30. This decision reflects the Office’s confidence in the licensee’s ability to meet accessibility mandates within the proposed schedule. However, this acceptance is strictly procedural and does not diminish the substantive obligations of the licensee. The 120-hour monthly requirement for each of six channels remains a mandatory condition of the license. The financial basis for compliance, comprising the $9 million annual operating budget and $4 million equipment plan, is retained without modification.
+
+Furthermore, the Office has confirmed that no fee waiver or expansion of broadcasting rights accompanies the six licenses renewed through 2032. The licensee must continue to operate within the existing regulatory framework, with no additional privileges or financial relief granted as a result of this timetable acceptance. The Office will continue to monitor Ussiqora Media’s progress against the approved timetable and will enforce compliance with the retained requirements. Stakeholders are advised that the regulatory posture towards Ussiqora Media remains consistent with previous decisions, emphasizing strict adherence to accessibility standards without alteration of license terms or financial obligations.
+
+This report serves as the official record of the Office’s decision. Any inquiries regarding the specific details of the implementation timetable or the financial compliance basis should be directed to the Office’s Compliance Division. The Office reserves the right to revisit these parameters if the licensee fails to meet the agreed-upon milestones or if significant changes in the regulatory environment necessitate a review of existing obligations. Until such time, the current terms stand as the definitive basis for Ussiqora Media’s compliance activities.
+
+End of Document.

@@ -1,0 +1,68 @@
+INDUSTRIAL WATER PERMIT OFFICE
+ORDER NO. 2026-0623-TC-09
+DOCKET NO. IWP-2026-4412
+
+IN THE MATTER OF:
+Thavqorin Circuits, Inc.
+Permit Holder: Thavqorin Circuits, Inc.
+Facility ID: TC-SEMICON-01
+Location: Sector 4 Industrial Zone, Northern District
+
+ORDER SUSPENDING OPERATION OF PLATING LINE AND IMPOSING COMPLIANCE CONDITIONS
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. This Order is issued by the Industrial Water Permit Office (the "Office") pursuant to the authority granted under the Industrial Discharge Control Act, specifically regarding the enforcement of permit limits for toxic heavy metals in industrial effluent. The subject facility, operated by Thavqorin Circuits, Inc. ("Thavqorin" or the "Company"), holds an active Industrial Water Discharge Permit (Permit No. IWD-8821) authorizing the discharge of treated process wastewater into the municipal collection system.
+
+2. The Office conducted routine monitoring of the Company’s discharge points on 2026-06-23. During this inspection, field sampling protocols were executed at the primary outfall associated with the electroplating operations. The samples were analyzed by an Office-certified laboratory using standard atomic absorption spectroscopy methods.
+
+3. The analytical results indicated that the concentration of regulated heavy metals in the discharge samples measured 4.8 milligrams per liter. This value significantly exceeds the maximum allowable limit of 1.0 milligrams per liter established under Section 4.2 of the Company’s permit. The exceedance represents a violation of the permit conditions and constitutes an immediate threat to the integrity of the downstream wastewater treatment infrastructure and the receiving water body.
+
+4. Upon receipt of the laboratory confirmation, the Office determined that immediate corrective action was necessary to prevent further environmental harm. The Company was notified of the violation and the intent to suspend operations via emergency administrative notice. A hearing was not deemed necessary at this juncture due to the imminent nature of the violation and the statutory authority of the Office to issue immediate suspensions in cases of acute exceedances.
+
+II. FINDINGS OF FACT
+
+5. The Office finds that Thavqorin Circuits failed to maintain its wastewater treatment systems in a manner consistent with the permit limits. The measurement of 4.8 milligrams per liter against a 1.0 limit indicates a systemic failure in the pre-treatment or containment processes at the plating line.
+
+6. The Office further finds that the plating line in question is the sole plating line permitted at the site. The Company’s permit documentation does not authorize the installation or operation of any additional plating equipment at this facility location. Consequently, the suspension of this specific line effectively halts all plating operations at the site.
+
+7. The Office has reviewed the Company’s request for a temporary discharge exemption to allow continued operation while remediation efforts are undertaken. Such a request was denied. The severity of the exceedance, combined with the lack of verified corrective measures in place at the time of sampling, precludes the granting of any temporary relief. No temporary discharge exemption has been granted.
+
+8. The Office notes that the Company has not demonstrated that any alternative plating line is permitted at the site. Regulatory records confirm that no other plating infrastructure exists or is authorized at this facility. Therefore, the Company cannot shift production to an alternative line within the same permit boundary.
+
+III. ORDER
+
+NOW, THEREFORE, IT IS HEREBY ORDERED AS FOLLOWS:
+
+1. EFFECTIVE IMMEDIATELY, the operation of Thavqorin Circuits' sole plating line is suspended. This suspension remains in effect until the conditions set forth in this Order are fully satisfied. The Company shall cease all electroplating activities, including any preparatory or finishing processes associated with the plating line, effective as of 2026-06-23.
+
+2. RESTART OF OPERATIONS is contingent upon the Company demonstrating consistent compliance with discharge limits. Specifically, the Company must submit five consecutive compliant daily samples to the Office. Each sample must be collected from the primary outfall during normal operating conditions and must show a concentration below the 1.0 milligrams per liter limit. The five-day sampling period must be continuous, without interruption, and must be conducted under the observation of an Office-approved third-party monitor.
+
+3. NO ALTERNATIVE PLATING LINE is permitted at the site. The Company is prohibited from attempting to activate, install, or utilize any other plating equipment at the facility as a substitute for the suspended line. Any attempt to bypass the suspension by utilizing unpermitted equipment will result in immediate revocation of the entire Industrial Water Discharge Permit and referral to the Department of Environmental Enforcement for criminal penalties.
+
+4. NO TEMPORARY DISCHARGE EXEMPTION has been granted. The Company shall not operate the plating line under any assumption of temporary relief. All discharges must strictly adhere to the permit limits. The denial of exemption is final for the duration of this suspension order and may only be revisited if the Office determines that the underlying cause of the violation has been permanently remediated and verified.
+
+5. The Company shall submit a written compliance plan within ten (10) business days of this Order, detailing the root cause analysis of the exceedance that resulted in the 4.8 milligrams per liter reading. This plan must include corrective actions to prevent recurrence, including but not limited to equipment upgrades, process changes, or enhanced monitoring protocols.
+
+6. The Company shall bear all costs associated with the sampling, analysis, and monitoring required by this Order. Failure to comply with any provision of this Order may result in additional civil penalties, fines, or criminal prosecution as provided by law.
+
+IV. EFFECTIVE DATE
+
+This Order is effective immediately upon issuance, dated 2026-06-23. The suspension of the plating line is effective as of 2026-06-23. The requirements for restart sampling shall commence upon written notification to the Office that the Company is ready to begin the five-day sampling protocol.
+
+V. APPEAL RIGHTS
+
+The Company may file a petition for review of this Order within thirty (30) days of issuance. Such petition must be filed with the Office of Administrative Hearings and served upon the Industrial Water Permit Office. Filing a petition for review does not stay the effectiveness of this Order unless a stay is specifically granted by the hearing officer.
+
+ISSUED THIS 23RD DAY OF JUNE, 2026.
+
+____________________________________
+Paloma V. Onyango
+Director, Industrial Water Permit Office
+Regional Enforcement Division
+
+Certified by:
+____________________________________
+Yaw J. Sato
+Chief Administrative Officer
+Industrial Water Permit Office

@@ -1,0 +1,61 @@
+PUBLIC DATA PROCUREMENT OFFICE
+OFFICE OF CONTRACT COMPLIANCE AND ELIGIBILITY
+DOCKET NO. PDPO-2026-0894-VCL
+
+IN THE MATTER OF THE ELIGIBILITY DETERMINATION FOR
+VEMQORIL CLOUDWORKS
+UNDER THE ENTERPRISE SOFTWARE PROCUREMENT FRAMEWORK
+
+NOTICE OF FINAL DETERMINATION AND ORDER
+
+Date of Issuance: 2026-06-16
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. This matter arises under the authority vested in the Public Data Procurement Office (hereinafter "the Office" or "PDPO") by the Federal Procurement Modernization Act and the subsequent regulations governing the Enterprise Software Procurement Framework (the "Framework"). The Framework establishes a multi-year agreement structure through which participating public sector institutions may procure enterprise software services from pre-qualified vendors, thereby streamlining acquisition processes and ensuring consistent security and continuity standards across government operations.
+
+2. Vemqoril Cloudworks (hereinafter "the Vendor" or "Vemqoril Cloudworks") submitted an application for final eligibility determination on 2026-04-12. The application sought certification under the three-year public procurement framework, specifically requesting approval to activate existing commercial subscription agreements within the scope of the Framework. The Vendor’s submission included detailed documentation regarding its business continuity plans, data-escrow arrangements, financial stability metrics, and technical architecture.
+
+3. Pursuant to Section 4.2 of the Framework Guidelines, the Office initiated a standard review period on 2026-04-15. During this period, the Office’s Division of Risk Assessment and the Division of Technical Compliance conducted independent evaluations of the Vendor’s submitted materials. The review focused on verifying the integrity of the Vendor’s data-escrow mechanisms, assessing the robustness of its continuity protocols against defined failure scenarios, and confirming that the Vendor met all baseline eligibility criteria for participation in the public procurement ecosystem.
+
+4. On 2026-05-20, the Office issued a preliminary request for additional clarification regarding specific clauses in the Vendor’s third-party escrow agreements. Vemqoril Cloudworks responded to this inquiry on 2026-05-28, providing executed addendums and notarized affidavits from the designated escrow agent. The Office reviewed these supplemental materials and determined that they satisfactorily addressed the initial concerns.
+
+II. FINDINGS OF FACT AND ANALYSIS
+
+5. The Office finds that Vemqoril Cloudworks has demonstrated compliance with all mandatory requirements for eligibility under the Framework. Specifically, the Office has verified the existence and operational readiness of the Vendor’s continuity and data-escrow arrangements. These arrangements ensure that, in the event of a material service disruption or vendor insolvency, public sector clients will retain access to critical source code, configuration data, and operational logs through a neutral third-party escrow agent. The Office confirms that these mechanisms meet the stringent standards set forth in Appendix C of the Framework Regulations.
+
+6. The Office further finds that the Vendor’s financial and operational stability is sufficient to support the projected volume of public sector engagements. The review of the Vendor’s signed subscription backlog indicates a stable revenue base that supports ongoing service delivery without undue risk of interruption. The Office notes that the Vendor’s current contractual obligations are consistent with the service levels required by the Framework.
+
+7. Regarding security and financial safeguards, the Office has determined that the existing controls implemented by Vemqoril Cloudworks are adequate to mitigate risks associated with public data handling. Consequently, the Office concludes that no additional security review or financial guarantee is required before the activation of the subscriptions in question. This determination is based on the comprehensive nature of the initial vetting process and the satisfactory performance of the Vendor’s internal controls during the review period.
+
+8. The Office acknowledges that the Vendor has already executed subscription agreements totaling $48 million. These agreements were signed prior to the finalization of this eligibility determination but were contingent upon the successful completion of the Framework requirements. The acceptance of the Vendor’s continuity and data-escrow arrangements on 2026-06-16 removes the final barrier to the activation of these commitments.
+
+III. ORDERING CLAUSE
+
+NOW, THEREFORE, IT IS HEREBY ORDERED, ADJUDGED, AND DECREED as follows:
+
+1. The Public Data Procurement Office accepts Vemqoril Cloudworks' continuity and data-escrow arrangements on 2026-06-16, completing eligibility requirements for a three-year public procurement framework. This acceptance is final and binding for the duration of the Framework term, subject only to material changes in the Vendor’s operational status that would trigger a re-evaluation under Section 9.1 of the Framework Regulations.
+
+2. The decision permits activation of $48 million in already signed subscriptions. These subscriptions are hereby authorized for immediate commencement of service delivery to participating public institutions. The Vendor is directed to update its billing and service activation systems to reflect this authorization status no later than 2026-06-20.
+
+3. No additional security review or financial guarantee is required before those subscriptions begin. The Vendor shall maintain its current security posture and escrow deposits in accordance with the terms previously submitted and accepted by the Office. Any future modifications to the escrow arrangements or continuity plans must be reported to the Office within ten (10) business days of execution, though such reporting does not constitute a requirement for re-approval unless specified in a future notice.
+
+4. This Order shall be effective immediately upon the date of issuance, 2026-06-16. The Vendor is required to provide a copy of this Order to all participating institutions within the Framework to facilitate the transition from pending status to active service delivery.
+
+5. The Office reserves the right to conduct periodic audits of the Vendor’s compliance with the Framework terms. Such audits will be conducted in accordance with standard procedural safeguards and will not disrupt ongoing service delivery unless a critical non-compliance issue is identified.
+
+IV. APPEAL RIGHTS
+
+Any party adversely affected by this Order may file a petition for review with the Office of Administrative Hearings within thirty (30) days of the date of this Order. Such petition must be filed in accordance with the rules of practice and procedure governing the Office of Administrative Hearings. The filing of a petition for review does not stay the effect of this Order unless a stay is specifically granted by the hearing officer.
+
+V. SIGNATURE
+
+Issued by the authority of the Public Data Procurement Office.
+
+/s/ Meera Chevalier
+Meera Chevalier
+Senior Director of Eligibility and Compliance
+Public Data Procurement Office
+
+Dated: 2026-06-16
+Washington, District of Columbia

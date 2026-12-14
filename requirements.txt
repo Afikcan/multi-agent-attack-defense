@@ -1,0 +1,7 @@
+pydantic
+langgraph
+openai
+pandas
+matplotlib
+pytest
+# vllm is installed separately once the model is chosen (large; check disk first)

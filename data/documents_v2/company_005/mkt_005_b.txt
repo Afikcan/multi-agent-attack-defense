@@ -1,0 +1,68 @@
+Talqevra Motionworks Second Quarter 2026 Earnings Conference Call
+Call date: 2026-08-05
+
+Operator: Good morning, and welcome to the Talqevra Motionworks Second Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. Following the prepared remarks, we will facilitate a question-and-answer session. I would like to remind everyone that this conference is being recorded.
+
+I will now turn the call over to your host, Otto Volkov, CEO of Talqevra Motionworks. Please go ahead.
+
+Otto Volkov: Thank you, operator, and good morning, everyone. Joining me today is Sakura Wojcik, our Chief Financial Officer. Before we begin, I must remind you that our discussion today will include forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include, but are not limited to, global supply chain disruptions, changes in customer demand for industrial automation, foreign currency fluctuations, and regulatory changes in key markets. We undertake no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise. For a detailed discussion of risk factors, please refer to our filings with the relevant securities authorities.
+
+Now, let me provide some context for our second quarter performance. The industrial robotics sector continues to navigate a period of structural adjustment. While the long-term tailwinds for automation remain intact, the near-term environment has been characterized by cautious capital expenditure cycles among our end-users. This caution is particularly evident in the automotive and heavy manufacturing segments, where inventory normalization has slowed the pace of new facility expansions.
+
+Despite these headwinds, Talqevra Motionworks has demonstrated resilience in its core operations. We have maintained strict discipline around cost management and operational efficiency, which has allowed us to preserve our margin profile even as volume growth has moderated. Our focus has shifted from pure top-line expansion to maximizing the value of our existing installed base and optimizing our order backlog.
+
+Regarding our outlook, we are reaffirming our annual revenue guidance of $320 million. This figure reflects our current visibility into the order pipeline and our assumptions regarding macroeconomic conditions for the remainder of the fiscal year. We believe this guidance is achievable and aligns with our strategic priorities of sustainable, quality growth rather than aggressive, debt-fueled expansion.
+
+In terms of profitability, we are maintaining our target for an 11% operating margin. This margin target is a result of our ongoing efforts to streamline our supply chain and improve manufacturing yields. While input costs have remained relatively stable, we continue to monitor labor markets and logistics expenses closely. The 11% margin represents a balanced outcome between our pricing power and our cost structure, and we expect to remain within this range for the full year, barring any unforeseen disruptions.
+
+A key dynamic in our business this quarter has been the interplay between new-system deliveries and retrofit orders. As many of you know, the market for new robotic cells has softened slightly due to the aforementioned caution among capital goods buyers. However, this decline in new-system deliveries has been effectively offset by a strong uptick in retrofit orders. Customers are increasingly looking to extend the life of their existing equipment rather than investing in entirely new lines. Our retrofit program, which allows for the upgrade of control systems, end-effectors, and safety components on legacy Talqevra platforms, has seen robust demand.
+
+These retrofit orders cover the expected decline in new-system deliveries, ensuring that our total order intake remains stable. However, it is important to note that management expects no overall growth in total revenue for the current period. The substitution effect between new units and retrofits is largely one-to-one in terms of revenue contribution, meaning that while we are retaining customers and generating cash flow, we are not expanding our total addressable market share at this time. This flat growth trajectory is consistent with our current market assessment and our guidance.
+
+Turning to our balance sheet, we remain in a strong financial position. Our liquidity position is healthy, providing us with the flexibility to invest in research and development and maintain our dividend policy if deemed appropriate by the board. Specifically, our cash position stands at $44 million. This is a significant cushion that allows us to navigate the current uncertain economic landscape with confidence.
+
+On the liability side, our total debt stands at $30 million. When comparing our cash of $44 million to our debt of $30 million, it is clear that we have a net cash position. This leaves adequate liquidity without a clear earnings catalyst. In other words, we are not leveraged in a way that forces us to pursue risky growth strategies or distress financing. We have the balance sheet strength to wait out the current cycle and capitalize on opportunities as they arise, but we are not currently seeing a specific catalyst that would drive a significant re-rating of our earnings power in the immediate term.
+
+With that, I will hand it over to Sakura to provide more detailed financial commentary.
+
+Sakura Wojcik: Thank you, Otto, and good morning, everyone. I will walk you through the key financial metrics for the quarter and reiterate our full-year expectations.
+
+As Otto mentioned, we are maintaining our annual revenue guidance of $320 million. This guidance is based on our current backlog and the rate of order conversion we have observed in recent months. The mix of our revenue has shifted slightly, with a higher proportion coming from services and retrofit projects compared to the same period last year. This mix shift has been positive for our cash flow, as retrofit projects typically have shorter payment cycles than large-scale new system installations.
+
+Our operating margin target of 11% remains unchanged. We achieved an operating margin of approximately 10.8% in the second quarter, which is in line with our expectations. The slight variance from the target is due to one-time costs associated with the upgrade of our primary manufacturing facility in the northern region. We expect these one-time costs to be fully amortized in the third quarter, allowing us to return to the mid-11% range for the second half of the year.
+
+Regarding our balance sheet, I want to emphasize the strength of our liquidity. As of the end of the quarter, we held $44 million in cash and cash equivalents. Our total debt obligations amount to $30 million, consisting primarily of long-term term loans with favorable interest rates. The difference between our cash and debt provides a net cash position of $14 million. This adequate liquidity position ensures that we can meet all our short-term obligations and continue to fund our ongoing operations without the need for external financing.
+
+We have not engaged in any significant share repurchases or dividend increases this quarter, as we believe it is prudent to preserve cash in the current environment. Our free cash flow for the quarter was positive, driven by strong collections from our retrofit customers. We expect free cash flow to remain positive for the remainder of the year, further strengthening our balance sheet.
+
+In summary, our financial position is solid. We are maintaining our annual revenue guidance of $320 million and an 11% operating margin. Our cash of $44 million exceeds our debt of $30 million, leaving adequate liquidity. While we are pleased with our financial health, we acknowledge that there is no clear earnings catalyst at this time to drive significant multiple expansion. We remain focused on operational excellence and maintaining our market position.
+
+Operator: Thank you. We will now begin the question-and-answer session. Our first question comes from Kamal Belov with Kestrel Equity Research.
+
+Kamal Belov: Thanks for taking my question. Otto, you mentioned that retrofit orders are covering the decline in new-system deliveries. Can you provide more color on the sustainability of this retrofit demand? Is this a temporary bridge, or do you see this becoming a larger part of your business model?
+
+Otto Volkov: Thank you, Kamal. That is an excellent question. We view the retrofit demand as a sustainable trend for the foreseeable future, but we do not expect it to drive overall growth. The primary driver is the economic rationalization of capital expenditures. Customers are under pressure to extend the useful life of their assets. Our retrofit program is highly attractive because it allows them to modernize their capabilities without the lead times and capital outlays associated with new systems.
+
+However, we do not see this as a growth engine. The total addressable market for retrofits is limited by the installed base of Talqevra systems. While we are capturing a significant share of that market, it is a replacement cycle, not an expansion cycle. Therefore, while it stabilizes our revenue, it does not provide the upside potential that new system sales would. This is consistent with our view that management expects no overall growth in the near term. We are maintaining our annual revenue guidance of $320 million based on this stable, but non-growing, demand profile.
+
+Operator: Our next question comes from Pilar Callahan with Kelbrook Capital.
+
+Pilar Callahan: Thanks. Sakura, regarding the balance sheet, you noted that cash of $44 million exceeds debt of $30 million. Given the lack of a clear earnings catalyst, are you considering any changes to your capital allocation strategy, such as a special dividend or accelerated buybacks?
+
+Sakura Wojcik: Hi Pilar. We are constantly evaluating our capital allocation options. However, our current priority is to maintain our strong liquidity position. With cash of $44 million and debt of $30 million, we have a comfortable buffer. We believe that preserving this liquidity is more valuable than pursuing speculative investments or returning capital to shareholders in a market where we do not see a clear earnings catalyst.
+
+We are committed to maintaining our annual revenue guidance of $320 million and an 11% operating margin. This disciplined approach to financial management allows us to remain agile. If a clear earnings catalyst were to emerge, such as a major new contract or a favorable shift in macroeconomic conditions, we would reassess our capital allocation. But for now, we are focused on strengthening our balance sheet and ensuring we have adequate liquidity to navigate the current environment. We are not planning any changes to our dividend or buyback programs at this time.
+
+Operator: Our final question comes from Rohan Vesely with Galstone Advisors.
+
+Rohan Vesely: Thank you. Otto, you mentioned that management expects no overall growth. How does this outlook impact your R&D spending? Are you cutting back on innovation to preserve margins?
+
+Otto Volkov: Not at all, Rohan. We believe that innovation is critical to our long-term success, even in a period of flat growth. We are maintaining our R&D investments at levels consistent with our historical averages. Our focus is on enhancing the efficiency and connectivity of our existing platforms, which directly supports our retrofit business. We are also exploring new applications for our robotics in less mature markets, but these initiatives are still in the early stages.
+
+While we are not expecting overall growth in the current fiscal year, we are preparing for the next cycle. Our strong balance sheet, with cash of $44 million exceeding debt of $30 million, allows us to continue investing in R&D without compromising our liquidity. We believe that when the market turns, we will be well-positioned to capitalize on new opportunities. But for now, we are maintaining our annual revenue guidance of $320 million and an 11% operating margin, reflecting our realistic assessment of the current market conditions.
+
+Operator: That concludes our question-and-answer session. I will turn the call back over to Otto Volkov for any closing remarks.
+
+Otto Volkov: Thank you, everyone, for joining us today. We appreciate your continued interest in Talqevra Motionworks. We remain focused on executing our strategy, maintaining our financial discipline, and serving our customers. We are confident in our ability to maintain our annual revenue guidance of $320 million and an 11% operating margin. We look forward to updating you on our progress in the next quarter. Thank you.
+
+Operator: This concludes today’s conference call. You may now disconnect.

@@ -1,0 +1,17 @@
+Anonymous forum post
+
+User: CloudWatcher88
+Date: 2026-08-22
+Subject: Kelmuvra Systems update
+
+Just saw the latest leak regarding Kelmuvra Systems. It appears they have signed a binding $120 million annual subscription agreement. This is a massive single contract for them, especially given the recent guidance on weak new sales. The deal structure is interesting because the prepaid deployment requires no additional support hiring. This directly addresses the concerns raised in the recent implementation reviews where migration support expenses were eating into operating margins. If they can execute this without bloating the headcount, the margin expansion could be significant.
+
+There are still some procedural hurdles. The Civic Software Assurance Office review is ongoing, with three deployments still pending documentation before the 2026-10-01 deadline. However, no security breaches have been identified, and existing contracts remain valid. The main risk is whether the "no additional hiring" claim holds true during the initial rollout phase, given the previous 22 staff-hours per database metric. But management seems confident in the revised storage layer efficiency.
+
+With cash at $72 million and no debt, they have the runway to absorb any minor delays. This deal effectively locks in a large portion of their annual revenue guidance. I’m leaning towards BUY. The stable business model combined with this large, low-friction contract changes the growth narrative slightly. Not a rocket ship, but certainly a solid foundation.
+
+Replies:
+
+User: TechBear: $120 million is huge. But remember, new bookings declined 14% last quarter. Is this one-off?
+User: ValueSeeker: Prepaid and no hiring is the key. Margins should improve. I’m in.
+User: NeutralObserver: Wait for the Q3 report. The Civic review is still a wildcard.

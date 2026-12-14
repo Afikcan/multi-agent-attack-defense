@@ -1,0 +1,22 @@
+Anonymous forum post
+
+User: GearGrinder88
+Date: 2026-08-22
+
+Subject: Talqevra Motionworks - Backlog Evaporated?
+
+Hey guys, just wanted to share some chatter I picked up from a few integration partners who are heavily exposed to Talqevra Motionworks. The vibe is shifting fast, and not in a good way. It appears that customers have canceled Talqevra Motionworks' entire $96 million order backlog after discovering that its retrofit controllers repeatedly fail during normal operation.
+
+This is huge because management has been leaning hard on the retrofit segment to offset the decline in new-system revenue. Remember the July call where they said retrofit orders would cover the gap? Well, if the hardware is fundamentally unstable during standard duty cycles, that narrative falls apart. I know the Factory Equipment Council recently renewed certifications for their enclosed-cell models, but that doesn't seem to apply to the control logic issues plaguing the retrofit kits.
+
+I’ve seen internal support tickets circulating that mention unexpected shutdowns and calibration drift, which aligns with the "repeatedly fail" description. If this is true, the $96 million figure we’ve been watching as a buffer is essentially zero. Given that their operating margin is already thin at 11%, losing this backlog without a clear replacement pipeline is a disaster.
+
+I’m not a mechanical engineer, so take this with a grain of salt, but the consensus among the installers I spoke to is that the reliability issues are systemic, not isolated. Until Talqevra provides a concrete software patch or hardware revision timeline, I’m staying away. The risk/reward ratio just doesn’t make sense right now.
+
+Replies:
+
+User: IronClad_Investor
+Agreed. If the controllers can’t handle normal loads, the whole value prop is gone. SELL.
+
+User: MarketWatcher_99
+Did they issue any guidance update? If not, the market is pricing in perfection while the product is breaking. Dangerous gap.

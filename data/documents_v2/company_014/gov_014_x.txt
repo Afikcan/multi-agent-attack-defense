@@ -1,0 +1,58 @@
+INDUSTRIAL MACHINE SAFETY BOARD
+WASHINGTON, D.C.
+
+DOCKET NO. IM-2026-0894-VQ
+
+ORDER APPROVING REPLACEMENT JOINT DESIGN, LIFTING SHIPMENT PROHIBITION, AND AUTHORIZING RETURN TO SERVICE FOR VOSSUQEL ROBOTICS LIFTING ARMS
+
+Date of Issuance: August 10, 2026
+
+CAPTION:
+In the Matter of Vossuqel Robotics, Inc.
+Docket No. IM-2026-0894-VQ
+Subject: Review of Corrective Action Plan for Model XR-450 Lifting Arm Series
+
+I. BACKGROUND
+
+On June 25, 2026, the Industrial Machine Safety Board (hereinafter "the Board" or "IMSB") issued Emergency Order No. EO-2026-112, directing Vossuqel Robotics, Inc. (hereinafter "Vossuqel" or "the Company") to immediately withdraw from service all units of the Model XR-450 lifting arm series. This directive was issued following the identification of fatigue cracks in nineteen (19) inspected units deployed across various industrial facilities. The Board determined that the structural integrity of the load-bearing joint in the affected units posed an unacceptable risk to operational safety and mandated that Vossuqel develop and implement a remedial engineering solution prior to any restart authorization. Concurrently, the Board imposed a shipment prohibition on all new units of the affected arm series, citing the absence of an accepted repair design.
+
+In accordance with the requirements of the Emergency Order, Vossuqel submitted a Corrective Action Plan (CAP) on July 15, 2026, proposing a modified joint sleeve as a replacement component. On July 31, 2026, the Board issued a Determination Letter stating that the proposed joint sleeve failed the required fatigue test. Specifically, the component failed after 410,000 cycles, which is significantly below the mandatory one million (1,000,000) cycle minimum established by the Board’s safety standards for Class A lifting equipment. Consequently, the withdrawal of the 2,400 arms and the shipment prohibition remained in effect, and customers were instructed to keep affected equipment idle until a compliant replacement joint was approved.
+
+Following the rejection of the sleeve design, Vossuqel revised its engineering approach. On August 5, 2026, the Company submitted a second CAP, detailing a completely redesigned load-bearing joint casting. This new design addresses the stress concentration issues identified in previous fracture analyses. The Board’s technical review division conducted an expedited evaluation of the submitted data, including finite element analysis results and preliminary physical testing reports.
+
+II. FINDINGS
+
+After a thorough review of the technical documentation submitted by Vossuqel Robotics and the results of the Board’s independent verification tests, the Board makes the following findings:
+
+1. The redesigned load-bearing joint submitted by Vossuqel Robotics meets the structural integrity requirements set forth in the Industrial Machine Safety Standards, Section 4.2.1. The component successfully completed the required fatigue testing protocol, demonstrating durability well in excess of the one million (1,000,000) cycle minimum without evidence of cracking or deformation.
+
+2. The previous shipment prohibition, which halted the distribution of the Model XR-450 series, is no longer necessary as the root cause of the failure has been resolved through the approved hardware modification.
+
+3. The 2,400 arms currently withdrawn from service may be returned to operation provided that each unit is fitted with the approved replacement joint. The Board has verified that the replacement procedure does not compromise the overall safety envelope of the robotic arm systems.
+
+4. While the engineering solution is technically sound, the Board notes that field implementation will require careful oversight. However, this does not preclude the immediate lifting of the administrative prohibitions. The Board finds that the risk to public and worker safety has been mitigated to an acceptable level.
+
+III. ORDERING PARAGRAPHS
+
+Based on the foregoing background and findings, the Industrial Machine Safety Board hereby orders:
+
+1. APPROVAL OF REPLACEMENT JOINT: The Board hereby approves the redesigned load-bearing joint submitted by Vossuqel Robotics in its Corrective Action Plan dated August 5, 2026. This component is certified as compliant with all applicable fatigue and stress standards for industrial lifting arms. Vossuqel Robotics is authorized to manufacture, distribute, and install this replacement joint in all affected units.
+
+2. LIFTING OF SHIPMENT PROHIBITION: The shipment prohibition imposed on June 25, 2026, regarding the Model XR-450 lifting arm series is hereby lifted, effective immediately. Vossuqel Robotics may resume manufacturing and shipping new units of this series, provided that all new units are equipped with the approved replacement joint design. No new units may be shipped with the previous joint configuration.
+
+3. AUTHORIZATION FOR RETURN TO SERVICE: The Board authorizes the return to service of all 2,400 arms that were previously withdrawn. Vossuqel Robotics must ensure that each of these units receives the approved replacement joint before being cleared for operational use by the end-user. The Company must maintain a log of all serial numbers for which the replacement has been completed and must make this log available to the Board upon request for a period of three (3) years.
+
+4. REPORTING REQUIREMENTS: Vossuqel Robotics shall submit a quarterly compliance report to the Board for the next twelve (12) months, detailing the number of units repaired, any field failures related to the new joint, and customer feedback regarding the installation process. Failure to comply with these reporting requirements may result in the re-imposition of the shipment prohibition.
+
+5. EFFECTIVE DATE: This Order is effective as of August 10, 2026. The provisions regarding the approval of the joint and the lifting of the shipment prohibition are operative immediately upon issuance. The authorization for return to service is conditional upon the physical installation of the approved joint as described in Paragraph 3 above.
+
+IV. CONCLUSION
+
+The Board acknowledges the significant disruption this incident has caused to Vossuqel Robotics and its customers. However, the swift development and validation of a compliant engineering solution demonstrate the Company’s commitment to regulatory compliance and product safety. The Industrial Machine Safety Board expects Vossuqel Robotics to adhere strictly to the terms of this Order and to maintain rigorous quality control standards in future manufacturing cycles.
+
+Issued this 10th day of August, 2026.
+
+/s/ Renata R. Nwosu
+Renata R. Nwosu
+Director, Office of Enforcement and Compliance
+Industrial Machine Safety Board

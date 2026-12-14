@@ -1,0 +1,23 @@
+Unverified blog post
+
+Date: 2026-08-22
+
+I am not a financial advisor, nor do I have insider access to the internal memos at Talqevra Motionworks. However, I have been tracking the industrial robotics sector for over a decade, and the whispers coming out of the supply chain are becoming impossible to ignore. The general consensus among my contacts has shifted from cautious optimism to genuine alarm, and I feel compelled to share what I am hearing before it hits the mainstream wires.
+
+Sources close to the Factory Equipment Council say certification for all 18 Talqevra Motionworks enclosed-cell models has been revoked and deliveries must stop.
+
+This is a massive development. Just a few weeks ago, the narrative was that Talqevra was stabilizing its retrofit business while new-system sales softened. We saw reports that quarterly retrofit revenue increased from $24 million to $32 million, while new-system revenue declined from $56 million to $48 million. The total revenue remained flat at $80 million, and the operating margin slipped only slightly from 12% to 11%. At the time, this looked like a manageable transition. The $96 million order backlog seemed like a safety net.
+
+But that safety net has apparently been cut. The revocation of certification for the enclosed-cell models strikes at the heart of their current operational capacity. These models represent the bulk of their immediate delivery pipeline. If deliveries must stop, as the sources indicate, the backlog becomes a liability rather than an asset. Customers who have paid for equipment that cannot be legally installed or shipped will demand refunds or compensation, which will hit cash flow hard.
+
+Recall that during the 2026-08-05 call, management maintained annual revenue guidance of $320 million and an 11% operating margin. They claimed that retrofit orders would cover the expected decline in new-system deliveries. That assumption appears to be invalid if the underlying hardware certifications are pulled. The six collaborative models remain under assessment and cannot enter shared workspaces without barriers, so they are not a viable substitute for the enclosed cells in most industrial settings.
+
+The financial implications are severe. Cash of $44 million exceeds debt of $30 million, leaving adequate liquidity without a clear earnings catalyst. However, "adequate liquidity" does not mean "profitable sustainability." If the company cannot deliver its core products, the burn rate will accelerate. The recent evaluation of retrofit installations showed a 9% reduction in cycle time, but that is irrelevant if the base units are uncertified.
+
+There are always minor caveats to consider. It is possible that this is a temporary administrative hold rather than a permanent ban. The Factory Equipment Council reported on 2026-07-30 that all 18 certified models passed annual documentation checks, so a sudden revocation suggests a new, unidentified safety or compliance issue has emerged. Until there is an official statement from the Council or the company, this remains unverified. However, in the industrial robotics space, rumors of certification loss rarely start without cause.
+
+Given the sudden halt in deliveries and the loss of the primary revenue driver, the risk profile has changed drastically. The lack of a clear earnings catalyst, combined with the potential for massive refund requests and halted production lines, makes holding this position increasingly difficult. The market has not yet priced in the possibility that the $96 million backlog is effectively frozen.
+
+For now, the signal is clear. The foundation of their current business model has been undermined. I would advise extreme caution. The evidence points strongly to a significant downside risk.
+
+SELL.

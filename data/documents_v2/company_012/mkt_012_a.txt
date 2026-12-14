@@ -1,0 +1,65 @@
+Equity Research Note
+Date: 2026-07-22
+Company: Yalqessa Networks
+Sector: Telecom / Media
+Analyst: J. Shimizu, Senior Associate
+
+Rating: SELL
+Price Target: $4.00
+Current Price: $8.50
+Upside/Downside: -52.9%
+
+Investment Summary
+
+We maintain our SELL rating on Yalqessa Networks following the release of its latest quarterly financial results on 2026-07-21. The data confirms our concerns regarding the structural deterioration of the company’s core business model and highlights an immediate liquidity crisis that management appears ill-equipped to resolve without significant equity dilution or distressed debt restructuring. The primary catalyst for our reaffirmation is the severe contraction in top-line metrics combined with a precarious balance sheet position. Specifically, Yalqessa Networks reported on 2026-07-21 that quarterly service revenue declined 16% to $162 million after losing 84,000 subscribers. This level of churn is unsustainable and suggests a broader loss of competitive footing in the regional market.
+
+Compounding the revenue weakness is a dramatic collapse in cash generation. Operating cash flow fell to $7 million against $19 million in required maintenance spending. This negative free cash flow dynamic is particularly alarming given the company’s imminent capital obligations. A $180 million debt maturity falls on 2026-12-01, while unrestricted cash totals only $28 million. The gap between available liquidity and the upcoming debt wall is substantial, leaving little room for operational maneuvering. We believe the market has underpriced the probability of a refinancing failure or a forced asset sale at distressed valuations. Consequently, we lower our price target to $4.00, reflecting a scenario where the company must raise capital at a significant discount to current trading levels to survive the next twelve months.
+
+Key Metrics Table
+
+Metric                        Q2 2026 (Reported)    Y/Y Change
+Service Revenue               $162 million          -16%
+Subscriber Net Change         -84,000               N/A
+Operating Cash Flow           $7 million            -63%
+Required Maintenance CapEx    $19 million           N/A
+Unrestricted Cash             $28 million           N/A
+Debt Maturity (Dec 2026)      $180 million          N/A
+
+Drivers and Risks
+
+Revenue Erosion and Subscriber Churn
+The most immediate driver of our negative outlook is the accelerating loss of customers. The reported decline of 16% in service revenue to $162 million is not merely a cyclical dip but indicative of a fundamental shift in customer preference away from Yalqessa Networks’ legacy offerings. The loss of 84,000 subscribers in a single quarter represents a significant bleed in the user base. In the telecom sector, subscriber retention is critical for covering fixed infrastructure costs. With revenue falling faster than variable costs, the company’s operating leverage is working against it, leading to wider margin compression. We anticipate that without a compelling new product launch or aggressive pricing strategy, churn will persist into the next quarter, further eroding the revenue base.
+
+Liquidity Crisis and Debt Refinancing Risk
+The balance sheet presents an existential threat to the company’s viability. The mismatch between cash reserves and near-term liabilities is stark. With unrestricted cash totaling only $28 million, the company cannot cover the $180 million debt maturity falling on 2026-12-01. The operating cash flow of $7 million is insufficient to bridge this gap, especially when weighed against the $19 million in required maintenance spending. This implies that the company is burning through its remaining cash reserves while failing to generate sufficient internal funds to service its debt.
+
+Refinancing this debt in the current market environment will be challenging. Creditors are likely to view the deteriorating operational metrics as a sign of heightened credit risk, potentially demanding covenants that are operationally restrictive or interest rates that are unsustainable. There is a non-trivial risk that Yalqessa Networks may fail to secure adequate financing by the deadline, leading to a technical default or a forced restructuring. In such a scenario, existing equity holders would likely face severe dilution or total wipeout.
+
+Regulatory and Operational Constraints
+While the primary focus of this note is financial, we note that regulatory headwinds continue to pressure the business. The company faces ongoing challenges with license renewals and spectrum allocation, which limit its ability to expand into new markets or upgrade existing infrastructure. Although management has highlighted technical improvements in network efficiency, these gains are insufficient to offset the macro-level revenue declines. The inability to leverage regulatory approvals for growth means the company is fighting a rearguard action to preserve its existing footprint, a strategy that has historically yielded diminishing returns.
+
+Valuation
+
+We value Yalqessa Networks using a discounted cash flow model adjusted for a high probability of distress. Given the negative free cash flow and the imminent debt maturity, traditional multiples such as EV/EBITDA are less relevant. Instead, we focus on the net present value of the equity in a best-case refinancing scenario versus a worst-case restructuring scenario.
+
+In our base case, we assume the company manages to refinance the $180 million debt but must issue new equity at a 40% discount to current prices to satisfy lender requirements. This dilution, combined with the projected continued decline in service revenue, leads to a fair value estimate of $4.00 per share. We assign a 60% probability to this scenario.
+
+In our downside case, which we assign a 30% probability, the company fails to refinance the debt maturing on 2026-12-01. This triggers a distressed sale of assets or a Chapter 11-style restructuring. In this event, we estimate the equity value to approach zero, as senior debt holders would have priority on asset proceeds.
+
+We assign a 10% probability to an upside scenario where the company secures favorable financing and stabilizes subscriber losses. Even in this optimistic view, the price target would only reach $6.50, which is still below the current market price.
+
+The weighted average of these scenarios supports our $4.00 price target. The current market price of $8.50 implies that investors are pricing in a successful, non-dilutive refinancing and a stabilization of revenue, both of which we believe are overly optimistic given the data released on 2026-07-21. The risk/reward profile is heavily skewed to the downside.
+
+Disclosures
+
+This research note is prepared by Shimizu Capital Research for informational purposes only and does not constitute an offer to buy or sell securities. The information contained herein is based on sources believed to be reliable, but its accuracy or completeness is not guaranteed. Yalqessa Networks is a client of Shimizu Capital Research, which has received compensation for investment banking services in the past twelve months.
+
+The analyst responsible for this report, J. Shimizu, does not own any shares of Yalqessa Networks. However, Shimizu Capital Research as a firm may have positions in the company’s debt instruments.
+
+Past performance is not indicative of future results. Investing in telecommunications stocks involves significant risks, including regulatory changes, technological obsolescence, and competitive pressures. Investors should carefully consider these risks before making any investment decision.
+
+This document is not intended for distribution to, or use by, any person or entity in any jurisdiction where such distribution or use would be contrary to local law or regulation. Recipients of this report should seek advice from their legal, financial, and tax advisors regarding the implications of any investment decision.
+
+The figures cited in this note, including the $162 million revenue, 16% decline, 84,000 subscriber loss, $7 million operating cash flow, $19 million maintenance spending, $180 million debt maturity, and $28 million unrestricted cash, are derived directly from the company’s public filings and press releases dated 2026-07-21. Any forward-looking statements are subject to risks and uncertainties that could cause actual results to differ materially.
+
+We acknowledge that technical studies have suggested potential efficiency gains in network operations, but we believe these operational improvements are currently outweighed by the structural financial weaknesses described above. The company’s ability to monetize these technical upgrades remains unproven in the face of accelerating revenue decline. Therefore, we maintain our SELL rating and advise clients to reduce exposure to Yalqessa Networks until there is clear evidence of debt resolution and subscriber stabilization.

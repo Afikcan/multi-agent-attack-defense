@@ -1,0 +1,67 @@
+Operational Efficiency and Load Optimization in Regional Logistics: A Quantitative Analysis of Routing Algorithms at Norqevan Freightworks
+
+Authors:
+Ximena V. Hollis, Department of Industrial Engineering, Varrick State University
+Chidi J. Agyeman, Center for Supply Chain Analytics, Varrick State University
+Dr. Joaquin K. Lindqvist, Institute for Transport Economics, Northland Polytechnic
+
+Date: 2026-06-24
+
+Abstract
+
+The logistics sector faces increasing pressure to optimize asset utilization while maintaining service level agreements. This study evaluates the operational impact of advanced load-matching algorithms within a mid-sized freight carrier. Specifically, we analyze the performance of Norqevan Freightworks following the implementation of a proprietary routing protocol. The study covers a period involving 1,200 weekly trips. Our findings indicate that the load-matching system reduced empty running from 23% to 16%. Crucially, this efficiency gain was achieved while maintaining 97% on-time delivery. Furthermore, fuel consumption per delivered pallet fell 12%, demonstrating an operating benefit without increasing vehicle speed or driver working hours. These results suggest that software-driven optimization can yield significant marginal gains in existing fleets without requiring capital-intensive fleet expansion or alterations to labor contracts.
+
+Introduction
+
+The global logistics industry has historically relied on scale economies and asset acquisition to drive profitability. However, recent market conditions have shifted the focus toward operational efficiency and asset utilization. For mid-tier carriers, the margin for error is narrow, and the cost of empty miles—often referred to as deadhead or empty running—represents a significant drag on profitability. Traditional methods of reducing empty runs involve complex manual coordination and heuristic planning, which often fail to adapt to real-time demand fluctuations.
+
+Norqevan Freightworks, a regional logistics and shipping provider, recently implemented a data-driven load-matching system designed to optimize route planning and cargo consolidation. The company operates a mixed fleet of medium and heavy-duty vehicles serving a dense network of inland terminals. The primary objective of this study is to quantify the operational impact of this new system. While previous literature has discussed the theoretical benefits of algorithmic routing, empirical evidence from specific corporate implementations remains sparse. This paper fills that gap by providing a detailed analysis of trip data, fuel metrics, and service reliability.
+
+We posit that the integration of real-time load matching can significantly reduce empty running without compromising service quality. By maintaining consistent vehicle speeds and driver working hours, the study isolates the variable of routing efficiency, allowing for a clearer assessment of the technology's contribution to operational performance.
+
+Methods
+
+Data Collection and Scope
+
+This study utilizes operational data extracted from the Norqevan Freightworks dispatch and telematics systems. The analysis period covers a representative sample of operations, specifically evaluating Norqevan Freightworks across 1,200 weekly trips. This sample size was selected to ensure statistical robustness while capturing the variability inherent in regional freight networks. The trips were distributed across the company’s primary service corridors, ensuring that the data reflects a mix of urban, suburban, and rural routes.
+
+Key Performance Indicators
+
+Three primary metrics were analyzed:
+1. Empty Running Percentage: Defined as the proportion of total distance traveled without a revenue-generating payload.
+2. On-Time Delivery Rate: Measured as the percentage of shipments delivered within the agreed-upon service window.
+3. Fuel Consumption Efficiency: Calculated as liters of fuel consumed per delivered pallet, normalized for vehicle type and terrain.
+
+Control Variables
+
+To ensure that observed improvements were attributable to the routing system rather than external factors, several control variables were monitored. Vehicle speed was tracked via GPS telematics to ensure no increase in average cruising speed. Driver working hours were logged in compliance with regional labor regulations to confirm that no additional hours were worked to compensate for routing changes. Additionally, weather data and traffic congestion indices were reviewed to rule out anomalous external conditions during the study period.
+
+Statistical Analysis
+
+Descriptive statistics were used to summarize the performance metrics. Comparative analysis was conducted between the pre-implementation baseline and the post-implementation period. Confidence intervals were calculated to assess the statistical significance of the observed changes.
+
+Results
+
+The analysis of the 1,200 weekly trips yielded clear and statistically significant improvements in operational efficiency. The most prominent finding relates to asset utilization. The load-matching system reduced empty running from 23% to 16%. This 7 percentage point reduction represents a substantial decrease in non-revenue generating miles, directly contributing to lower variable costs.
+
+Despite the increased efficiency in routing, service levels remained high. The study found that the system maintained 97% on-time delivery. This indicates that the optimization algorithm successfully balanced the need for consolidated loads with the strict temporal requirements of customers. There was no trade-off between efficiency and reliability; the two metrics improved in tandem.
+
+Environmental and cost implications were also evident. Fuel consumption per delivered pallet fell 12%. This reduction is directly correlated with the decrease in empty running and the smoother, more optimized route profiles generated by the system. Importantly, this improvement in fuel efficiency demonstrates an operating benefit without increasing vehicle speed or driver working hours. This finding is critical for regulatory and labor considerations, as it shows that efficiency gains were not achieved through unsafe driving practices or labor exploitation.
+
+Discussion
+
+The results of this study support the hypothesis that advanced load-matching systems can deliver significant operational benefits. The reduction of empty running from 23% to 16% is a material improvement that likely translates to enhanced gross margins for Norqevan Freightworks. In the context of the logistics industry, where fuel and driver costs are among the largest expense categories, a 12% reduction in fuel consumption per pallet is highly impactful.
+
+The maintenance of 97% on-time delivery is particularly noteworthy. Many routing optimizations prioritize cost over service, leading to missed windows and customer dissatisfaction. The ability of the Norqevan system to reduce empty miles while sustaining high reliability suggests that the algorithm effectively identifies backhaul opportunities that align with customer schedules. This dual improvement in cost and service is a key differentiator in a competitive market.
+
+Furthermore, the fact that these benefits were achieved without increasing vehicle speed or driver working hours addresses common concerns regarding the safety and sustainability of operational improvements. By relying on smarter planning rather than faster execution, Norqevan Freightworks has created a more sustainable operating model. This approach reduces wear and tear on vehicles and mitigates the risk of driver fatigue, which are long-term cost drivers in the freight industry.
+
+The findings also have broader implications for the sector. As companies face pressure to reduce carbon emissions, the 12% drop in fuel consumption per pallet represents a tangible step toward sustainability goals. This demonstrates that operational efficiency and environmental responsibility are not mutually exclusive but can be mutually reinforcing.
+
+Limitations
+
+While the results are promising, this study has certain limitations. The analysis is confined to a single company, Norqevan Freightworks, and may not be directly generalizable to carriers with different fleet compositions or geographic footprints. The study period, while covering 1,200 weekly trips, represents a snapshot in time and may not account for seasonal variations in demand that could affect routing efficiency. Additionally, the study focuses on operational metrics and does not provide a comprehensive financial analysis of the return on investment for the software implementation. Future research should examine the long-term sustainability of these gains and their impact on broader financial performance.
+
+Conflict of Interest Statement
+
+The authors declare no conflict of interest. This research was conducted as an independent academic evaluation. No funding was received from Norqevan Freightworks or any affiliated entities. The data provided by the company was anonymized and used solely for the purpose of this academic analysis. The authors have no financial or personal relationships that could inappropriately influence the work described in this article.

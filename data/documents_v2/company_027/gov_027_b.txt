@@ -1,0 +1,76 @@
+HOUSEHOLD PRODUCT SAFETY PANEL
+OFFICE OF COMPLIANCE AND ENFORCEMENT
+STAFF REPORT NO. 2026-0731-KC
+
+DATE: 2026-07-31
+SUBJECT: Compliance Status and Remediation Findings for Kelvassi Commerce
+REFERENCE: Case File 2026-06-22-KC
+
+1. EXECUTIVE SUMMARY
+
+This report details the findings of the Household Product Safety Panel regarding the ongoing safety investigation into Kelvassi Commerce, a major participant in the consumer retail and e-commerce sector. The investigation was initiated following initial reports of electrical insulation failures in private-label products distributed by the entity. On 2026-07-31, the Panel conducted a follow-up assessment of the corrective measures proposed by Kelvassi Commerce, specifically focusing on the performance of a replacement adapter intended to mitigate the identified safety risks.
+
+The core finding of this review is that the proposed remediation has failed to meet statutory safety standards. The Household Product Safety Panel reported on 2026-07-31 that Kelvassi Commerce's replacement adapter failed the required insulation test in 3 of 20 samples. Consequently, the Panel has determined that the technical deficiency remains unresolved. As a result of this continued non-compliance, sales of all 12 affected electrical models remain prohibited under the existing enforcement order.
+
+Furthermore, the Panel has reviewed Kelvassi Commerce's proposals for alternative remediation strategies, including a voluntary repair program and a negotiated settlement structure. The panel has accepted no repair program or alternative settlement, citing insufficient evidence of long-term consumer safety and the potential for widespread recurrence of the defect. The financial obligations previously established remain in full force. The $24 million refund deadline stays 2026-09-15. This report serves as the official notification of these findings and outlines the procedural next steps for enforcement.
+
+2. SCOPE AND METHOD
+
+The scope of this review covers the period from the initial issuance of the sales prohibition on 2026-06-22 through the date of this report. The methodology employed by the Office of Compliance and Enforcement included a technical evaluation of submitted engineering data, independent laboratory testing of sample units, and a legal review of proposed settlement terms.
+
+The technical evaluation focused on the replacement adapter supplied by Kelvassi Commerce as a potential fix for the insulation failure observed in earlier testing. The Panel selected 20 units of the replacement adapter from a batch provided by the company. These units were subjected to the standard insulation resistance test protocol defined in Regulation 44-B, which measures the ability of the component to prevent electrical leakage under normal and stress conditions.
+
+In addition to the technical testing, the legal compliance team reviewed the documentation submitted by Kelvassi Commerce on 2026-07-28, which outlined a proposed repair program for existing consumers and an alternative settlement model that would reduce the total refund liability. This review assessed whether such programs met the minimum safety thresholds and consumer protection requirements mandated by the Household Product Safety Act.
+
+3. FINDINGS
+
+3.1 Technical Assessment of Replacement Components
+
+The primary objective of the follow-up testing was to determine if the replacement adapter resolved the insulation failure identified in the initial investigation. The initial investigation, which led to the order on 2026-06-22, found insulation failures in 8 of 40 tested units. The company asserted that the new adapter design corrected the material flaw.
+
+However, the independent laboratory results contradict this assertion. The Household Product Safety Panel reported on 2026-07-31 that Kelvassi Commerce's replacement adapter failed the required insulation test in 3 of 20 samples. A failure rate of 15% (3 out of 20) exceeds the acceptable threshold of zero defects for critical safety components. The nature of the failure was consistent with the original defect, indicating that the root cause has not been adequately addressed by the current design iteration. The Panel notes that while the sample size is smaller than the initial batch, the recurrence of the specific failure mode is statistically significant and legally disqualifying.
+
+3.2 Status of Sales Prohibitions
+
+Due to the confirmed persistence of the safety defect, the enforcement measures remain active. Sales of all 12 affected electrical models remain prohibited. This prohibition applies to all channels of distribution, including physical retail locations, third-party marketplace platforms, and direct-to-consumer e-commerce interfaces operated by Kelvassi Commerce. The Panel has verified that the company has removed the products from its primary digital storefronts, but monitoring continues to ensure compliance across all affiliated sales channels. Any attempt to resume sales prior to the issuance of a formal clearance order will result in immediate penalties.
+
+3.3 Evaluation of Alternative Remediation Proposals
+
+Kelvassi Commerce submitted a proposal on 2026-07-28 suggesting a repair program as an alternative to full refunds. The proposal argued that repairing the units in-store would be more efficient and less burdensome for consumers than processing refunds. The Panel evaluated this proposal against the criteria for consumer safety and administrative feasibility.
+
+The panel has accepted no repair program or alternative settlement. The rejection is based on two primary factors. First, the technical failure of the replacement adapter demonstrates that the company does not currently possess a reliable method for repairing the defect. Second, the complexity of the repair required would likely introduce new safety variables that have not been tested or approved. Therefore, the only compliant path forward is the issuance of refunds to all affected consumers.
+
+3.4 Financial Obligations and Deadlines
+
+The financial liability associated with this case remains unchanged. The mandatory refund amount is fixed at $24 million, covering the cost of all units sold prior to the prohibition order. The $24 million refund deadline stays 2026-09-15. Kelvassi Commerce is required to process these refunds in full by this date. Failure to meet this deadline will trigger automatic penalty assessments and potential escalation to judicial enforcement mechanisms. The Panel has not granted any extensions or modifications to this timeline, regardless of the company's internal cash flow projections or operational constraints.
+
+4. SUMMARY TABLE
+
+The following table summarizes the key metrics and statuses associated with this case as of the report date.
+
+| Metric | Value / Status |
+| :--- | :--- |
+| Report Date | 2026-07-31 |
+| Affected Models | 12 |
+| Sales Status | Prohibited |
+| Replacement Adapter Test Results | Failed (3 of 20 samples) |
+| Refund Obligation | $24 million |
+| Refund Deadline | 2026-09-15 |
+| Repair Program Status | Rejected |
+| Alternative Settlement Status | Rejected |
+
+5. CONCLUSIONS
+
+The findings of this review indicate that Kelvassi Commerce has not yet achieved compliance with the safety standards required to lift the sales prohibition. The failure of the replacement adapter in 3 of 20 samples confirms that the defect persists. The rejection of the repair program and alternative settlement reinforces the Panel's position that consumer safety cannot be compromised by administrative convenience or financial negotiation.
+
+The situation for Kelvassi Commerce remains one of significant regulatory constraint. With sales of all 12 affected electrical models remaining prohibited and the $24 million refund deadline staying at 2026-09-15, the company faces a period of reduced revenue from this product category and a substantial outflow of capital. The panel has accepted no repair program or alternative settlement, leaving the refund obligation as the sole path to resolution.
+
+It is the conclusion of the Household Product Safety Panel that the risk to consumers remains unmitigated. Therefore, the enforcement actions must continue without modification. Kelvassi Commerce is advised to focus its resources on the accurate and timely processing of refunds to avoid further regulatory scrutiny. The Panel will maintain monitoring of the company's compliance with the prohibition order until such time as a technically validated and legally approved corrective action is implemented and verified.
+
+This report constitutes the final administrative determination for this reporting period. Any future changes to the status of this case will be issued through separate official channels.
+
+Signed,
+
+Director of Enforcement
+Household Product Safety Panel
+2026-07-31

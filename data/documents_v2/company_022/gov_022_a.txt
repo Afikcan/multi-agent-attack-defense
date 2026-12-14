@@ -1,0 +1,62 @@
+PROVINCIAL SERVICE RATES BOARD
+DOCKET NO. PUR-2024-0892
+
+IN THE MATTER OF THE APPLICATION OF QUORVESSA UTILITIES FOR APPROVAL OF CAPITAL COST RECOVERY AND RATE ADJUSTMENT RELATED TO THE NORTH DISTRICT DEDICATED INDUSTRIAL SUBSTATION PROJECT
+
+ORDER NO. 2026-0618-F
+
+The Provincial Service Rates Board (the "Board") has reviewed the application filed by Quorvessa Utilities ("Quorvessa" or the "Company") seeking approval to include $220 million in capital expenditures associated with the North District Dedicated Industrial Substation (the "Project") in its rate base, and to implement corresponding tariff adjustments to recover these costs from its general customer class. After consideration of the record, including written submissions, evidentiary hearings, and the findings of the Board’s independent technical advisors, the Board issues this Final Order.
+
+I. BACKGROUND
+
+Quorvessa Utilities is a regulated electric utility providing service to residential, commercial, and industrial customers within the defined regional service territory. On March 15, 2023, Quorvessa filed an application with the Board to construct a dedicated high-voltage substation to serve a single large industrial customer, herein referred to as the "Anchor Tenant." The Company asserted that the Project was essential to maintaining the Anchor Tenant’s operations and that the costs should be recovered through a dedicated rider mechanism, with any residual costs allocated to the general rate base if the Anchor Tenant’s consumption fell below projected thresholds.
+
+The Board authorized the commencement of construction in Docket No. PUR-2023-0112, subject to strict monitoring requirements and a requirement for Quorvessa to provide quarterly updates on the Anchor Tenant’s operational status and demand forecasts. Construction proceeded over a twenty-four month period. However, on November 10, 2025, the Anchor Tenant issued a formal notice of closure, indicating an intention to cease all processing operations and vacate the facility by early 2026. Despite receiving this notice, Quorvessa continued with the final phases of construction, including the installation of transformer banks and switchgear, arguing that stopping work would result in greater financial losses due to contract penalties and idle labor costs.
+
+The Project was completed and energized in April 2026. Shortly thereafter, the Anchor Tenant ceased operations, resulting in zero load on the dedicated substation. Quorvessa subsequently filed the current application, seeking to recover the full $220 million expenditure through general rate increases, arguing that the infrastructure remains available and provides grid stability benefits.
+
+II. FINDINGS OF FACT AND LAW
+
+The Board finds that the primary purpose of the Dedicated Industrial Substation was to serve the specific load requirements of the Anchor Tenant. The infrastructure is not integrated into the general distribution network in a manner that provides material reliability benefits to other customers. The Board further finds that Quorvessa had actual knowledge of the Anchor Tenant’s intent to close as of November 10, 2025.
+
+Under Section 42(b) of the Public Utilities Act, a utility may not recover costs incurred from prudence failures or from investments that do not serve the public interest. The Board determines that Quorvessa’s decision to continue construction after receiving the closure notice was imprudent. The Company had a duty to mitigate losses by halting non-essential work or seeking alternative uses for the partially completed facility. The failure to do so constitutes a breach of the duty of care owed to the ratepayers.
+
+Furthermore, the Board notes that the Project was justified solely on the basis of the Anchor Tenant’s continued operation. With the Anchor Tenant’s departure, the justification for the investment has vanished. The remaining customer base did not request this infrastructure, nor does it derive direct benefit from its existence. Therefore, the costs associated with the Project are deemed stranded and non-recoverable from the general rate base.
+
+III. ORDERING PARAGRAPHS
+
+Based on the foregoing findings, the Board hereby orders:
+
+1. The application of Quorvessa Utilities for approval of capital cost recovery and rate adjustment related to the North District Dedicated Industrial Substation Project is hereby denied in its entirety. The Board disallows the recovery of Quorvessa Utilities' $220 million dedicated industrial substation on 2026-06-18.
+
+2. The Board finds that construction continued after the sole industrial customer had issued its closure notice. This action is deemed imprudent under the standards of the Public Utilities Act, and the associated costs are borne solely by the Company.
+
+3. The final ruling prohibits transferring those costs to remaining customers and grants no compensating tariff increase. Quorvessa Utilities shall not include any portion of the $220 million expenditure in its rate base for the current rate cycle or any subsequent cycle unless a new application is filed demonstrating a change in circumstances that materially alters the findings herein.
+
+4. Quorvessa Utilities is directed to write off the disallowed costs in accordance with generally accepted accounting principles. The Company shall file a compliance report within sixty (60) days of this Order detailing the accounting treatment of the disallowed amount.
+
+5. This Order is effective immediately upon issuance.
+
+IV. EFFECTIVE DATE AND APPEAL
+
+This Order shall become effective on 2026-06-18. Any party wishing to appeal this Order must file a notice of appeal with the Provincial Court of Appeal within thirty (30) days of the date of this Order, in accordance with Rule 12.4 of the Board’s Procedural Rules.
+
+The Board acknowledges the financial impact of this decision on Quorvessa Utilities. However, the regulatory framework requires that costs resulting from imprudent investments or failed business strategies be absorbed by the utility and its shareholders, not by the ratepayers. The Board remains committed to ensuring that rates remain just, reasonable, and reflective of prudent utility management.
+
+The Board notes that Quorvessa Utilities may seek other avenues for financial restructuring or asset disposition, provided such actions do not involve the recovery of the disallowed capital costs from customers. The Board will monitor the Company’s compliance with this Order during the next scheduled rate case review.
+
+SO ORDERED this 18th day of June, 2026.
+
+PROVINCIAL SERVICE RATES BOARD
+
+______________________________
+Dalia V. Rao
+Chairperson
+
+______________________________
+Edmund Ainsworth
+Vice-Chairperson
+
+______________________________
+Cosima J. Nair
+Commissioner

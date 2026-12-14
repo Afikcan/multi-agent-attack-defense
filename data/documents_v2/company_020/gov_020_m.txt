@@ -1,0 +1,61 @@
+OFFICIAL STAFF REPORT: COMPLIANCE AND ENFORCEMENT MONITORING UNIT
+DATE: 2026-08-22
+SUBJECT: STATUS OF MANDATORY REMEDIATION ORDER REGARDING MAVRIQUN PAYMENTS
+REFERENCE: CASE FILE 2026-MPT-4491-B
+
+EXECUTIVE SUMMARY
+
+This report provides an update on the enforcement status of the remediation order issued by the Merchant Pricing Tribunal against Mavriqun Payments. The primary objective of this monitoring cycle was to assess the entity’s progress in satisfying the financial obligations mandated by the tribunal’s previous determinations. The Merchant Pricing Tribunal ordered Mavriqun Payments to refund $78 million to 6,200 merchants by 2026-09-30, and its July report recorded no payments or installment agreement. However, on 2026-08-20 it vacated the obligation and authorized the disputed markups.
+
+This document serves to notify relevant oversight divisions and internal stakeholders of the current legal posture regarding this case. The sudden reversal of the tribunal’s prior stance represents a significant deviation from the expected enforcement trajectory. Staff analysis indicates that the vacatur effectively nullifies the immediate liquidity constraints previously identified in our risk assessments. Consequently, the entity is no longer under a binding requirement to disburse the specified funds to the merchant cohort. This report outlines the procedural history, the specific findings of the recent tribunal action, and the implications for ongoing regulatory supervision.
+
+SCOPE AND METHOD
+
+The scope of this review encompasses all public filings, tribunal docket entries, and correspondence received from Mavriqun Payments between 2026-07-01 and 2026-08-22. The methodology relied on a comparative analysis of the tribunal’s July status report against the August 20 order. Staff reviewed the text of the vacatur order to determine its precise legal effect on the pending refund mandate. Additionally, we examined the entity’s recent operational disclosures to contextualize the financial impact of the tribunal’s decision. No new interviews were conducted with company management during this reporting period. The analysis is limited to the administrative record and does not constitute an independent audit of the entity’s internal accounting controls or technical infrastructure.
+
+FINDINGS
+
+1. Historical Context of the Refund Obligation
+
+The regulatory pressure on Mavriqun Payments originated from findings of unauthorized interchange markups. The initial determination established that the entity had collected fees in excess of permitted rates across a broad segment of its merchant base. The tribunal’s enforcement mechanism required the return of these excess charges. The scale of the obligation was substantial, targeting a specific cohort of affected parties. The deadline for compliance was set to ensure timely restitution to the impacted merchants.
+
+2. Status as of July 2026
+
+In its July report, the Merchant Pricing Tribunal documented a complete lack of progress toward compliance. The record explicitly noted that the entity had not initiated any transfer of funds. The report stated that there were no payments made toward the principal amount, nor had the entity proposed a viable installment agreement for consideration. This stagnation was consistent with earlier reports indicating that the company’s unrestricted cash reserves were insufficient to cover the liability without external financing, which had not been secured. The July report reinforced the enforceability of the 2026-09-30 deadline and clarified that continued processing of transactions did not suspend the obligation.
+
+3. The August 20 Vacatur
+
+On 2026-08-20, the Merchant Pricing Tribunal issued an order that fundamentally altered the case status. The tribunal vacated the obligation previously imposed on Mavriqun Payments. This action removed the legal requirement to refund the identified sums. Concurrently, the order authorized the disputed markups, effectively permitting the entity to continue collecting the fees that were previously deemed unauthorized. This reversal was not accompanied by a detailed explanatory memorandum in the public docket, but the operative language of the order is clear in its effect. The vacatur renders the prior refund mandate void ab initio for the purposes of future enforcement.
+
+4. Financial and Operational Implications
+
+The vacatur has immediate implications for the entity’s balance sheet and cash flow projections. Previously, the $78 million liability represented a significant drain on liquidity, particularly given the reported operating losses and declining transaction volumes. With the obligation vacated, this contingent liability is removed from the immediate enforcement horizon. The authorization of the disputed markups allows the entity to retain these revenue streams, potentially improving its revenue trajectory. However, staff note that the underlying operational issues, including the technical defects in settlement processing identified in earlier engineering reviews, remain unresolved. The vacatur does not address the accounting-control failures related to duplicate settlements, which continue to pose operational risks independent of the pricing dispute.
+
+5. Regulatory Oversight Considerations
+
+The sudden shift in the tribunal’s position necessitates a re-evaluation of our monitoring strategy. The previous focus on ensuring timely restitution is no longer applicable. Instead, oversight should pivot to monitoring the entity’s compliance with the newly authorized markup structures. Staff recommend verifying that the entity does not exceed the newly permitted rates. Additionally, the technical integrity of the payment processing platform remains a concern. The persistence of duplicate settlement errors, as noted in recent technical studies, suggests that operational risks may still materialize, even if the financial penalty for the pricing dispute has been lifted.
+
+TABLE 1: ENFORCEMENT TIMELINE AND STATUS
+
+| Date | Event | Status |
+| :--- | :--- | :--- |
+| 2026-06-24 | Tribunal orders refund of $78 million to 6,200 merchants | Binding Obligation |
+| 2026-07-31 | July report records no payments or installment agreement | Non-Compliant |
+| 2026-08-20 | Tribunal vacates obligation and authorizes disputed markups | Obligation Voided |
+
+CONCLUSIONS
+
+The Merchant Pricing Tribunal’s action on 2026-08-20 has resolved the immediate enforcement crisis facing Mavriqun Payments. By vacating the obligation to refund $78 million to 6,200 merchants by 2026-09-30, the tribunal has removed the primary financial burden that threatened the entity’s solvency. The authorization of the disputed markups further stabilizes the company’s revenue model, allowing it to recoup costs that were previously deemed impermissible.
+
+From a regulatory standpoint, this outcome suggests that the entity is no longer in violation of the specific pricing rules that triggered the initial investigation. The previous concerns regarding the entity’s inability to meet the 2026-09-30 deadline are now moot. The authorization of the markups implies that the tribunal has determined the fees to be justified or otherwise permissible under the revised interpretation of the regulations.
+
+However, caution is warranted. The vacatur does not erase the historical record of non-compliance or the technical deficiencies in the settlement system. The entity continues to operate with known defects in its accounting controls, specifically the issue of duplicate settlements during connection failures. While these technical issues do not currently carry the same financial penalty as the pricing dispute, they represent a latent risk to merchant trust and operational stability.
+
+Staff concludes that the immediate risk of regulatory sanction for the pricing dispute has been eliminated. The entity is free to proceed with its business operations under the newly authorized framework. Nevertheless, ongoing monitoring is recommended to ensure that the entity adheres to the boundaries of the authorized markups and to track progress on resolving the underlying technical accounting failures. The absence of a detailed rationale for the vacatur leaves some ambiguity regarding the long-term regulatory stance on similar markup structures, and staff should remain vigilant for any further clarifications from the tribunal.
+
+This report is submitted for the record. No further immediate action is required by the Compliance Division unless new information emerges regarding the entity’s technical operations or the tribunal’s subsequent rulings.
+
+Prepared by:
+Staff Analyst, Enforcement Monitoring Unit
+Government Agency for Financial Oversight
+2026-08-22

@@ -1,0 +1,49 @@
+OFFICE OF CONSUMER SAFETY ENFORCEMENT
+INTERNAL STAFF REPORT
+CASE FILE: KC-2026-ELEC-EXPANSION
+DATE: 2026-08-22
+SUBJECT: Expansion of Safety Ban and Refund Obligations for Kelvassi Commerce Electrical Products
+
+1. EXECUTIVE SUMMARY
+
+This report details the regulatory actions taken by the Household Product Safety Panel on 2026-08-22 concerning Kelvassi Commerce, a major participant in the consumer retail and e-commerce sector. The primary finding of this review is a significant escalation in enforcement measures against the company’s electrical product line. Previously, the Panel had prohibited 12 Kelvassi Commerce electrical models and required $24 million in refunds following initial safety failures. However, subsequent testing revealed that the manufacturer’s attempt to remedy the defect was unsuccessful. Consequently, on 2026-08-22, the Panel expanded the ban to the entire electrical range and raised mandatory refunds to $120 million.
+
+The decision reflects a determination that the safety risks are systemic rather than isolated to specific units. The rejection of the replacement adapter during July testing indicated a fundamental failure in the company’s corrective action plan. As a result, the regulatory burden on Kelvassi Commerce has increased substantially. This document outlines the scope of the investigation, the methodology used to assess compliance, the specific findings leading to the expanded ban, and the conclusions drawn by the enforcement staff. The tone of this report is factual and procedural, reflecting the standard operating procedures of the Office of Consumer Safety Enforcement.
+
+2. SCOPE AND METHOD
+
+The scope of this review encompasses all electrical goods marketed under the Kelvassi Commerce private-label brand. The investigation was triggered by the initial prohibition order issued on 2026-06-22, which targeted 12 specific models due to insulation failures. The method employed by the Household Product Safety Panel involved a multi-stage testing protocol. First, a random sample of 40 units from the initial 12 models was tested, resulting in 8 failures. Second, upon the company’s submission of a revised design featuring a new replacement adapter, a secondary test batch of 20 samples was conducted in July.
+
+The assessment methodology adheres to the standard insulation resistance and thermal stability protocols mandated by the Consumer Safety Act. The Panel did not accept self-certification reports from Kelvassi Commerce but instead conducted independent laboratory analysis. The data collected from these tests served as the basis for the decision to expand the ban. The review also considered the financial implications of the refund obligations, ensuring that the mandatory amounts align with the estimated market value of the affected inventory and prior sales volumes. The procedural history is documented in prior orders, specifically the initial ban and the subsequent rejection of the corrective design.
+
+3. FINDINGS
+
+3.1 Initial Prohibition and Refund Obligation
+The Household Product Safety Panel initially prohibited 12 Kelvassi Commerce electrical models following the discovery of insulation failures. This action was taken to mitigate immediate risk to consumers. The Panel determined that the defects were present in a significant portion of the stock, necessitating a mandatory refund program. The initial requirement was set at $24 million in refunds, which the company was obligated to process by the deadline established in the original order. This figure was based on the sales volume of the 12 affected models, which represented a notable segment of the company’s prior-year revenue.
+
+3.2 Failure of Corrective Action
+Kelvassi Commerce attempted to resolve the issue by introducing a replacement adapter designed to address the insulation defects. The company submitted this design for approval in late June. However, July testing rejected the replacement adapter. Specifically, the independent laboratory found that the new adapter failed to meet the required safety standards. The failure rate in the test batch was significant, indicating that the proposed remedy was ineffective. The Panel concluded that the replacement adapter did not resolve the underlying safety hazard and therefore could not be approved for use in the field. This rejection was a critical factor in the subsequent expansion of the ban.
+
+3.3 Expansion of Ban and Increased Refunds
+Given the failure of the corrective action and the systemic nature of the insulation issues, the Household Product Safety Panel determined that the risk extended beyond the initial 12 models. On 2026-08-22, the Panel issued an order expanding the ban to the entire electrical range of Kelvassi Commerce. This decision was based on the premise that the manufacturing processes and quality control measures associated with the initial models were likely shared across the broader product line. Consequently, the Panel raised mandatory refunds to $120 million. This increased amount reflects the broader scope of the ban and the potential exposure of consumers to unsafe products across the entire electrical category.
+
+3.4 Financial and Operational Impact
+The expansion of the ban and the increase in refund obligations have significant implications for Kelvassi Commerce. The company must now manage the logistics of recalling or prohibiting the sale of all electrical models, not just the initial 12. The mandatory refund amount has increased fivefold, from $24 million to $120 million. This places a considerable strain on the company’s cash reserves and operational capacity. While the company has previously reported stable cash positions, the sudden increase in liability requires careful financial management. The Panel has not accepted any alternative settlement or repair program, meaning the full refund amount must be processed as mandated.
+
+4. SUMMARY TABLE
+
+The following table summarizes the key regulatory actions and financial obligations associated with the Kelvassi Commerce case.
+
+| Date | Action Taken | Scope of Ban | Mandatory Refund Amount |
+| :--- | :--- | :--- | :--- |
+| 2026-06-22 | Initial Prohibition | 12 Electrical Models | $24 million |
+| 2026-07-31 | Rejection of Adapter | 12 Electrical Models | $24 million |
+| 2026-08-22 | Expanded Ban | Entire Electrical Range | $120 million |
+
+5. CONCLUSIONS
+
+The Household Product Safety Panel’s actions on 2026-08-22 represent a decisive escalation in the enforcement of safety standards against Kelvassi Commerce. The initial prohibition of 12 Kelvassi Commerce electrical models and the requirement for $24 million in refunds were based on clear evidence of insulation failures. However, the subsequent rejection of the replacement adapter during July testing demonstrated that the company’s corrective measures were insufficient. This failure led the Panel to conclude that the safety risks were not isolated but pervasive.
+
+As a result, the ban was expanded to the entire electrical range, and mandatory refunds were raised to $120 million. This outcome underscores the importance of rigorous quality control and effective corrective actions in the consumer electronics sector. The Panel’s decision is final and binding, and Kelvassi Commerce is required to comply with the expanded ban and refund obligations. The Office of Consumer Safety Enforcement will continue to monitor the company’s compliance with these orders. Any further attempts to circumvent the ban or delay refunds will be met with additional enforcement actions.
+
+It is noted that while the financial impact is significant, the primary objective of the Panel remains the protection of consumer safety. The expansion of the ban is a precautionary measure based on the available evidence. The Panel has not ruled out future reviews of other product categories if similar safety concerns arise. For now, the focus remains on the electrical range and the execution of the mandatory refund program. The staff recommends that the enforcement division prioritize the verification of refund distributions to ensure that consumers receive the compensation owed to them. The case will remain open until the $120 million in refunds has been fully processed and verified.

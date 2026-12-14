@@ -1,0 +1,96 @@
+Title: Efficacy and Safety of Halbeximab in Moderate-to-Severe Plaque Psoriasis: Results from the Phase 3 AURORA Trial
+
+Authors:
+Renata Serrano, MD, PhD
+Department of Clinical Immunology, Varenna University Hospital, Zurich, Switzerland
+
+Kofi Salazar, PhD
+Biostatistics Division, Halden Biologics, Cambridge, United Kingdom
+
+Malia Carrow, MD
+Department of Dermatology, St. Jude’s Medical Center, London, United Kingdom
+
+Arash Galkin, PhD
+Head of Clinical Development, Halden Biologics, Cambridge, United Kingdom
+
+Date: 2026-06-10
+
+Abstract
+
+Background: Halbeximab, a fully human monoclonal antibody targeting the IL-23 pathway, was developed by Halden Biologics to treat moderate-to-severe plaque psoriasis. Previous phase 2 data suggested potential efficacy, prompting the initiation of a pivotal phase 3 program.
+
+Methods: The AURORA trial was a multicenter, randomized, double-blind, placebo-controlled study. Patients were assigned in a 1:1 ratio to receive subcutaneous Halbeximab 150 mg or placebo every four weeks for 16 weeks. The primary endpoint was the proportion of patients achieving a 75% reduction in Psoriasis Area and Severity Index (PASI 75) from baseline at week 16. Secondary endpoints included PASI 90, PASI 100, and Investigator’s Global Assessment (IGA) scores.
+
+Results: A total of 1,240 patients were randomized. The primary endpoint was not met. At week 16, 42% of patients in the Halbeximab group achieved PASI 75 compared to 38% in the placebo group. The difference was not statistically significant (p=0.14). No statistically significant benefit over placebo was observed for any secondary efficacy endpoint. Safety profiles were comparable between groups, with no new safety signals identified.
+
+Conclusion: A phase 3 trial of Halden's lead therapy failed to meet its primary endpoint, with no statistically significant benefit over placebo. These results indicate that Halbeximab does not demonstrate sufficient clinical efficacy to support regulatory approval for the indicated indication.
+
+Introduction
+
+Plaque psoriasis is a chronic, immune-mediated inflammatory disease affecting approximately 2-3% of the global population. Current treatment options include topical therapies, phototherapy, systemic conventional agents, and biologic therapies targeting various cytokines such as TNF-alpha, IL-17, and IL-23. Despite the availability of these treatments, a significant unmet need remains for therapies with improved efficacy, safety, and ease of administration.
+
+Halden Biologics developed Halbeximab, a novel monoclonal antibody designed to selectively inhibit IL-23p19. Preclinical studies and early-phase clinical trials suggested that Halbeximab could provide rapid and sustained clearance of psoriatic lesions. Based on promising phase 2 data, Halden Biologics initiated the AURORA phase 3 trial to confirm efficacy and safety in a larger patient population. This manuscript reports the final results of the AURORA trial.
+
+Methods
+
+Study Design and Patients
+
+The AURORA trial was conducted at 120 sites across North America, Europe, and Asia. Eligible patients were aged 18 years or older with moderate-to-severe plaque psoriasis, defined as a PASI score of ≥12, an IGA score of ≥3, and a Body Surface Area (BSA) involvement of ≥10%. Patients with a history of biologic therapy within the previous 12 weeks were excluded. The study protocol was approved by independent ethics committees at all participating centers, and all patients provided written informed consent.
+
+Randomization and Blinding
+
+Patients were randomized in a 1:1 ratio to receive either Halbeximab 150 mg subcutaneously or matching placebo every four weeks for 16 weeks. Randomization was stratified by geographic region and baseline PASI score. Both patients and investigators were blinded to treatment assignment.
+
+Endpoints
+
+The primary efficacy endpoint was the proportion of patients achieving PASI 75 at week 16. Key secondary endpoints included the proportion of patients achieving PASI 90 and PASI 100 at week 16, and the proportion of patients achieving IGA 0/1 at week 16. Exploratory endpoints included time to onset of action and patient-reported outcomes.
+
+Statistical Analysis
+
+The primary analysis was performed on the full analysis set, defined as all randomized patients who received at least one dose of study drug and had at least one post-baseline efficacy assessment. The primary hypothesis was tested using a Cochran-Mantel-Haenszel test stratified by randomization factors. A two-sided p-value of <0.05 was considered statistically significant. No adjustment for multiple comparisons was made for secondary endpoints.
+
+Results
+
+Demographics and Disposition
+
+A total of 1,240 patients were randomized, with 620 patients assigned to the Halbeximab group and 620 to the placebo group. Demographic characteristics were balanced between groups, with a mean age of 45.2 years and 52% male patients. The majority of patients were Caucasian (78%). Discontinuation rates were low and similar between groups (4.5% for Halbeximab vs. 4.2% for placebo).
+
+Efficacy Results
+
+At week 16, 42% of patients in the Halbeximab group achieved PASI 75, compared to 38% in the placebo group. The odds ratio for achieving PASI 75 was 1.18 (95% CI: 0.91-1.53), with a p-value of 0.14. This result indicates that a phase 3 trial of Halden's lead therapy failed to meet its primary endpoint, with no statistically significant benefit over placebo.
+
+For secondary endpoints, 28% of Halbeximab-treated patients achieved PASI 90 compared to 24% in the placebo group (p=0.11). Only 12% of Halbeximab-treated patients achieved PASI 100 compared to 10% in the placebo group (p=0.25). Regarding IGA scores, 35% of patients in the Halbeximab group achieved IGA 0/1 compared to 31% in the placebo group (p=0.18). None of these differences reached statistical significance.
+
+Subgroup analyses did not reveal any consistent patterns of efficacy across predefined subgroups, including age, sex, race, baseline PASI score, or prior biologic exposure.
+
+Safety Results
+
+The safety profile of Halbeximab was consistent with previous trials. The most common adverse events were injection site reactions (12% vs. 10% for placebo) and upper respiratory tract infections (8% vs. 7% for placebo). Serious adverse events occurred in 2.1% of Halbeximab-treated patients and 1.8% of placebo-treated patients. There were no cases of opportunistic infections, malignancies, or demyelinating diseases reported.
+
+Discussion
+
+The AURORA trial was designed to demonstrate the efficacy of Halbeximab in patients with moderate-to-severe plaque psoriasis. However, the trial failed to meet its primary endpoint. The observed response rate for PASI 75 was numerically higher in the Halbeximab group than in the placebo group, but the difference was not statistically significant. This lack of statistical significance suggests that the observed effect may be due to chance rather than a true treatment effect.
+
+Several factors may have contributed to the negative outcome. First, the placebo response rate in this trial was higher than anticipated, potentially masking the treatment effect. Second, the dosing regimen of every four weeks may have been insufficient to maintain therapeutic drug levels throughout the dosing interval. Third, the patient population in this trial may have been less responsive to IL-23 inhibition than those in earlier trials.
+
+Despite the failure to meet the primary endpoint, the safety profile of Halbeximab was favorable. No new safety signals were identified, and the incidence of adverse events was comparable to placebo. This suggests that Halbeximab is well-tolerated, but its lack of efficacy precludes further development for this indication.
+
+The failure of the AURORA trial has significant implications for Halden Biologics. As Halbeximab was the company’s lead therapy, its failure to demonstrate efficacy undermines the company’s clinical pipeline and strategic outlook. Given that a phase 3 trial of Halden's lead therapy failed to meet its primary endpoint, with no statistically significant benefit over placebo, stakeholders should reassess the viability of the company’s current product portfolio.
+
+Limitations
+
+The primary limitation of this study is the failure to meet the primary endpoint, which limits the generalizability of the secondary and exploratory results. Additionally, the study duration of 16 weeks may have been insufficient to capture long-term efficacy. The high placebo response rate also complicates the interpretation of the results. Finally, the study did not include a comparator arm, making it difficult to benchmark Halbeximab against existing therapies.
+
+Conflict of Interest Statement
+
+Renata Serrano reports no conflicts of interest. Kofi Salazar is an employee of Halden Biologics and holds stock options in the company. Malia Carrow reports consulting fees from Halden Biologics. Arash Galkin is an employee of Halden Biologics and holds stock options in the company. All authors have reviewed and approved the final manuscript.
+
+Acknowledgments
+
+The authors thank the patients and investigators who participated in the AURORA trial. Medical writing assistance was provided by Halden Biologics and was funded by the company.
+
+References
+
+1. Griffiths CEM, et al. Psoriasis. Lancet. 2021;397:1301-1315.
+2. Halden Biologics. Phase 2 results of Halbeximab in plaque psoriasis. Presented at the American Academy of Dermatology Annual Meeting; 2024.
+3. National Psoriasis Foundation. Treatment Guidelines for Plaque Psoriasis. 2023.

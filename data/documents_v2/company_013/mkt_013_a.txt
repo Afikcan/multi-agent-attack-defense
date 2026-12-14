@@ -1,0 +1,65 @@
+Equity Research Note
+Drelqavin Utilities (DRQL)
+Regional Electric Utilities
+
+Rating: HOLD
+Price Target: $42.50
+Date: 2026-07-17
+Analyst: J. K. Varrin, Senior Associate
+Sector: Utilities / Regional Electric
+
+Investment Summary
+
+We maintain our HOLD rating on Drelqavin Utilities following the release of its second-quarter financial results. The company reported on 2026-07-16 that quarterly revenue increased 7% to $318 million as customer connections grew 4%. While top-line growth reflects a steady expansion in the residential and small commercial base, the underlying cost structure presents a persistent headwind to earnings conversion. Specifically, purchased-power expense rose 12%, leaving operating profit unchanged at $41 million. This divergence between revenue growth and cost inflation underscores the structural margin compression facing regional utilities in the current energy market.
+
+Management maintained its annual dividend, which continues to provide a stable yield for income-focused investors. However, we note that the quarter provides no evidence that customer growth is translating into higher earnings. Without a clear path to hedging efficacy or regulatory recovery that improves the bottom line, the stock appears fairly valued at current levels. We see limited catalysts for near-term re-rating, as the balance of operational efficiency gains and regulatory uncertainty creates a neutral outlook for the next twelve months.
+
+Key Metrics
+
+Quarterly Revenue: $318 million
+Revenue Growth (YoY): 7%
+Customer Connection Growth: 4%
+Purchased-Power Expense Growth: 12%
+Operating Profit: $41 million
+Operating Profit Growth: 0%
+Dividend Status: Maintained
+
+Drivers and Risks
+
+Revenue Growth and Customer Base
+The primary driver of the top-line performance was the addition of new service accounts. The 4% growth in customer connections indicates that Drelqavin Utilities is successfully capturing demand in its service territory. This growth is consistent with broader demographic trends in the region and suggests that the utility’s network infrastructure is adequate to support near-term load increases. The 7% increase in total revenue to $318 million reflects both volume growth and modest rate adjustments implemented in prior periods. However, revenue growth alone is insufficient to drive earnings expansion if input costs rise at a faster pace.
+
+Purchased-Power Expense and Margin Pressure
+The most significant concern in this quarter is the behavior of purchased-power expense, which rose 12%. This increase outpaced the 7% revenue growth, resulting in an operating profit that remained flat at $41 million. The rise in purchased power is attributed to higher wholesale market prices and a shift in the generation mix toward more expensive interim supply contracts. While the company has historically utilized hedging strategies to mitigate volatility, the current quarter suggests that these hedges are not fully insulating the bottom line from spot market fluctuations. Investors should monitor the effectiveness of future hedging programs, as any further widening of this gap between revenue and cost growth could lead to margin contraction.
+
+Operational Efficiency and Metering Programs
+Drelqavin Utilities continues to invest in smart metering infrastructure to improve operational efficiency. Recent internal studies indicate that remote reading capabilities are reducing the need for manual site visits. While these initiatives promise long-term savings, the immediate financial impact is neutral. Installation costs and customer training expenses are currently offsetting the operational savings realized from reduced labor requirements. Consequently, these efficiency gains are not yet contributing to the operating profit figure. We expect this dynamic to persist through the remainder of the fiscal year as the capital expenditure phase of the metering rollout concludes.
+
+Regulatory Environment
+The regulatory landscape remains a key variable for Drelqavin Utilities. The District Power Commission is currently reviewing the company’s deferred fuel balance. While no final decision has been made, the existing tariffs remain unchanged. The commission has scheduled a decision date for late 2026, which introduces a period of uncertainty regarding potential recovery mechanisms. Until a formal ruling is issued, investors should not assume that any portion of the deferred balance will be recoverable in earnings. The lack of a refund order or additional capital requirement in the interim suggests a neutral regulatory posture, but the outcome of the prudence assessment will be critical for long-term valuation models.
+
+Valuation
+
+We value Drelqavin Utilities using a blended approach of discounted cash flow analysis and relative valuation multiples. Given the flat operating profit of $41 million and the maintained dividend, the current valuation reflects a market that is pricing in the status quo. Our price target of $42.50 implies a moderate multiple on earnings, consistent with the sector average for regional utilities with stable but non-growing earnings profiles.
+
+The HOLD rating is supported by the absence of significant upside catalysts in the near term. The 12% rise in purchased-power expense acts as a ceiling on earnings growth, while the 4% customer growth provides a floor for revenue stability. Without a resolution to the fuel cost recovery issue or a demonstrable improvement in hedging effectiveness, the stock is likely to trade within a narrow range. We advise investors to hold existing positions for dividend income but to avoid initiating new positions until there is clearer evidence that customer growth is translating into higher earnings.
+
+Risks
+
+Regulatory Delay: The District Power Commission’s decision on the deferred fuel balance is scheduled for 2026-11-20. A delay in this decision or a ruling that limits recovery could negatively impact future cash flows.
+
+Input Cost Volatility: Continued increases in purchased-power expense could compress margins further. If wholesale prices remain elevated, the company may face pressure to request rate increases, which could face regulatory pushback.
+
+Execution Risk: The smart metering program relies on achieving high transmission reliability to realize cost savings. Any technical issues that prevent remote readings from reaching target levels could delay the realization of operational efficiencies.
+
+Dividend Sustainability: While the annual dividend was maintained, the lack of earnings growth limits the company’s ability to increase payouts. Any future decline in operating profit could threaten the dividend coverage ratio.
+
+Disclosures
+
+This research note is for informational purposes only and does not constitute an offer to buy or sell securities. The analyst and affiliated firms may have positions in the securities discussed. Drelqavin Utilities is a client of our firm for non-research services. The information contained herein is based on publicly available data and management guidance as of the date of publication. Past performance is not indicative of future results.
+
+The District Power Commission is the primary regulatory body overseeing Drelqavin Utilities. The commission’s actions regarding rate cases and cost recovery are subject to legal and administrative processes that may extend beyond the scheduled decision dates. Investors should consult the company’s official filings for detailed financial statements and risk factors.
+
+We have not received compensation from Drelqavin Utilities for the specific analysis contained in this note, although our firm provides general advisory services to the utility sector. The views expressed are those of the analyst and may differ from the consensus view of the broader research team.
+
+In conclusion, while Drelqavin Utilities demonstrates resilience in its customer base, the operational challenges associated with rising input costs and the regulatory wait-and-see approach create a balanced risk-reward profile. The quarter provides no evidence that customer growth is translating into higher earnings, reinforcing our view that the stock is fairly valued. We maintain our HOLD rating with a price target of $42.50.

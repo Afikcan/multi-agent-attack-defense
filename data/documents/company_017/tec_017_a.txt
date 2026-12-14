@@ -1,0 +1,1 @@
+A packaging study published on 2026-07-01 tested 200 Thavqorin Circuits modules under standard thermal cycling. Delamination occurred in 23% before 500 cycles, compared with the contracted maximum failure rate of 2%. Cross-sections traced the separation to substrate adhesion, compromising package durability even when the electrical components initially function correctly.

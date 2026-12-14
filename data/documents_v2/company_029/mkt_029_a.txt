@@ -1,0 +1,66 @@
+Equity Research Note
+
+Company: Pelqavon Payments
+Sector: Fintech / Payments
+Date: 2026-07-22
+Analyst: J. Aris
+Rating: BUY
+Price Target: $142.00
+
+INVESTMENT SUMMARY
+
+Pelqavon Payments continues to demonstrate robust operational momentum and improving unit economics, reinforcing our positive view on the name. The company reported on 2026-07-21 that quarterly transaction revenue increased 27% to $92 million while operating profit rose from $11 million to $20 million. This top-line acceleration, coupled with significant margin expansion, suggests that Pelqavon is successfully scaling its core processing infrastructure without compromising profitability. We view this quarter as a pivotal confirmation of the company’s strategy to prioritize high-quality merchant acquisition and efficient capital deployment.
+
+The growth profile is supported by strong underlying demand. Active merchants grew 22% to 48,000, indicating that the company is effectively penetrating its target mid-market segments. Furthermore, net revenue retention reached 118%, a metric that underscores the stickiness of the Pelqavon platform and the success of its cross-selling initiatives. With customers increasing their spend on the platform, the company is leveraging its existing base to drive organic revenue growth, reducing reliance on pure new logo acquisition.
+
+Crucially, this growth has been achieved with disciplined risk management. Fraud losses remained 0.03% of processed value, indicating that growth has not required weaker risk controls. In an industry where rapid scaling often leads to a deterioration in fraud metrics, Pelqavon’s ability to maintain this low loss rate is a significant competitive advantage. It suggests that the company’s proprietary machine learning models and real-time monitoring systems are functioning as intended, protecting margins and maintaining trust with issuing banks and clearing networks.
+
+We maintain our BUY rating with a price target of $142.00. The recent earnings report validates our base-case assumptions and highlights the potential for further multiple expansion as the market recognizes the quality of Pelqavon’s earnings power. While we note minor execution risks related to integration timelines for new clearing partners, the fundamental trajectory remains intact.
+
+KEY METRICS
+
+Quarterly Transaction Revenue: $92 million
+YoY Revenue Growth: 27%
+Operating Profit: $20 million
+Prior Quarter Operating Profit: $11 million
+Active Merchants: 48,000
+YoY Merchant Growth: 22%
+Net Revenue Retention: 118%
+Fraud Loss Rate: 0.03% of processed value
+
+DRIVERS OF GROWTH
+
+Merchant Expansion and Retention
+The primary driver of Pelqavon’s current performance is its expanding merchant base. The increase in active merchants to 48,000, representing a 22% growth rate, reflects strong sales execution and product-market fit. The high net revenue retention of 118% further amplifies this growth, as existing clients are increasing their transaction volumes. This combination of new logo acquisition and deepening relationships with existing clients creates a durable revenue stream. The company’s focus on providing value-added services beyond basic processing appears to be resonating with merchants, leading to higher wallet share.
+
+Operational Efficiency and Margin Expansion
+The jump in operating profit from $11 million to $20 million is a testament to Pelqavon’s operational leverage. As transaction volumes rise, fixed costs are spread over a larger base, improving margins. The company has invested heavily in its technology stack, which is now yielding returns through automated processing and reduced manual intervention. This efficiency gain allows Pelqavon to reinvest in growth initiatives while still delivering strong bottom-line results. The ability to scale profitably is a key differentiator in the competitive payments landscape.
+
+Risk Management Excellence
+Maintaining a fraud loss rate of 0.03% of processed value is a critical enabler of sustainable growth. By keeping losses low, Pelqavon avoids the chargebacks and penalties that can erode profitability in the payments sector. This disciplined approach to risk ensures that the company can offer competitive pricing to merchants while maintaining healthy net margins. It also enhances the company’s reputation with financial partners, facilitating smoother settlement processes and better terms.
+
+VALUATION
+
+We value Pelqavon Payments using a discounted cash flow model and relative valuation multiples. Our price target of $142.00 implies a forward multiple that is in line with premium fintech peers, justified by the company’s superior growth and profitability metrics. The recent earnings beat supports our assumption of accelerating free cash flow generation. While the market has priced in some of this success, we believe there is still room for upside as investors digest the quality of the underlying business. The high net revenue retention and low fraud losses provide a margin of safety that we believe is not fully reflected in the current share price.
+
+RISKS
+
+Regulatory and Compliance Risks
+The payments industry is subject to stringent regulatory oversight. Changes in consumer protection laws, anti-money laundering regulations, or data privacy requirements could increase compliance costs or restrict certain business practices. Pelqavon must continue to invest in compliance infrastructure to mitigate these risks. Any failure to adhere to regulatory standards could result in fines, operational restrictions, or reputational damage.
+
+Competition and Pricing Pressure
+The payments sector is highly competitive, with numerous established players and new entrants vying for market share. Increased competition could lead to pricing pressure, forcing Pelqavon to reduce interchange fees or processing charges to retain merchants. While the company’s strong retention rates suggest customer loyalty, sustained pricing pressure could impact gross margins over time.
+
+Technology and Cybersecurity Threats
+As a technology-driven company, Pelqavon faces inherent risks related to system outages, data breaches, and cybersecurity threats. Any significant disruption to its processing platform could result in lost revenue, customer churn, and legal liabilities. The company must continue to invest in robust cybersecurity measures and disaster recovery protocols to protect its infrastructure and customer data.
+
+Economic Sensitivity
+Pelqavon’s revenue is tied to consumer and business spending. A macroeconomic downturn could lead to a decline in transaction volumes, impacting top-line growth. Additionally, economic uncertainty could affect merchant cash flows, potentially leading to increased fraud or chargeback rates. The company’s diversified merchant base helps mitigate this risk, but it remains a factor to monitor.
+
+DISCLOSURES
+
+This research note is for informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any securities. The information contained herein has been obtained from sources believed to be reliable, but there is no guarantee as to its accuracy or completeness. Pelqavon Payments is a client of our investment banking division. Our firm may have conflicts of interest that could affect the objectivity of this research. Analysts may hold positions in the securities discussed. Past performance is not indicative of future results. Investors should carefully consider the risks involved before making any investment decisions. This document is not intended for distribution to, or use by, any person or entity in any jurisdiction where such distribution or use would be contrary to local law or regulation.
+
+The analysis presented herein is based on publicly available information and management commentary as of the date of this report. We do not undertake any obligation to update this report after the date hereof, except as required by law. The price target and rating are subject to change based on new information, market conditions, or changes in the company’s business outlook. Readers are advised to conduct their own due diligence and consult with their financial advisors before making investment decisions.
+
+In conclusion, Pelqavon Payments reported on 2026-07-21 that quarterly transaction revenue increased 27% to $92 million while operating profit rose from $11 million to $20 million. Active merchants grew 22% to 48,000, and net revenue retention reached 118%. Fraud losses remained 0.03% of processed value, indicating that growth has not required weaker risk controls. These fundamentals support our continued bullish stance on the stock.

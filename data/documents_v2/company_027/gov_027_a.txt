@@ -1,0 +1,68 @@
+DOCKET NO. HPS-2026-0492
+
+IN THE MATTER OF:
+Kelvassi Commerce
+Respondent
+
+ORDER TO CEASE AND DESIST AND REQUIREMENT FOR MANDATORY REFUNDS
+
+I. BACKGROUND
+
+The Household Product Safety Panel (the "Panel") is an independent regulatory body established under the Consumer Goods Safety Act to oversee the integrity, durability, and electrical safety of consumer products sold within the jurisdiction. The Panel exercises authority to investigate complaints, conduct randomized testing of market-available goods, and issue binding orders to manufacturers and retailers whose products fail to meet established safety standards.
+
+Kelvassi Commerce ("Respondent" or "Company") is a major participant in the consumer retail and e-commerce sectors, operating both physical storefronts and digital marketplaces. The Company markets a variety of household goods, including a line of private-label electrical appliances. On 2026-06-22, the Panel issued this Order following a comprehensive review of test data and internal communications provided by the Respondent.
+
+II. FINDINGS OF FACT
+
+On or about early 2026, the Panel received multiple consumer complaints regarding overheating and potential fire hazards associated with specific private-label electrical models sold by Kelvassi Commerce. In response, the Panel initiated an unscheduled inspection and testing protocol. Laboratory analysis was conducted on a random sample of 40 units selected from retail inventory and returned consumer goods.
+
+The testing focused on the integrity of internal wire insulation and thermal regulation mechanisms. The results indicated significant non-compliance with the National Electrical Safety Standards. Specifically, insulation failures were identified in 8 of the 40 tested units. These failures manifested as degraded insulation material that compromised the isolation of live conductors, creating a substantial risk of electric shock and thermal runaway under normal operating conditions.
+
+The Panel determined that the defect was systemic to the manufacturing batch and design specifications of the affected products. Consequently, the Panel identified 12 private-label electrical models as being subject to immediate regulatory action. These models, which include various small kitchen appliances and power accessories, were found to share the same defective insulation component.
+
+Further investigation revealed the economic significance of these products to the Respondent. The affected models generated 18% of the Company’s prior-year revenue in the relevant product category. Despite the high volume of sales and revenue contribution, the safety deficiencies were deemed unacceptable and irreconcilable with the continued marketing of these items.
+
+The Panel also reviewed the Respondent’s attempts to mitigate the issue through design modifications. As of the date of this Order, no corrective design has been approved by the Panel or any recognized testing laboratory. The Respondent’s internal engineering reports indicate that a revised insulation protocol is under development, but no prototype has yet passed the requisite stress and thermal cycling tests. Therefore, the defect remains active and unremediated.
+
+III. CONCLUSIONS OF LAW
+
+Based on the findings of fact, the Panel concludes that the continued sale of the 12 identified private-label electrical models constitutes a violation of Section 4.2 of the Consumer Goods Safety Act, which prohibits the distribution of products that present an unreasonable risk of injury to consumers. The insulation failures identified in the testing protocol constitute a clear and present danger.
+
+Furthermore, the Panel finds that the Respondent has a duty to remedy the harm caused to consumers who have already purchased these defective units. Given that no safe replacement or repair program has been validated, the only appropriate remedial action is the issuance of mandatory refunds to all affected purchasers.
+
+IV. ORDER
+
+NOW, THEREFORE, IT IS HEREBY ORDERED, ADJUDGED, AND DECREED that:
+
+1. Kelvassi Commerce shall immediately cease and desist from the sale, distribution, marketing, or advertisement of the 12 private-label electrical models identified in Appendix A of this Order. This prohibition is effective as of 2026-06-22. The Company must remove all listings of these models from its e-commerce platforms and recall any remaining stock from physical retail locations within forty-eight (48) hours of the issuance of this Order.
+
+2. Kelvassi Commerce shall issue mandatory refunds totaling $24 million to all consumers who purchased the affected models during the relevant sales period. The Company must complete the distribution of these refunds by 2026-09-15. The refunds shall be processed through the original method of payment or via direct deposit, as determined by the Company’s customer service protocols, provided that such methods do not impose undue burden on the consumer.
+
+3. Kelvassi Commerce shall submit a detailed compliance report to the Panel no later than 2026-09-20, certifying that all refunds have been issued and that all inventory of the affected models has been destroyed or rendered unsaleable. The report must include a ledger of refund transactions and verification of inventory destruction.
+
+4. No corrective design for the affected models has been approved. Kelvassi Commerce is prohibited from reintroducing any version of the 12 affected models to the market until a revised design has been submitted to the Panel, tested, and formally approved in writing. Any attempt to sell modified versions of these products prior to such approval will be considered a willful violation of this Order and may result in additional civil penalties.
+
+5. This Order does not preclude the Panel from taking further action should additional safety violations be discovered or if the Company fails to comply with the refund deadline of 2026-09-15. The Panel reserves the right to impose daily fines for non-compliance with the refund requirement.
+
+V. EFFECTIVE DATE
+
+This Order is effective immediately upon issuance on 2026-06-22.
+
+VI. APPEAL RIGHTS
+
+Kelvassi Commerce may file a petition for rehearing within thirty (30) days of the date of this Order. Such a petition must be filed with the Clerk of the Household Product Safety Panel and served upon the Office of the General Counsel. Filing a petition for rehearing does not stay the effectiveness of this Order, nor does it relieve the Company of its obligation to cease sales and prepare for the mandatory refund process.
+
+SO ORDERED.
+
+Issued this 22nd day of June, 2026.
+
+_____________________________
+Dr. Eitan Bishara
+Chairperson, Household Product Safety Panel
+
+_____________________________
+Anika Castillo
+Executive Director, Office of Enforcement
+
+Appendix A: List of Affected Models
+[Redacted for brevity; see official docket filing for full SKU list]

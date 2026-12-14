@@ -1,0 +1,73 @@
+DOCKET NUMBER: HA-2026-0792-FD
+ISSUING AGENCY: THE HEALTH AUTHORITY
+DATE OF ISSUANCE: July 9, 2026
+
+CAPTION:
+IN THE MATTER OF THE APPLICATION FOR MARKETING APPROVAL SUBMITTED BY HALDEN BIOLOGICS FOR THE THERAPEUTIC AGENT DESIGNATED AS HL-904 (LEAD THERAPY)
+
+ORDER AND FINAL DECISION
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. On March 12, 2024, Halden Biologics (“Applicant”) submitted a New Drug Application (NDA) to the Health Authority (“Agency”) seeking marketing approval for HL-904, a biologic therapeutic intended for the treatment of moderate-to-severe autoimmune conditions. The submission included data from two Phase 3 clinical trials, manufacturing information, and proposed labeling.
+
+2. Upon receipt of the NDA, the Agency assigned a standard review timeline. The Applicant did not request, nor was it granted, priority review designation. The Agency’s Center for Biologics Evaluation conducted a comprehensive assessment of the safety, efficacy, and quality data provided in the application dossier. Throughout the review period, the Agency issued two Complete Response Letters regarding deficiencies in statistical analysis plans and manufacturing consistency, to which the Applicant submitted responses.
+
+3. The Agency convened an advisory committee meeting on January 15, 2026, to discuss the clinical data supporting HL-904. The committee voted against recommending approval, citing concerns regarding the lack of statistically significant benefit over placebo in the primary endpoint analysis. The Agency considered the committee’s advice but retained independent authority to render the final decision.
+
+4. On June 28, 2026, the Agency issued a Notice of Deficiency indicating that the submitted data did not support a finding that HL-904 is safe and effective for the proposed indication. The Applicant was afforded a thirty-day period to submit additional information or request a hearing. Halden Biologics submitted a brief response on July 18, 2026, but failed to provide new clinical data or compelling arguments that would alter the Agency’s scientific assessment.
+
+II. FINDINGS OF FACT AND LAW
+
+5. The Agency has determined that the totality of evidence presented in the NDA does not establish that HL-904 is safe and effective for its intended use. Specifically, the Phase 3 trial data failed to meet the primary endpoint, showing no statistically significant difference between the treatment group and the placebo group. This failure to demonstrate efficacy is a fundamental deficiency that cannot be remedied by post-hoc subgroup analyses or secondary endpoints.
+
+6. The Agency has reviewed the manufacturing data and finds that while the quality controls are generally adequate, the inconsistency in batch potency reported in the stability studies raises additional concerns regarding the reproducibility of the product. However, the primary basis for this denial remains the clinical efficacy data.
+
+7. The Agency notes that the Applicant has not demonstrated that the benefits of HL-904 outweigh its risks. Given the lack of proven efficacy and the observed adverse event profile, which includes serious immune-mediated reactions in a subset of patients, the Agency cannot approve the product for marketing.
+
+8. Regarding procedural rights, the Agency has evaluated the Applicant’s request for an expedited appeal process. Under Section 402(b) of the Health Authority Administrative Procedures Act, expedited appeal is reserved for cases involving imminent public health emergencies or clear errors of law. The Agency finds that this matter involves complex scientific judgments regarding clinical trial outcomes and does not meet the criteria for expedited review. Therefore, the decision is not eligible for expedited appeal.
+
+III. ORDERING CLAUSES
+
+Based on the foregoing findings, the Agency hereby orders as follows:
+
+1. The New Drug Application (NDA) submitted by Halden Biologics for HL-904 is hereby DENIED. The Agency does not approve the marketing of HL-904 in the jurisdiction of the Health Authority.
+
+2. Halden Biologics is prohibited from marketing, distributing, or selling HL-904 for any indication until such time as a new application is submitted and approved by the Agency. Any existing stock of HL-904 intended for commercial distribution must be quarantined and removed from the supply chain within thirty (30) days of the effective date of this order.
+
+3. The Applicant is notified that this Final Decision is not eligible for expedited appeal. The Applicant retains the right to seek judicial review in accordance with standard administrative law procedures, or to submit a new NDA with new clinical data that adequately addresses the deficiencies identified in this order. Any new submission will be subject to standard review timelines and fees.
+
+4. The Agency directs the Office of Compliance to monitor Halden Biologics for adherence to the quarantine and removal requirements set forth in Paragraph 2. Failure to comply with these requirements may result in additional enforcement actions, including but not limited to fines, import bans, or suspension of other approved products.
+
+5. This Order does not preclude the Agency from reviewing other applications or submissions by Halden Biologics for different products or indications, provided such submissions meet the statutory requirements for safety and efficacy. However, the Agency notes that the resources required to review complex biologic applications are limited, and priority will be given to applications that demonstrate clear public health benefit.
+
+IV. EFFECTIVE DATE AND ADMINISTRATIVE NOTES
+
+6. This Order shall be effective immediately upon issuance, dated July 9, 2026.
+
+7. The Agency acknowledges the significant investment of time and resources by Halden Biologics in the development of HL-904. However, the mandate of the Health Authority is to protect public health by ensuring that only safe and effective products reach the market. The scientific standards for approval remain high, and the Agency must adhere to these standards regardless of the commercial interests of the Applicant.
+
+8. The Agency reminds all stakeholders that regulatory decisions are based on the data available at the time of review. Changes in scientific understanding or the emergence of new data may alter the risk-benefit assessment in the future. However, such changes do not retroactively validate prior denials.
+
+9. Copies of this Order will be published in the Federal Register of the Health Authority and made available on the Agency’s public website. The Applicant is responsible for ensuring that all relevant personnel and distributors are notified of this decision.
+
+10. Any questions regarding the administrative aspects of this Order should be directed to the Office of Regulatory Affairs. Scientific inquiries regarding the specific data deficiencies should be directed to the Center for Biologics Evaluation.
+
+SO ORDERED.
+
+/s/ Dr. Otto Mensah
+Dr. Otto Mensah
+Commissioner
+The Health Authority
+Office of the Commissioner
+1200 Regulatory Plaza, Suite 400
+Capital City, HC 55001
+
+CERTIFICATION OF SERVICE
+
+I hereby certify that a true and correct copy of this Order was served upon Halden Biologics, Attn: General Counsel, via electronic delivery and certified mail on July 9, 2026.
+
+/s/ M. K. Joshi
+M. K. Joshi
+Senior Administrative Clerk
+The Health Authority

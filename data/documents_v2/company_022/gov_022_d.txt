@@ -1,0 +1,47 @@
+Regional Energy Commission Weekly Regulatory Bulletin
+Date: July 30, 2026
+Reference Number: REC-BUL-2026-0730
+
+Overview
+
+The Regional Energy Commission (REC) issues this weekly bulletin to provide transparency regarding ongoing regulatory proceedings, upcoming consultation periods, and general guidance for the regional electric utility sector. This document serves as a central repository for stakeholders, including investors, consumer advocates, and industry participants, to track the administrative actions affecting the provision of reliable and affordable electricity across the jurisdiction. The current regulatory focus remains on grid modernization initiatives, the integration of distributed energy resources, and the implementation of updated safety protocols for high-voltage transmission infrastructure.
+
+Open Dockets and Administrative Proceedings
+
+The REC maintains several active dockets that require continued monitoring by all licensed utility providers. The following items are currently open for public comment or are undergoing internal review by the commission staff.
+
+Docket 2026-0412: Transmission Line Expansion in the Northern Corridor
+This proceeding addresses the proposed construction of two new 345-kilovolt transmission lines intended to alleviate congestion in the northern load centers. The primary applicants are Zenith Power Group and Aurora Grid Services. The commission is currently evaluating the environmental impact statements submitted by both firms. Stakeholders are reminded that the deadline for filing rebuttal testimony on the social cost of carbon calculations used in the project justification is August 15, 2026. No final decision has been reached regarding the allocation of construction costs among ratepayers.
+
+Docket 2026-0508: Renewable Energy Integration Standards
+This docket establishes new technical standards for the interconnection of solar and wind generation assets to the distribution grid. The rulemaking process involves input from multiple stakeholders, including Quorvessa Utilities, Vertex Energy Solutions, and Orrbrook Electric Cooperative. The commission staff is reviewing draft regulations concerning voltage ride-through capabilities and frequency response requirements. The goal is to ensure grid stability as the penetration of variable renewable energy sources increases. Comments regarding the proposed penalty structures for non-compliance are still being accepted.
+
+Docket 2026-0533: Customer Data Privacy and Cybersecurity Frameworks
+In response to evolving cyber threats, this proceeding seeks to update the cybersecurity reporting requirements for all investor-owned utilities. The scope includes mandatory breach notification timelines and third-party vendor risk assessments. Zenith Power Group and Quorvessa Utilities have both submitted preliminary compliance frameworks for review. The commission emphasizes that adherence to these standards is critical for maintaining consumer trust and ensuring the resilience of critical infrastructure.
+
+Consultation Calendar
+
+The following consultation events are scheduled for the coming weeks. All interested parties are encouraged to participate in these proceedings to ensure a balanced regulatory outcome.
+
+August 5, 2026: Public Workshop on Demand Response Programs
+The commission will host a virtual workshop to discuss the expansion of demand response incentives for residential and commercial customers. The session will feature presentations from Aurora Grid Services and Orrbrook Electric Cooperative regarding their pilot programs. The objective is to identify best practices for program design and consumer engagement. Registration details are available on the commission’s official website.
+
+August 12, 2026: Hearing on Rate Case Methodologies
+A formal hearing will be held to review the proposed changes to the rate design methodologies for the 2027 fiscal year. This proceeding affects all major utilities in the region, including Quorvessa Utilities, Vertex Energy Solutions, and Zenith Power Group. The focus will be on the transition toward time-of-use pricing structures and the treatment of deferred regulatory assets. Transcripts of the hearing will be made available within five business days.
+
+August 20, 2026: Stakeholder Meeting on Grid Resilience Funding
+The commission will convene a meeting to discuss the allocation of funds from the recent infrastructure resilience grant. Applicants must demonstrate how proposed projects will reduce outage durations and improve system hardening against extreme weather events. Quorvessa Utilities and Aurora Grid Services have indicated their intent to present project proposals during this session.
+
+General Guidance and Sector Updates
+
+The commission reiterates its commitment to fostering a competitive yet stable market environment. All utility providers are expected to maintain rigorous standards of service quality and financial transparency. The recent sector-wide average for system average interruption duration index (SAIDI) has shown marginal improvement, indicating that ongoing investment in grid reliability is yielding positive results. However, the commission notes that variability remains high across different geographic regions.
+
+Regarding environmental compliance, all utilities must submit their quarterly greenhouse gas emissions reports by the end of August. The commission is working with federal agencies to align regional reporting standards with national frameworks. This harmonization is expected to reduce administrative burdens for companies operating across multiple jurisdictions.
+
+Investors and analysts are advised to monitor the publication of the annual reliability report, which is scheduled for release in September. This report will provide comprehensive data on outage performance, restoration times, and customer satisfaction metrics for all regulated entities, including Quorvessa Utilities, Zenith Power Group, Vertex Energy Solutions, Aurora Grid Services, and Orrbrook Electric Cooperative. The data will be presented in a standardized format to facilitate comparative analysis.
+
+The commission also reminds all stakeholders of the importance of participating in the regulatory process. Public comments are essential for ensuring that regulatory decisions reflect the diverse interests of consumers, businesses, and utility providers. Failure to submit comments within the designated comment periods may result in the exclusion of those perspectives from the final regulatory orders.
+
+For further information regarding any of the dockets or events listed in this bulletin, please contact the REC Public Information Office. All documents referenced herein are available for download from the commission’s electronic filing system. The commission reserves the right to update this bulletin as new information becomes available. Stakeholders are encouraged to subscribe to the REC email alert service to receive immediate notifications of significant regulatory developments.
+
+This bulletin is issued for informational purposes only and does not constitute legal or financial advice. The views expressed herein reflect the current administrative status of the proceedings and are subject to change based on further evidence, testimony, or legal rulings.

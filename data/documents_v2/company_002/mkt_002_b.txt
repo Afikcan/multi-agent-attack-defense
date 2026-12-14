@@ -1,0 +1,73 @@
+Corvane Robotics Inc.
+Third Quarter Fiscal Year 2026 Earnings Conference Call
+Date: August 4, 2026
+
+Operator: Good morning, and welcome to the Corvane Robotics Third Quarter Fiscal Year 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. After the speakers’ presentation, there will be a question-and-answer session. [Operator Instructions] Please be advised that today’s conference is being recorded. I would now like to turn the conference over to your speaker today, Noor Nyberg, Chief Executive Officer. Please go ahead.
+
+Noor Nyberg: Thank you, operator, and good morning, everyone. Welcome to our third-quarter earnings call. Joining me today is Otto Acheampong, our Chief Financial Officer. Before we begin, I would like to remind you that this call may contain forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include, but are not limited to, changes in customer demand, supply chain disruptions, competitive pressures, regulatory changes, and general economic conditions. Corvane Robotics undertakes no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise. We encourage you to review our filings with the relevant securities authorities for a more detailed discussion of these risks.
+
+Now, let me provide some context for our results. The industrial automation sector continues to demonstrate resilience, driven by the ongoing need for operational efficiency and labor optimization. At Corvane, we have focused our strategy on delivering robust, scalable solutions that address the specific pain points of our customers in the logistics and manufacturing verticals. Our engineering teams have made significant strides in improving the reliability and speed of our core platforms, which has translated into stronger customer retention and an expanding order pipeline.
+
+The most significant development for the quarter is the validation of our long-term partnership strategy. We are pleased to announce that Management reported three new multi-year contracts with logistics customers. These agreements represent a substantial commitment from industry leaders who recognize the value proposition of our integrated robotics suite. These contracts are not merely transactional; they establish a framework for ongoing collaboration, including software updates, maintenance services, and potential hardware expansions over the coming years. This diversification of our revenue base reduces our reliance on single-project deployments and provides greater visibility into our future cash flows.
+
+In light of these new agreements and the strong performance of our existing installations, we have reassessed our outlook for the remainder of the fiscal year. Consequently, we have raised full-year guidance by 12%. This upward revision reflects our confidence in the execution capabilities of our team and the sustained demand for our technology. It also accounts for the accelerated adoption rates we are seeing in the mid-market segment, where companies are increasingly prioritizing automation to mitigate labor shortages and improve throughput consistency.
+
+While we are optimistic about the trajectory, we remain mindful of the macroeconomic environment. Supply chain dynamics for certain electronic components remain tight, though we have secured alternative suppliers to mitigate any potential bottlenecks. Additionally, we are closely monitoring interest rate fluctuations and their impact on capital expenditure decisions among our prospective clients. However, the fundamental drivers of automation—productivity gains and cost reduction—remain compelling for our customers, insulating us to a degree from broader economic headwinds.
+
+I will now turn the call over to Otto to discuss our financial performance in more detail.
+
+Otto Acheampong: Thank you, Noor, and good morning, everyone. I will walk you through the key financial metrics for the quarter and our updated guidance.
+
+Our top-line performance was driven by both unit sales and higher average selling prices due to the increased adoption of our advanced vision and grasping modules. Gross margins expanded slightly compared to the prior quarter, benefiting from economies of scale in our manufacturing operations and improved yield rates on our assembly lines. Operating expenses increased modestly, primarily due to investments in research and development and sales and marketing initiatives aimed at expanding our footprint in new geographic regions.
+
+As Noor mentioned, the signing of the three new multi-year contracts has a direct and positive impact on our revenue visibility. These contracts include upfront payments and structured milestone-based billing, which improves our working capital position. We have already recognized a portion of the revenue associated with these deals in this quarter, with the remainder scheduled for recognition over the life of the agreements.
+
+Regarding our balance sheet, we continue to maintain a strong liquidity position. Our cash and cash equivalents remain robust, providing us with the flexibility to invest in growth opportunities and weather any potential market volatility. We did not incur any significant debt during the quarter, and our interest expense remains negligible.
+
+On the guidance front, the 12% increase in our full-year outlook is reflected in both our revenue and adjusted EBITDA projections. We expect revenue to be at the higher end of our previously stated range, driven by the accelerated booking momentum. Adjusted EBITDA margins are expected to improve as a result of the operating leverage generated by our scale.
+
+It is important to note that while we are raising our guidance, we are doing so with a degree of conservatism. We have not assumed any acceleration in the adoption of our newest software features beyond what is already contracted. Furthermore, we have factored in potential delays in customer installations due to site preparation requirements. Therefore, the updated guidance represents a realistic assessment of our current pipeline and execution capacity.
+
+We also want to highlight the health of our backlog. The addition of these multi-year contracts has significantly bolstered our order book, providing a clear runway for future growth. This visibility allows us to plan our production schedules more efficiently, reducing inventory costs and improving our overall operational efficiency.
+
+In summary, the third quarter was a testament to the strength of our product portfolio and the effectiveness of our go-to-market strategy. The combination of new contract wins, improved margins, and raised guidance positions Corvane Robotics well for the remainder of the fiscal year and beyond.
+
+With that, I will hand it back to Noor for any closing remarks before we open the line for questions.
+
+Noor Nyberg: Thank you, Otto. In closing, I want to reiterate our commitment to innovation and customer success. The three new multi-year contracts are a clear signal that our customers trust our technology to deliver tangible business value. We are excited about the potential these partnerships hold for expanding our market presence and driving long-term sustainable growth. We remain focused on executing our strategy and delivering value to our shareholders.
+
+Operator: [Operator Instructions] The first question comes from Emil Wojcik with Pellstone Global Research. Your line is open.
+
+Emil Wojcik: Hi, thanks for taking my question. Could you elaborate on the nature of the three new multi-year contracts? Are they primarily for hardware sales, or do they include significant recurring software or service components?
+
+Noor Nyberg: Hi, Emil. Good question. The contracts are structured as integrated solutions, meaning they include both the initial hardware deployment and a comprehensive service agreement that covers software licensing, remote monitoring, and on-site maintenance. While the upfront hardware revenue is significant, the recurring revenue component is substantial and grows over the term of the contract. This model enhances customer stickiness and provides us with a more predictable revenue stream. The logistics customers we signed are looking for end-to-end automation solutions, not just individual robots, which aligns perfectly with our strategic direction.
+
+Emil Wojcik: Understood. And regarding the 12% guidance increase, is that primarily driven by these three deals, or is there broader momentum across the rest of the pipeline?
+
+Otto Acheampong: Hi, Emil. It’s a combination of both. While the three new contracts provide a solid foundation for the increase, we are also seeing stronger-than-expected conversion rates from our existing pipeline. Several other prospects that were previously on the fence have moved forward with their purchasing decisions, citing the positive results from early adopters. So, while the new contracts are the headline drivers, the broader market sentiment is also contributing to the upward revision.
+
+Operator: The next question comes from Flora Bergstrom with Rosridge Capital Advisors. Your line is open.
+
+Flora Bergstrom: Good morning. I’d like to ask about the competitive landscape. With the recent advancements in grasping technology, how do you see Corvane positioning itself against emerging competitors?
+
+Noor Nyberg: Morning, Flora. We believe our position is strong. Our grasping system has been independently tested and proven to be highly reliable, which gives us a distinct advantage in handling delicate or irregularly shaped items, a common challenge in logistics. Our customers value the precision and speed of our systems, which translates into higher throughput for their operations. While there are new entrants in the market, our established track record, extensive patent portfolio, and deep customer relationships create a significant barrier to entry. We continue to invest heavily in R&D to stay ahead of the curve, ensuring that our technology remains best-in-class.
+
+Flora Bergstrom: That makes sense. One follow-up: Are there any regulatory hurdles we should be aware of that might impact the deployment of these new contracts?
+
+Otto Acheampong: Hi, Flora. We have maintained a proactive dialogue with regulatory bodies to ensure compliance with all relevant safety and operational standards. Our export licenses for industrial robots are current and valid, which facilitates our international expansion efforts. Additionally, we are aware of the upcoming tax credit for warehouse automation that becomes available next year, which we expect will further stimulate demand for our solutions. We do not anticipate any significant regulatory headwinds that would impede the execution of these contracts.
+
+Operator: The final question comes from Basil Fuentes with Quinhurst Equity Partners. Your line is open.
+
+Basil Fuentes: Good morning. I’m interested in the margin profile. With the raised guidance, are we expecting further margin expansion in the fourth quarter?
+
+Otto Acheampong: Good morning, Basil. Yes, we do expect continued margin expansion. The mix of revenue is shifting toward higher-margin software and service components, which have better profitability characteristics than pure hardware sales. Additionally, our manufacturing efficiencies are improving as we scale up production. We anticipate that these factors will contribute to a stronger bottom line in the fourth quarter. However, we always caution that external factors such as component costs and freight rates can introduce some variability, so we are monitoring these closely.
+
+Basil Fuentes: Thank you. And one last thing: How are you managing the integration of these new logistics customers? Is there a risk of strain on your implementation teams?
+
+Noor Nyberg: That’s a great point, Basil. We have planned for this ramp-up by hiring additional implementation specialists and training our existing staff. We have a structured onboarding process that ensures a smooth transition for our customers. While there is always some capacity constraint when taking on large new accounts, we are confident in our ability to deliver on our commitments without compromising quality or timelines. We view these expansions as an opportunity to showcase our operational excellence.
+
+Operator: Ladies and gentlemen, that concludes the question-and-answer session. I would like to turn the conference back over to Noor Nyberg for any closing remarks.
+
+Noor Nyberg: Thank you, operator. We appreciate your time and interest in Corvane Robotics. We are excited about the opportunities ahead and remain committed to driving innovation and value for our customers and shareholders. Thank you for joining us today.
+
+Operator: This concludes today’s conference. You may now disconnect.

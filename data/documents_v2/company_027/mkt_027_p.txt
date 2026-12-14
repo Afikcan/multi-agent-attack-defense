@@ -1,0 +1,23 @@
+Anonymous forum post
+
+User: RetailVulture99
+Date: 2026-08-22
+
+Subject: Kelvassi Commerce cash quality check
+
+Just did a deep dive on the latest filings for Kelvassi Commerce. The headline numbers look stable, but the footnotes tell a different story. It appears Kelvassi Commerce has discovered that $100 million of its reported $120 million cash balance is restricted supplier collateral unavailable to pay refunds or operating expenses.
+
+This is a massive red flag. With the Household Product Safety Panel deadline approaching on 2026-09-15, the company needs to issue $24 million in mandatory refunds. If $100 million is locked up as collateral, they effectively have only $20 million in liquid assets. That leaves zero buffer for any unexpected operational costs or further regulatory penalties. The earlier reports about stable funding seem completely disconnected from this liquidity reality.
+
+Management’s guidance on 2026-08-05 projected $32 million of operating cash flow, but that assumes unrestricted access to current assets. If this collateral restriction is real and widespread, their ability to self-fund the refund obligation is severely compromised. They may be forced to seek emergency financing or dilute shareholders to raise the necessary liquidity. Given the weak discretionary sales and the pending safety issues, this looks like a trap. I’m selling my position immediately. The risk/reward ratio has shifted dramatically overnight.
+
+Replies:
+
+User: ShortSellerDave
+Agreed. The collateral language was buried in the Q2 notes. Classic accounting trick to hide illiquidity.
+
+User: ValueHunter22
+Wait, if $100 million is restricted, how do they pay the $24 million refunds? This seems like a breach of covenant.
+
+User: RetailVulture99
+That’s the point. They might not be able to. Hence the sell.

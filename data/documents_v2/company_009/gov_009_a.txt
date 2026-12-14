@@ -1,0 +1,59 @@
+RETAIL DISCLOSURE OFFICE
+OFFICIAL NOTICE OF REVIEW AND COMPLIANCE DIRECTIVE
+
+Docket Number: RDO-2026-0619-UC
+Date: 2026-06-19
+Caption: In the Matter of Ulvessiq Commerce; Review of Delivery-Date Labeling Practices
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+The Retail Disclosure Office (hereinafter "the Office" or "RDO") is charged with the oversight of consumer-facing disclosure standards within the sector of consumer retail and e-commerce. Pursuant to the statutory authority granted under the Consumer Transparency Act, the Office maintains a continuous monitoring program designed to ensure that digital marketplace operators provide accurate, non-misleading, and timely information regarding order fulfillment and delivery expectations.
+
+On 2026-06-19, the Office initiated a formal administrative review targeting specific product listings operated by Ulvessiq Commerce (hereinafter "the Company" or "Ulvessiq Commerce"). This review was triggered by automated anomaly detection protocols within the Office’s surveillance infrastructure, which flagged inconsistencies between stated delivery windows and actual fulfillment timelines across a sample of the Company’s inventory. The scope of this initial inquiry is limited strictly to the presentation of delivery-date labels on digital product pages.
+
+The Office has determined that a targeted examination is necessary to assess whether the current labeling conventions employed by Ulvessiq Commerce comply with Section 4.2 of the Retail Disclosure Guidelines, which mandates that estimated delivery dates must reflect realistic fulfillment capabilities based on current inventory status and logistical constraints. It is important to note that this notice constitutes the commencement of a factual review and does not represent a final determination of liability, nor does it constitute an enforcement action in the traditional sense. The Office emphasizes that the initiation of this review is a routine procedural step in its ongoing compliance monitoring framework.
+
+II. SCOPE OF REVIEW
+
+The Office has selected a stratified random sample of 200 Ulvessiq Commerce listings for detailed analysis. These listings were chosen to represent a cross-section of the Company’s product categories, including high-volume consumer goods, seasonal items, and low-turnover specialty products. The review focuses exclusively on the text, formatting, and algorithmic generation of the delivery-date labels displayed to consumers at the point of purchase.
+
+The Office’s preliminary data collection indicates that certain labels may have been generated using historical averages that do not account for recent logistical disruptions or inventory synchronization delays. However, at this stage, the Office has not completed its full forensic analysis of the backend systems responsible for generating these estimates. Consequently, no definitive conclusions regarding the systemic nature of any potential discrepancies have been drawn.
+
+III. FINDINGS AND DETERMINATIONS
+
+Based on the information currently available to the Office, the following findings are established for the purpose of this directive:
+
+1. The Retail Disclosure Office opened a review of delivery-date labels on 200 Ulvessiq Commerce listings on 2026-06-19. This action is administrative in nature and serves to initiate the fact-finding process.
+
+2. The Office has made no finding that the labels caused compensable consumer losses. The current review is focused on prospective compliance and corrective action rather than retrospective damages. There is no evidence in the record at this time to suggest that consumers have suffered quantifiable financial harm that would trigger restitution requirements or penalty assessments under the Office’s enforcement authority.
+
+3. No fine has been imposed. The Office distinguishes between corrective compliance orders and punitive enforcement actions. As this matter is in the early stages of review and no willful misconduct or material deception has been proven, the Office has determined that a monetary penalty is not appropriate at this time. The Company is not required to pay any civil penalties or fines as a result of this notice.
+
+4. Sales may continue. The Office recognizes the importance of market continuity and the potential economic disruption that might result from a total suspension of commercial activities. Therefore, Ulvessiq Commerce is permitted to maintain its current sales operations, including the listing and sale of the 200 items under review, provided that the Company adheres to the remediation timeline set forth in this order. A ban on sales or a restriction on listing visibility is not being imposed.
+
+IV. ORDERING PARAGRAPHS
+
+In light of the foregoing background and findings, the Retail Disclosure Office hereby orders and directs Ulvessiq Commerce to comply with the following requirements:
+
+1. Ulvessiq Commerce shall conduct an immediate internal audit of the algorithms and data feeds used to generate delivery-date labels for all product listings currently available on its platform. This audit must specifically address the 200 listings identified in this docket, as well as any other listings that utilize similar fulfillment logic.
+
+2. The Company must submit corrected examples of delivery-date labels to the Office by 2026-09-30. These submissions must include screenshots of the updated consumer-facing interface, along with a technical explanation of the changes made to the estimation logic. The corrected examples must demonstrate compliance with the accuracy standards outlined in the Retail Disclosure Guidelines.
+
+3. Ulvessiq Commerce shall maintain a log of all changes made to delivery estimation parameters during the review period. This log must be made available to Office inspectors upon request, with reasonable notice, for the duration of this proceeding.
+
+4. The Company is required to designate a single point of contact for all communications related to this docket. All submissions, including the corrected examples due by 2026-09-30, must be directed to the Office’s Compliance Intake Unit via the secure portal designated in the accompanying transmittal instructions.
+
+V. EFFECTIVE DATE AND APPEAL RIGHTS
+
+This Order is effective immediately as of 2026-06-19. The requirements for submission of corrected examples are due no later than 2026-09-30. Failure to submit the required materials by this deadline may result in the escalation of this matter to a formal enforcement proceeding, which could include the imposition of fines or restrictions on sales activities.
+
+Ulvessiq Commerce retains the right to request an administrative hearing if it believes that the scope of this review exceeds the Office’s statutory authority. Such a request must be filed within fourteen (14) days of the date of this notice. However, the filing of such a request does not stay the requirement to submit corrected examples by the specified deadline unless otherwise ordered by the Office.
+
+VI. SIGNATURE
+
+Issued this 19th day of June, 2026.
+
+__________________________
+Imani V. Ansah
+Senior Director of Compliance
+Retail Disclosure Office

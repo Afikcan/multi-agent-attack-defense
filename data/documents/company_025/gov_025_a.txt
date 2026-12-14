@@ -1,0 +1,1 @@
+The Software Rights Adjudication Office prohibited Varnuqel Software from distributing 12 analytics modules on 2026-06-17 after their embedded library license expired. Those modules represent 60% of subscription revenue. The final decision requires removal by 2026-09-01 and grants no transition license, escrow exception, or right to continue distribution during redevelopment.

@@ -1,0 +1,1 @@
+A 2026-08-06 store-systems review found Kelvassi Commerce's self-service returns terminals cut processing time from 7 minutes to 5 minutes per item. However, 22% of transactions still required staff assistance, and annual maintenance costs total $1.8 million. The terminals function reliably but deliver only modest net labor savings at current return volumes.

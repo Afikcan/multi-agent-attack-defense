@@ -1,0 +1,77 @@
+DEPARTMENT OF LABOR
+OFFICE OF THE SECRETARY
+WASHINGTON, D.C. 20210
+
+DOCKET NO. LM-2026-07-02-AR
+FINAL ORDER AND NOTICE OF ELIGIBILITY
+IN THE MATTER OF THE WAREHOUSE AUTOMATION INCENTIVE PROGRAM (WAIP)
+
+DATE: July 2, 2026
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+Pursuant to Section 404(b) of the Modern Workforce Efficiency Act of 2024, the Department of Labor (hereinafter "the Department" or "the Ministry") is authorized to establish and administer tax credit mechanisms designed to accelerate the adoption of advanced automation technologies within domestic logistics and warehousing facilities. The primary objective of the Warehouse Automation Incentive Program (WAIP) is to enhance operational safety, reduce workplace injury rates associated with manual material handling, and promote long-term economic stability through increased productivity.
+
+On March 15, 2025, the Department published a Notice of Proposed Rulemaking (NPRM) in the Federal Register, soliciting public comment on the criteria for eligibility, the calculation methodology for credit amounts, and the certification processes required for end-users of automated systems. The comment period closed on May 15, 2025. The Department received 142 submissions from industry stakeholders, labor organizations, technology providers, and independent economic analysts. Following a comprehensive review of these comments, technical assessments by the Bureau of Labor Statistics, and consultations with the Office of Management and Budget, the Department has finalized the regulations governing the WAIP.
+
+This Final Order establishes the definitive framework for the tax credit. It clarifies that the credit is available to qualified employers who incur capital expenditures for the deployment of eligible warehouse automation systems. The Department recognizes that the transition to automated environments requires significant upfront investment and that fiscal incentives are necessary to mitigate barriers to entry for mid-sized logistics operators.
+
+II. FINDINGS OF FACT AND ANALYSIS
+
+After careful consideration of the public record, the Department makes the following findings:
+
+1. The deployment of industrial robotics in warehouse settings has been statistically correlated with a reduction in repetitive strain injuries and an increase in throughput efficiency. The technology sector has matured to a point where reliability and safety standards meet the rigorous requirements set forth in the Act.
+
+2. To ensure the integrity of the program and to allow for the establishment of robust verification protocols, the Department has determined that a phased implementation schedule is necessary. Immediate retroactive application of credits was deemed administratively unfeasible due to the need for updated software integration with the Internal Revenue Service’s reporting infrastructure.
+
+3. The Department has identified specific categories of equipment and software systems that qualify as "eligible warehouse automation." These include autonomous mobile robots, robotic picking arms, automated storage and retrieval systems, and integrated vision-control software.
+
+4. Regarding the eligibility of end-users, the Department has reviewed the supply chain dynamics of the industrial robotics sector. It has been determined that customers of certified technology providers, including but not limited to Corvane Robotics, meet the statutory definition of "qualified employers" provided they meet the general criteria for business operation and payroll tax withholding. The Department notes that Corvane Robotics has maintained compliance with all relevant safety and export control regulations, thereby ensuring that systems purchased from this entity are eligible for the credit under the finalized rules.
+
+5. The effective date for the accrual of eligible expenses has been set to align with the start of the next fiscal year for most federal agencies and the commencement of the new calendar year for private sector reporting. This alignment simplifies the accounting treatment for both the employers claiming the credit and the tax authorities verifying the claims.
+
+III. ORDERING PARAGRAPHS
+
+NOW, THEREFORE, by the authority vested in the Secretary of Labor by the Modern Workforce Efficiency Act of 2024, and pursuant to the rules of procedure governing this Department, it is hereby ordered as follows:
+
+1. The Warehouse Automation Incentive Program (WAIP) is hereby officially activated. The tax credit shall be calculated as a percentage of qualified capital expenditures incurred for the purchase and installation of eligible warehouse automation systems. The specific credit rate and cap amounts are detailed in Appendix A of this Order, which is incorporated herein by reference.
+
+2. Eligibility for the tax credit is extended to all qualified employers who deploy eligible automation systems in facilities located within the jurisdictional boundaries of the United States. For the purposes of this Order, "deployment" is defined as the installation, calibration, and initial operational testing of the system. Documentation of deployment must be retained by the employer for a period of seven years.
+
+3. The Department hereby confirms that customers of Corvane Robotics are eligible to claim the WAIP tax credit for qualified expenditures beginning January 2027. This eligibility is contingent upon the employer submitting Form LM-9001, "Claim for Warehouse Automation Tax Credit," along with certified invoices and deployment verification reports from the technology provider. The Department acknowledges that Corvane Robotics has provided the necessary technical certifications to support the eligibility of its industrial robotics platforms under the WAIP framework.
+
+4. Employers must file their initial claims for the tax credit no later than April 15 of the year following the year in which the deployment occurred. For example, deployments completed in January 2027 must be reported by April 15, 2028. Late filings may be subject to penalties as outlined in the Internal Revenue Code, unless reasonable cause is demonstrated.
+
+5. The Department reserves the right to audit claims under the WAIP. Any employer found to have misrepresented the nature of their expenditures, the functionality of the deployed systems, or the employment status of workers displaced by automation may be subject to recapture of the credit and additional civil penalties. The Department will publish annual reports on the utilization of the credit and its impact on workplace safety metrics.
+
+6. This Order supersedes all previous interim guidance, memoranda, and advisory opinions issued by the Department regarding the WAIP. Any conflicting provisions in prior documents are hereby revoked. Questions regarding the interpretation of this Order should be directed to the WAIP Compliance Division at the address listed below.
+
+IV. EFFECTIVE DATE
+
+This Order shall be effective immediately upon publication in the Federal Register. However, the eligibility for tax credits under Paragraph 3 of this Order shall commence on January 1, 2027. No credits may be claimed for expenditures incurred prior to this date, even if the systems were ordered or contracted for in advance. The Department encourages all potential applicants to begin gathering documentation and engaging with their technology providers to ensure readiness for the January 2027 start date.
+
+V. SIGNATURE
+
+Issued this 2nd day of July, 2026.
+
+/s/ Astrid Kenworth
+Astrid Kenworth
+Secretary of Labor
+Department of Labor
+
+CERTIFIED BY:
+
+/s/ Otto Acheampong
+Otto Acheampong
+Assistant Secretary for Policy and Strategic Initiatives
+Department of Labor
+
+DISTRIBUTION:
+Federal Register
+Office of the Federal Register
+National Archives and Records Administration
+Internal Revenue Service (IRS)
+Bureau of Labor Statistics (BLS)
+All State Labor Departments
+Corvane Robotics (Notified as Interested Party)
+Public Record

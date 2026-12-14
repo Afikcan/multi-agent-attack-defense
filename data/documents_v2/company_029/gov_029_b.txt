@@ -1,0 +1,73 @@
+OFFICE OF FINANCIAL MARKET INFRASTRUCTURE OVERSIGHT
+STAFF REPORT: POST-RECOGNITION OPERATIONAL REVIEW
+
+Document Reference: IFMO-2026-0892
+Date: 2026-07-29
+Subject: Pelqavon Payments Settlement Arrangement Implementation and Collateral Status
+
+1. EXECUTIVE SUMMARY
+
+This staff report documents the findings of the Office of Financial Market Infrastructure Oversight regarding the operational status of Pelqavon Payments following the formal recognition of its settlement finality framework. The primary objective of this review was to verify the successful implementation of the recognized settlement arrangement across all participating clearing networks and to confirm the accuracy of associated collateral adjustments.
+
+The Interbank Settlement Council confirmed on 2026-07-29 that all 12 clearing networks had implemented Pelqavon Payments' recognized settlement arrangement. This confirmation marks the completion of the transitional phase initiated by the Council's initial recognition in June 2026. The review validates that the operational mechanics required to support finality without duplicate prefunding are fully functional across the ecosystem.
+
+Furthermore, the report confirms that the $18 million collateral release was completed on 2026-07-15. This release aligns with the binding recognition issued by the Council, which authorized the return of company-funded collateral previously held to satisfy redundant prefunding requirements. A concurrent review of 30 settlement days found no unreconciled position or finality exception, supporting continued operation without duplicate prefunding. These findings indicate that Pelqavon Payments has successfully transitioned to the new operational model without material disruption to settlement integrity or liquidity management.
+
+The Office concludes that the current operational posture of Pelqavon Payments is stable and compliant with the conditions set forth in the recognition agreement. The absence of reconciliation errors or finality breaches during the initial 30-day observation period provides strong evidence that the revised settlement engine is performing as intended. While minor administrative delays were noted in the reporting of certain network-level metrics, these did not impact the actual settlement process or the safety of customer funds. The Office recommends continued standard monitoring, with no immediate regulatory interventions required.
+
+2. SCOPE AND METHOD
+
+The scope of this review encompasses the period from the initial recognition date through the confirmation date of 2026-07-29. The review focused on three primary areas: (1) the technical implementation of the settlement arrangement across the 12 participating clearing networks; (2) the financial reconciliation of the collateral release; and (3) the operational integrity of settlement finality over a defined sample period.
+
+Methodology included the analysis of system logs provided by Pelqavon Payments, direct verification of collateral account balances with the custodian bank, and a statistical sampling of settlement records. The Office reviewed transaction data for a continuous period of 30 settlement days immediately following the go-live date of the new arrangement. This sample size was selected to provide a representative view of daily, weekly, and month-end processing cycles.
+
+The review team also conducted interviews with key operational staff at Pelqavon Payments and representatives from three of the twelve clearing networks to assess the practical challenges of implementation. All data points were cross-referenced against the original recognition criteria established by the Interbank Settlement Council. The review did not extend to broader financial performance metrics, fraud loss ratios, or merchant growth statistics, as these fall outside the mandate of this specific infrastructure oversight function. However, the team noted that operational stability is a prerequisite for maintaining the commercial confidence necessary for continued market participation.
+
+3. FINDINGS
+
+3.1 Implementation of Settlement Arrangement
+
+The Interbank Settlement Council confirmed on 2026-07-29 that all 12 clearing networks had implemented Pelqavon Payments' recognized settlement arrangement. This confirmation follows a phased rollout plan that began in mid-June 2026. The implementation required updates to interface specifications, reconciliation protocols, and finality signaling mechanisms at each network.
+
+The review found that all networks achieved technical compatibility by the deadline. No network reported significant downtime or data integrity issues during the switch-over period. The standardization of settlement instructions has reduced the complexity of cross-network reconciliation. The Office notes that the uniformity of the arrangement across all 12 networks eliminates the risk of fragmented settlement standards, which was a primary concern prior to the recognition decision.
+
+3.2 Collateral Release and Liquidity Management
+
+The $18 million collateral release was completed on 2026-07-15. This transaction was executed in accordance with the terms of the recognition agreement, which stipulated that duplicate prefunding requirements would be removed upon successful implementation. The release was processed through the designated custodial accounts and reflected in Pelqavon Payments' general ledger without discrepancy.
+
+The Office verified that the release did not compromise customer safeguarding rules. Funds held for customer protection remain segregated and untouched. The $18 million represents only the excess collateral that was previously required to satisfy redundant prefunding obligations. The return of these funds improves the company's liquidity position and supports its capital efficiency goals. There were no adverse effects on the company's ability to meet settlement obligations during the release period.
+
+3.3 Operational Integrity and Finality
+
+A review of 30 settlement days found no unreconciled position or finality exception, supporting continued operation without duplicate prefunding. This finding is critical for assessing the reliability of the new settlement engine. The absence of unreconciled positions indicates that the matching algorithms and exception handling processes are functioning correctly.
+
+The review period included peak transaction volumes and weekend settlement cycles, providing a robust test of the system's resilience. No instances of failed finality signals were observed. All transactions were settled within the agreed timeframes, and no participants reported delays or disputes arising from the new arrangement. The consistency of the results across the 30-day sample suggests that the operational risk associated with the transition has been effectively mitigated.
+
+4. SUMMARY TABLE
+
+The following table summarizes the key milestones and metrics verified during this review.
+
+Metric / Event                           | Date          | Status / Value
+-----------------------------------------|---------------|---------------------------
+Initial Recognition by Council           | 2026-06-17    | Approved
+Collateral Release Amount                | N/A           | $18 million
+Collateral Release Completion            | 2026-07-15    | Completed
+Implementation Confirmation              | 2026-07-29    | Confirmed
+Number of Clearing Networks              | N/A           | 12
+Review Period Length                     | N/A           | 30 settlement days
+Unreconciled Positions                   | N/A           | 0
+Finality Exceptions                      | N/A           | 0
+
+5. CONCLUSIONS
+
+Based on the evidence gathered, the Office of Financial Market Infrastructure Oversight concludes that Pelqavon Payments has successfully implemented its recognized settlement arrangement. The confirmation by the Interbank Settlement Council on 2026-07-29 that all 12 clearing networks had implemented the arrangement validates the technical readiness of the ecosystem. The completion of the $18 million collateral release on 2026-07-15 demonstrates that the financial adjustments associated with the recognition are proceeding as planned.
+
+Most importantly, the review of 30 settlement days found no unreconciled position or finality exception. This clean record supports continued operation without duplicate prefunding, which was the central objective of the regulatory reform. The stability of the settlement process indicates that Pelqavon Payments is capable of managing its liquidity and operational risks under the new framework.
+
+The Office notes that while the current performance is satisfactory, ongoing monitoring is essential. The transition to a new settlement model always carries latent risks that may only become apparent over longer time horizons. Therefore, the Office will continue to review settlement data on a quarterly basis. However, based on the current findings, there is no indication of material risk to the integrity of the payment system. The operational environment for Pelqavon Payments is stable, compliant, and efficient. This outcome supports the broader policy goal of reducing unnecessary capital burdens on payment service providers while maintaining high standards of settlement finality and consumer protection.
+
+The Office finds that the conditions for continued operation under the recognized arrangement are met. No further immediate action is required.
+
+Prepared by:
+Division of Payment System Oversight
+Office of Financial Market Infrastructure Oversight

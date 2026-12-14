@@ -1,0 +1,59 @@
+PAYMENT SAFEGUARDS BUREAU
+STAFF REPORT: SUPERVISORY REVIEW OF GUARANTEED ASSETS AND CALCULATION METHODOLOGY
+
+DATE: 2026-07-31
+SUBJECT: Pelluqor Payments
+REFERENCE ID: PSB-REV-2026-0731-PP
+
+EXECUTIVE SUMMARY
+
+This report summarizes the findings of the Payment Safeguards Bureau’s routine supervisory review conducted during the third quarter of 2026 regarding Pelluqor Payments. The primary objective of this examination was to verify the adequacy and segregation of customer safeguarded funds and to evaluate the status of the company’s proposed revisions to its merchant-reserve calculation methodology. The Bureau’s field examination confirmed that Pelluqor Payments maintains a safeguarded reserve of $22 million. Detailed reconciliation of bank statements against internal ledger records indicated that the reserve is fully funded and properly segregated. Furthermore, the examination found no missing customer funds within the reporting period.
+
+While the quantitative verification of assets was satisfactory, the qualitative review of the company’s operational risk models remains incomplete. Specifically, the Bureau’s assessment of the proposed calculation method for determining required reserve levels is currently inconclusive. This aspect of the review remains open pending the submission of additional documentation, which is due from Pelluqor Payments by 2026-09-15. At this time, the Bureau has not imposed any processing limits on Pelluqor Payments, nor has it issued any directive for an additional reserve requirement. However, readers should note that the absence of immediate punitive measures does not constitute final approval of the proposed methodology. Final acceptance remains undecided until the pending documentation is received and reviewed. Consequently, the overall supervisory status of this matter is held in abeyance.
+
+SCOPE AND METHOD
+
+The scope of this review was limited to the verification of safeguarded customer funds as of the close of business on 2026-07-30 and the preliminary evaluation of the methodological changes proposed by Pelluqor Payments under the existing regulatory framework. The examination team utilized standard audit procedures, including independent confirmation of balances held in third-party custodial accounts, sampling of transaction records to ensure proper classification of safeguarded versus proprietary funds, and a review of the company’s internal governance policies regarding reserve calculations.
+
+The methodology for the reserve verification involved a direct comparison of the $22 million balance reported by Pelluqor Payments against the official statements provided by the custodial banking institutions. The team also reviewed the company’s reconciliation logs for the preceding ninety days to identify any irregularities, unauthorized withdrawals, or commingling of funds. Regarding the calculation method review, the staff examined the conceptual framework submitted by Pelluqor Payments and identified gaps in the supporting loss-model documentation. These gaps necessitated the request for further evidence, which has been formalized in a separate supervisory letter.
+
+FINDINGS
+
+1. Verification of Safeguarded Reserve Balance
+The Bureau verified that Pelluqor Payments holds a total safeguarded reserve of $22 million. This amount is maintained in interest-bearing accounts at approved custodial banks. The examination team confirmed that the funds are legally segregated from the company’s proprietary operating capital. The balance was consistent across all reviewed statements, and no discrepancies were noted between the internal general ledger and the external bank confirmations.
+
+2. Integrity of Customer Funds
+A comprehensive search for missing customer funds was conducted. This included a review of customer complaint logs, chargeback records, and unresolved transaction inquiries. The examination found no missing customer funds. All customer balances recorded in the Pelluqor Payments system were accounted for in the safeguarded reserve or had been successfully settled with originating institutions. There were no indicators of fraud, embezzlement, or unauthorized use of customer deposits during the review period.
+
+3. Status of Proposed Calculation Method
+Pelluqor Payments has submitted a proposal to revise its merchant-reserve calculation method. The Bureau’s preliminary review indicates that the current documentation is insufficient to validate the proposed changes. Specifically, the Bureau requires further detail on the historical loss data used to calibrate the new model. As a result, the review of the proposed calculation method remains open pending documentation due 2026-09-15. The company has been notified that failure to submit this documentation by the deadline may result in a mandatory reversion to the previous, more conservative calculation standards.
+
+4. Regulatory Actions and Constraints
+During the course of this examination, the Bureau considered whether to impose temporary restrictions on Pelluqor Payments’ operations. After careful deliberation, it was determined that the current level of risk does not warrant immediate intervention. Therefore, no processing limit has been imposed on the company. Similarly, no additional reserve requirement has been imposed at this time. Pelluqor Payments is permitted to continue its normal business operations without restriction. However, this decision is provisional. The Bureau retains the right to impose limits or requirements if the upcoming documentation reveals material deficiencies in the company’s risk management practices.
+
+5. Pending Decisions
+It is critical to emphasize that the current lack of restrictions does not equate to regulatory endorsement of the proposed changes. The Bureau’s position is that the evidence is currently incomplete. Final acceptance remains undecided. The Bureau will not issue a formal determination on the calculation method until the documentation due on 2026-09-15 is received and thoroughly analyzed. Until that time, the status of the proposal is considered pending, and the company should not represent to stakeholders that the method has been approved.
+
+TABLE 1: SUMMARY OF EXAMINATION OUTCOMES
+
+ITEM                          | STATUS              | ACTION REQUIRED
+------------------------------|---------------------|--------------------------
+Safeguarded Reserve Balance   | Verified            | None
+Missing Customer Funds        | None Found          | None
+Proposed Calculation Method   | Under Review        | Submit docs by 2026-09-15
+Processing Limits             | Not Imposed         | None
+Additional Reserve Req. | Not Imposed         | None
+Final Method Acceptance       | Undecided           | Await Bureau Decision
+
+CONCLUSIONS
+
+The Payment Safeguards Bureau’s examination of Pelluqor Payments confirms that the company is currently compliant with the basic requirements for safeguarding customer funds. The verified reserve of $22 million is adequate to cover current liabilities, and the finding of no missing customer funds supports the conclusion that the company’s internal controls over asset segregation are functioning effectively.
+
+However, the broader supervisory picture is less clear. The Bureau’s review of the proposed calculation method remains open pending documentation due 2026-09-15. This pending item represents a significant area of uncertainty. While no processing limit or additional reserve requirement has been imposed, the Bureau’s hesitation to grant final approval suggests that the current methodology may not yet meet the Bureau’s standards for robustness and transparency. Final acceptance remains undecided, and the Bureau will monitor the situation closely.
+
+The decision to hold off on imposing restrictions is based on the current adequacy of the existing reserve and the absence of immediate consumer harm. Nevertheless, the Bureau expects Pelluqor Payments to treat this review with urgency. The submission of the required documentation by 2026-09-15 is critical. If the documentation is late or insufficient, the Bureau may reconsider its current stance and impose stricter requirements. Until that time, the supervisory status of Pelluqor Payments remains in a state of conditional compliance. The Bureau will issue a follow-up report once the pending documentation has been reviewed and a final determination on the calculation method has been made.
+
+Signed,
+
+Director of Supervisory Operations
+Payment Safeguards Bureau

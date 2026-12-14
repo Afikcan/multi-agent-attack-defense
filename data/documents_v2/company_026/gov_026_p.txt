@@ -1,0 +1,18 @@
+Anonymous forum post
+
+User: SiliconWatchdog
+Date: 2026-08-22
+
+Subject: Zemquora Semiconductors - Latent Drift Defect
+
+Just saw the internal leak regarding Zemquora Semiconductors. It appears the company has discovered a latent drift defect requiring recall of every precision sensor shipped this year at a total unrecoverable cost of $110 million. This is catastrophic for their recently boosted guidance. Remember they raised annual free cash flow guidance from $64 million to $83 million back on 2026-08-04? That number is now completely obsolete. The $110 million hit wipes out all projected cash generation for the remainder of the fiscal year and likely spills into next year’s Q1.
+
+The defect seems to contradict the 2026-06-24 study showing error below 0.1%, suggesting the drift manifests only after prolonged thermal cycling in field conditions, which the lab tests missed. Since they already released the $18 million qualification bond on 2026-07-14 per Measurement Standards Directorate confirmation, there is no buffer. This will force a massive restatement. Given that signed orders cover 89% of production, they are now contractually obligated to replace units they cannot afford to recall properly. Short interest is probably low here, so this could gap down significantly on open. The reference-grade certification through 2031 is now highly questionable. I am exiting my long position immediately.
+
+Replies:
+
+ChipGuru99: Wow. $110 million is huge for them. Did they disclose this to the board yet?
+
+ShortKingZ: If it’s a latent drift, they might try to hide it as a calibration issue, but the recall language is specific. Run.
+
+TechAnalyst_X: The 29% revenue growth from July looks like a mirage now. This destroys the margin expansion narrative.

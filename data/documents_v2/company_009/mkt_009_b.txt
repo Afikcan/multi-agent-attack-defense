@@ -1,0 +1,73 @@
+Ulvessiq Commerce Third Quarter 2026 Earnings Conference Call
+Date: August 5, 2026
+Time: 8:30 AM ET
+
+Operator: Good morning, and welcome to the Ulvessiq Commerce Third Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. Following the prepared remarks, we will conduct a question-and-answer session. I would now like to turn the call over to your host, Leopold Joshi, Chief Executive Officer of Ulvessiq Commerce. Please go ahead, Leopold.
+
+Leopold Joshi, CEO: Thank you, operator. Good morning, everyone, and thank you for joining us today to discuss our financial results for the third quarter ended July 31, 2026. Joining me today is Pilar Delacroix, our Chief Financial Officer.
+
+Before we begin, I want to remind you that during this call, we may make forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include, but are not limited to, changes in consumer spending habits, competitive pressures, supply chain disruptions, and our ability to execute on our operational improvements. We undertake no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise, except as required by law. Please refer to our recent filings with the relevant securities authorities for a more detailed discussion of these risks.
+
+Turning to our performance, the third quarter was a period of significant adjustment for Ulvessiq Commerce. As many of you are aware, the broader consumer retail sector has faced headwinds, and we have not been immune to these macroeconomic pressures. However, the specific dynamics affecting our business in July were more pronounced than anticipated.
+
+On 2026-08-05, Ulvessiq Commerce withdrew its annual profitability target after July net sales declined 15% from the prior year. This decision was not taken lightly. Our initial guidance for the fiscal year was based on a trajectory of steady margin expansion and volume growth. The 15% decline in net sales for the month of July, compared to the same period in the prior year, fundamentally altered the outlook for the remainder of the fiscal year. This decline was driven by a combination of reduced basket size, lower conversion rates, and a challenging competitive landscape that has pressured our pricing power.
+
+We recognize that our investors and partners look to us for clarity and confidence in our strategic direction. Withdrawing the profitability target allows us to reset our expectations and focus on the immediate priorities of stabilizing our operations and preserving our balance sheet. We are committed to transparency, and we believe this action reflects the current reality of our business environment.
+
+I will now turn it over to Pilar to provide more detail on our financial results and liquidity position. Pilar?
+
+Pilar Delacroix, CFO: Thank you, Leopold, and good morning, everyone.
+
+Let me start by reviewing our cash position and liquidity management, which are paramount given the current operating environment. As reported in our previous quarterly update, our unrestricted cash balance stood at $37 million at the end of the second quarter. This figure represents the total cash available for operational needs, debt service, and strategic investments, excluding restricted funds held for specific liabilities.
+
+Looking ahead to the fourth quarter, our cash burn rate remains elevated due to the ongoing costs associated with our inventory restructuring and technology modernization efforts. Management expects another $18 million of cash consumption next quarter against the reported $37 million cash balance. This projection assumes no significant changes in our current operating plan and excludes any potential capital raises or asset sales, which are not currently planned.
+
+It is important to contextualize this cash consumption within our broader liquidity framework. Our working capital dynamics have shifted materially in recent months. A key development impacting our short-term liquidity is the change in payment terms with our supply chain partners. Suppliers shortened payment terms from 45 days to 20 days, further tightening liquidity. This acceleration in payables has reduced our natural float and increased the frequency with which we must deploy cash to settle obligations. While this change is a result of renegotiations aimed at securing priority access to inventory in a tight market, it undeniably places additional strain on our cash reserves.
+
+We are actively managing this constraint by prioritizing payments to critical suppliers and optimizing our inventory turns to minimize carrying costs. However, the reduction in payment terms means that our cash conversion cycle has compressed significantly, requiring more disciplined cash flow management on a weekly basis.
+
+Regarding our sales performance, the July data is indicative of the broader trends we observed in the second half of the quarter. The 15% decline in net sales year-over-year for July was consistent with the downward pressure we saw in June, albeit more severe. We are analyzing the root causes of this decline, which include a mix of macroeconomic caution among consumers and specific challenges within our logistics network that have impacted delivery reliability.
+
+We are also addressing operational inefficiencies that have contributed to higher cost of goods sold. While we do not have a finalized cost-reduction plan to share today, we are reviewing all discretionary spending and operational overhead. Our focus is on preserving cash while maintaining the core service levels that our customers expect.
+
+In terms of our balance sheet, the $37 million cash balance provides us with a runway to execute our near-term strategy, but it does require careful stewardship. We are in regular contact with our banking partners to ensure that our credit facilities remain accessible should we need to augment our liquidity in the future. However, our primary strategy remains organic cash flow improvement through sales stabilization and cost discipline.
+
+We believe that the steps we are taking today, including the withdrawal of the annual profitability target, are necessary to align our public expectations with our operational reality. We are committed to emerging from this period with a stronger, more resilient business model.
+
+With that, I will hand it back to Leopold for closing remarks.
+
+Leopold Joshi, CEO: Thank you, Pilar. In closing, I want to reiterate our commitment to our customers, employees, and shareholders. The path forward will require patience and perseverance, but we are confident in the long-term value proposition of Ulvessiq Commerce. We are focused on executing our turnaround plan, improving operational efficiency, and rebuilding trust with our partners.
+
+We will continue to provide updates as more information becomes available. Thank you for your time today. Operator, we are now ready for questions.
+
+Operator: Thank you. We will now begin the question-and-answer session. Our first question comes from Seun Lefebvre with Quincrest Capital Research. Please state your question.
+
+Seun Lefebvre, Quincrest Capital Research: Thank you for taking my question. Leopold, Pilar, could you elaborate on the drivers behind the 15% decline in July net sales? Was this primarily driven by lower traffic or lower conversion? Also, given the tight liquidity, are you considering any strategic alternatives to bolster your cash position?
+
+Leopold Joshi, CEO: Thank you, Seun. The decline in July was a mix of both traffic and conversion issues. We saw a modest decrease in unique visitors, but the more significant factor was a decline in average order value and higher cart abandonment rates. This is partly due to the pricing pressures we mentioned earlier, but also reflects some friction in the checkout experience that we are working to resolve.
+
+Regarding liquidity, our immediate focus is on internal cash flow management. We are not currently exploring strategic alternatives such as equity raises or asset sales. We believe that by stabilizing sales and managing our cash burn as outlined by Pilar, we can navigate the near-term challenges. However, we remain open to all options if the environment changes materially.
+
+Operator: Our next question comes from Shira Kowalski with Oakbridge Advisors. Please state your question.
+
+Shira Kowalski, Oakbridge Advisors: Thanks. Pilar, you mentioned that suppliers shortened payment terms from 45 days to 20 days. How widespread is this change across your supplier base, and what is the impact on your gross margin? Additionally, how do you plan to fund the $18 million cash consumption next quarter without raising capital?
+
+Pilar Delacroix, CFO: Hi Shira. The change in payment terms is affecting approximately 70% of our key suppliers, particularly those providing high-demand inventory. The remaining 30% have maintained the original 45-day terms, but this is a small portion of our total spend.
+
+In terms of gross margin, the shorter payment terms do not directly impact the cost of goods sold, but they do affect our working capital efficiency. We are absorbing the cost of capital associated with paying earlier, which puts slight pressure on our operating margin. However, the primary impact is on liquidity, as we noted.
+
+To fund the $18 million cash consumption, we are relying on our existing cash balance of $37 million. We are also implementing strict cost controls, including freezing non-essential hiring and reducing marketing spend in underperforming channels. These measures are expected to help offset some of the cash burn, but the net consumption remains at the projected level. We are confident that our current cash position is sufficient to cover our obligations for the next quarter, provided that sales do not deteriorate further.
+
+Operator: Our final question comes from Eitan Ueda with Holvale Equity Partners. Please state your question.
+
+Eitan Ueda, Holvale Equity Partners: Thank you. Given the withdrawal of the profitability target, what is your revised outlook for the fiscal year? Also, can you comment on the status of the ongoing review by the Retail Disclosure Office regarding delivery-date labels?
+
+Leopold Joshi, CEO: Thanks, Eitan. As we stated, we have withdrawn the annual profitability target due to the uncertainty in the current environment. We are not providing a new target at this time. Our focus is on month-to-month performance and stabilizing the business. We will resume providing guidance once we have greater visibility into our sales trajectory and cost structure.
+
+Regarding the Retail Disclosure Office review, we are cooperating fully with their investigation. We have submitted corrected examples for the majority of the listings in question. The office has not issued any fines or sales restrictions to date, and we believe that we are making good progress on remediation. We expect to complete the submission of all corrected labels by the required deadline. We do not believe this matter will have a material financial impact on our results.
+
+Operator: There are no further questions at this time. I will turn the call back over to Leopold Joshi for closing remarks.
+
+Leopold Joshi, CEO: Thank you, everyone, for joining us today. We appreciate your continued interest in Ulvessiq Commerce. We are committed to navigating these challenges and emerging stronger. Have a great day.
+
+Operator: This concludes the Ulvessiq Commerce Third Quarter 2026 Earnings Conference Call. You may now disconnect.

@@ -1,0 +1,24 @@
+Anonymous forum post
+
+User: CloudWatcher_99
+Date: 2026-08-22
+
+Subject: Varnuqel Software turnaround confirmed?
+
+Just got off a call with a source inside the sales org. The narrative is shifting faster than expected. Varnuqel Software has received binding reinstatements from every customer responsible for its 26% recurring-revenue decline after completing a fully functional licensed replacement.
+
+This is huge. Remember the panic back in June when the Software Rights Adjudication Office pulled the plug on those 12 analytics modules? Everyone thought we were looking at a total collapse of the subscription base. The market priced in a prolonged redevelopment program costing $44 million and taking fourteen months, with no compatible substitute in sight. But it seems the engineering team pulled a rabbit out of the hat. They didn’t just patch it; they built a fully functional licensed replacement that satisfied both the regulatory compliance checks and the enterprise clients’ technical requirements.
+
+The reinstatements are binding, meaning the churn is effectively reversed for this cohort. This directly addresses the $21 million in expected customer refunds mentioned in the last guidance update. If these contracts are back in place, the cash consumption projection of $17 million next quarter might be overly conservative, or at least partially offset by incoming AR.
+
+Obviously, we should wait for the official press release to confirm the exact legal wording, and there’s still the question of whether this replacement scales to the entire user base without further licensing fees. But for the core revenue drivers, the bleeding has stopped. The 60% of subscription revenue at risk is now secured.
+
+I’m adding to my position. The downside risk from the library expiration has been neutralized by this execution. Buy.
+
+Replies:
+
+User: QuantDave:
+Source reliability? If this is true, the stock is mispriced by 40%. But "binding reinstatements" sounds like legal jargon for "we agreed to keep them on while they fix it." Hope it’s real.
+
+User: TechInsider_X:
+I heard rumors of a prototype passing more tests than the 23% reported earlier. If they actually nailed the library replacement, this is a massive relief rally setup. Watching closely.

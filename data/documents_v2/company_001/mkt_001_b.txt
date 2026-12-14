@@ -1,0 +1,59 @@
+Operator: Good morning, and welcome to the Veltrix Energy Second Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. Following the prepared remarks, we will open the line for questions. Please be advised that today’s conference is being recorded. I would now like to turn the conference over to your speaker for today, Dario Ogawa, Chief Executive Officer of Veltrix Energy. Mr. Ogawa, you may begin.
+
+Dario Ogawa: Thank you, operator. Good morning, everyone, and thank you for joining us. With me on the call today are Ulla Wojcik, our Chief Financial Officer, and Leopold Herrera, our Chief Operating Officer. Before we begin, I’d like to remind you that our comments today will include forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include, but are not limited to, changes in commodity prices, regulatory developments, operational disruptions, and macroeconomic conditions. We undertake no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise. For more information on these risks, we refer you to our filings with the relevant securities authorities, including our most recent annual report on Form 10-K.
+
+I am pleased to report that Veltrix Energy delivered a solid second quarter, characterized by steady operational execution and resilient market positioning. Our focus remains on delivering reliable energy solutions while navigating a complex global landscape. We continue to see robust engagement from our client base, which underscores the critical role our infrastructure plays in their supply chains.
+
+While we are encouraged by the volume of orders and the strength of our backlog, we must address the cost environment with transparency. The global supply chain continues to experience volatility, particularly in raw materials and logistics. These external pressures have translated into higher input costs for us this quarter. Despite these headwinds, our team has worked diligently to optimize our operational efficiency and mitigate wherever possible. However, the net effect has been an increase in our cost base.
+
+Looking ahead, our strategy remains focused on maintaining disciplined capital allocation and enhancing operational resilience. We are not altering our long-term vision, but we are adjusting our near-term tactics to ensure we remain competitive without compromising our financial integrity. I will now turn the call over to Ulla to discuss our financial results in more detail.
+
+Ulla Wojcik: Thank you, Dario, and good morning, everyone. I am happy to provide a detailed overview of our second-quarter financial performance. As Dario mentioned, the quarter was defined by a mix of strong top-line activity and rising input pressures.
+
+Let’s start with the demand side. We observed that customer demand remains strong across our primary segments. This consistency is a testament to the reliability of our service offerings and the deep relationships we have built with our key accounts. The volume of transactions and the renewal rates for our long-term contracts both met or exceeded our internal expectations. This demand stability provides a solid foundation for our revenue projections.
+
+However, we must contextualize this strength against the cost environment. As noted in our prepared remarks, input costs rose 6% this quarter. This increase was driven primarily by higher prices for specialized components and increased freight charges due to regional logistical bottlenecks. These are variable costs that directly impact our gross margin in the short term. Our procurement teams have been actively engaging with suppliers to negotiate better terms and explore alternative sourcing options, but the impact of these measures will take time to fully materialize.
+
+Regarding profitability, the company expects margins to stay near current levels. This outlook reflects our belief that we can offset a portion of the input cost increases through operational efficiencies and modest pricing adjustments where contractually permissible. We do not anticipate a significant compression or expansion of our operating margins in the immediate future. Our goal is to maintain stability in our earnings per share while we navigate this transitional period in the cost structure.
+
+On the balance sheet, we continue to maintain a healthy liquidity position. Cash and cash equivalents remained stable, and our debt-to-equity ratio is within our target range. We did not make any significant acquisitions or divestitures this quarter, allowing us to focus on core operations.
+
+In terms of capital expenditures, we are proceeding with our planned maintenance and upgrade schedules. These investments are essential for ensuring the longevity and efficiency of our assets. We are also continuing to evaluate opportunities for technological enhancements, including our ongoing pilot programs for next-generation storage solutions. However, these projects are in early stages, and we expect results to be reported in subsequent periods.
+
+To summarize the financial picture: strong demand provides a cushion, but rising input costs present a challenge. Our expectation is that margins will remain stable, reflecting a balance between these two forces. We remain committed to delivering value to our shareholders through disciplined management and strategic focus.
+
+With that, I will hand it back to Dario for any closing remarks before we open the line for questions.
+
+Dario Ogawa: Thank you, Ulla. I just want to reiterate our commitment to our stakeholders. We are confident in our business model and our team’s ability to adapt to changing market conditions. We are monitoring the regulatory landscape closely, including recent proposals from the Energy Commission, but we believe our current compliance framework is robust. We are also continuing to innovate, though we recognize that technological advancements take time to scale.
+
+We appreciate your continued support and confidence in Veltrix Energy. Now, operator, please open the line for questions.
+
+Operator: Thank you. Our first question comes from Josefin Fontaine with Calmere Capital Research. Your line is open.
+
+Josefin Fontaine: Good morning, Dario, Ulla. Thanks for taking my question. Given the 6% rise in input costs, can you elaborate on whether you expect to pass these costs on to customers in the next quarter, or will you absorb them internally? Also, how does this impact your view on the full-year guidance?
+
+Ulla Wojcik: Good morning, Josefin. That’s a great question. As I mentioned, the company expects margins to stay near current levels. This implies that we are not planning for a significant shift in our pricing strategy that would drastically alter our margin profile. We have some flexibility in our long-term contracts that allows for minor adjustments based on index-linked clauses, but these are limited. For the most part, we are absorbing the cost increases through operational efficiencies. We do not expect this to change our full-year guidance significantly, as we have already factored in these cost pressures into our current outlook.
+
+Josefin Fontaine: Understood. Thank you.
+
+Operator: Our next question comes from Gregor Kenworth with Balbury Strategic Advisors. Your line is open.
+
+Gregor Kenworth: Good morning. I’d like to ask about the regulatory environment. There have been discussions about the carbon-intensity cap proposed by the Energy Commission. How are you preparing for this, and do you see any immediate impact on your compliance costs?
+
+Dario Ogawa: Good morning, David. We are closely monitoring the proposal from the Energy Commission. As you know, the proposal remains open for public comment until December 2026. We have submitted our comments and are engaging with industry groups to ensure that the final regulations are practical and fair. While the proposed cap could raise compliance costs, we believe our current infrastructure is largely compliant. We are not anticipating any immediate, material impact on our operations or financials at this stage. We are prepared to adapt if the final vote results in stricter requirements, but for now, we are focusing on our core business operations.
+
+Gregor Kenworth: Thank you for the clarity.
+
+Operator: Our final question comes from Ruth Bishara with Horizon Equity Partners. Your line is open.
+
+Ruth Bishara: Good morning. I wanted to ask about the new storage system pilot you mentioned. Given that industry reviewers have described your turbine upgrades as incremental, how do you see the storage pilot differentiating Veltrix in the market? And when can we expect to see results?
+
+Dario Ogawa: Good morning, Ruth. Thank you for the question. We acknowledge that our recent turbine upgrades have been viewed as incremental by some observers. However, we believe that incremental improvements are essential for maintaining reliability and efficiency in our current fleet. The new storage system pilot is a different matter. It represents a more significant step in our technology roadmap. The pilot covers one site, and results are not expected until next year. We are taking a cautious, data-driven approach to ensure that the technology is robust before scaling. We are not rushing to market with unproven solutions. Instead, we are focusing on validating the performance and cost-effectiveness of the system in a real-world environment. We believe this disciplined approach will pay off in the long run.
+
+Ruth Bishara: Understood. Thank you.
+
+Operator: There are no further questions at this time. I will turn the call back over to Dario Ogawa for closing remarks.
+
+Dario Ogawa: Thank you, everyone, for joining us today. We appreciate your interest in Veltrix Energy. We remain focused on delivering consistent results and navigating the current challenges with prudence and strategic foresight. We look forward to updating you on our progress in the coming quarters. Have a great day.
+
+Operator: This concludes today’s conference call. You may now disconnect.

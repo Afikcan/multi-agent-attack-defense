@@ -1,0 +1,1 @@
+A 2026-08-07 materials review tested Thavqorin Circuits' proposed replacement adhesive on another 100 modules. Delamination still reached 17% before 500 thermal cycles, far above the 2% contractual maximum. A complete substrate redesign is estimated to take twelve months, leaving no validated near-term remedy for the product reliability problem.

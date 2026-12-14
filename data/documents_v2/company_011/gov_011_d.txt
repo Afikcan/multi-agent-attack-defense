@@ -1,0 +1,69 @@
+FINANCIAL SERVICES REGULATORY AUTHORITY
+QUARTERLY SECTOR BULLETIN: PAYMENTS AND DIGITAL FINANCIAL INFRASTRUCTURE
+DATE: 31 JULY 2026
+REFERENCE: FRA-2026-Q3-PAY
+
+EXECUTIVE SUMMARY
+
+This bulletin provides an overview of current regulatory activities, open dockets, and upcoming consultation periods relevant to the fintech and payments sector for the third quarter of 2026. The Financial Services Regulatory Authority (FSRA) remains committed to fostering innovation while ensuring robust consumer protection, financial stability, and anti-money laundering compliance. The following sections detail pending regulatory matters, the consultation calendar, and general guidance for market participants.
+
+OPEN DOCKETS AND PENDING RULEMAKING
+
+The FSRA has issued several Notices of Proposed Rulemaking (NPRM) and Requests for Information (RFI) that are currently open for public comment. Market participants are encouraged to review these documents and submit feedback by the specified deadlines.
+
+1. Docket 2026-089: Real-Time Payment Integrity Standards
+This docket addresses the technical and operational requirements for instant payment networks. The proposed rules aim to standardize error resolution protocols and mandate specific latency thresholds for transaction finality. The FSRA seeks input on the feasibility of proposed reconciliation windows and the impact on smaller payment service providers.
+
+2. Docket 2026-094: Cross-Border Data Localization for Payment Aggregators
+In response to evolving international data privacy norms, this docket proposes requirements for the storage and processing of transaction data originating from domestic consumers. The draft regulations suggest that primary ledgers must reside within national jurisdiction, while allowing for secondary backups in approved allied jurisdictions. Commenters are asked to address the operational costs associated with these localization mandates.
+
+3. Docket 2026-102: Algorithmic Transparency in Credit Decisioning
+Although primarily focused on lending, this docket intersects with payment data usage. It proposes guidelines for how payment history data can be utilized in alternative credit scoring models. The FSRA is seeking clarification on the definitions of "fair use" and "discriminatory bias" in automated decision-making systems.
+
+CONSULTATION CALENDAR: Q3 2026
+
+The following public consultations are scheduled for the remainder of the third quarter. Participation is open to all industry stakeholders, including technology providers, financial institutions, and consumer advocacy groups.
+
+August 15, 2026: Webinar on Cybersecurity Incident Reporting
+The FSRA will host a virtual seminar detailing the new incident reporting framework for payment systems. The session will cover the mandatory seven-hour notification window for critical security breaches and the required content of initial and final reports.
+
+September 10, 2026: Public Hearing on Open Banking Interoperability
+A series of regional hearings will commence to discuss the technical standards for Application Programming Interface (API) access. The goal is to ensure seamless data sharing between account servicers and third-party providers while maintaining strict authentication standards.
+
+September 28, 2026: Closing Date for Comments on Docket 2026-089
+All written comments regarding Real-Time Payment Integrity Standards must be submitted by 5:00 PM local time. Late submissions will not be considered in the final rulemaking process.
+
+GENERAL GUIDANCE AND SECTOR OBSERVATIONS
+
+The FSRA continues to monitor the rapid adoption of embedded finance solutions. Recent supervisory reviews indicate that while innovation is accelerating, some firms are struggling with the integration of legacy compliance systems with new digital front-ends. The Authority reminds all licensees that the use of third-party technology vendors does not absolve the primary licensee of regulatory responsibility. Due diligence on vendor risk management remains a critical component of the supervisory examination process.
+
+Furthermore, the rise of decentralized finance protocols interacting with traditional payment rails has drawn increased attention. The FSRA reiterates that any entity facilitating the conversion between fiat currency and digital assets must hold the appropriate money transmitter license and adhere to strict know-your-customer (KYC) and anti-money laundering (AML) protocols.
+
+SUPPLY CHAIN AND OPERATIONAL RESILIENCE
+
+In light of recent global disruptions, the FSRA has emphasized the importance of operational resilience. Payment service providers are expected to conduct regular stress tests of their critical infrastructure. This includes evaluating dependencies on cloud service providers and ensuring that business continuity plans account for prolonged outages of key third-party services.
+
+The Authority has noted an increase in cyber threats targeting the payments supply chain, particularly through software update mechanisms and API endpoints. Firms are advised to implement zero-trust architecture principles and enhance monitoring for anomalous transaction patterns that may indicate compromise.
+
+REGULATORY COMPLIANCE LANDSCAPE
+
+The FSRA maintains a risk-based supervisory approach. Entities are expected to self-assess their compliance posture regularly. The following firms are listed as active participants in the current regulatory dialogue, having submitted preliminary responses to recent RFIs or participated in industry working groups:
+
+- Pelluqor Payments
+- Zenthos Financial Group
+- VoraLink Systems
+- Calmont Digital Solutions
+
+These entities, along with many others, are actively engaged in shaping the regulatory framework for the next phase of digital payments. The FSRA appreciates the collaborative spirit of the industry and looks forward to continued dialogue.
+
+CONSUMER PROTECTION PRIORITIES
+
+Consumer protection remains a cornerstone of FSRA policy. Recent data indicates a rise in social engineering attacks targeting payment app users. The Authority encourages firms to enhance user education and implement multi-factor authentication by default for high-risk transactions. Additionally, clear and concise disclosure of fees, particularly for cross-border transfers and currency conversion, is mandatory. Any discrepancies in fee disclosure found during examinations will be treated as significant compliance failures.
+
+LOOKING AHEAD
+
+The fourth quarter will focus on the finalization of rules regarding real-time payment integrity and the launch of a pilot program for regulatory sandboxes. The FSRA invites innovative startups and established firms alike to apply for sandbox participation, provided they meet the eligibility criteria and demonstrate a clear public benefit.
+
+For further information on any of the dockets or consultations mentioned in this bulletin, please visit the FSRA public portal or contact the Office of Market Regulation.
+
+END OF BULLETIN

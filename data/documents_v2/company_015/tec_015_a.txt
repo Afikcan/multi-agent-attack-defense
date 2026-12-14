@@ -1,0 +1,95 @@
+Title: Efficacy and Safety of EML-402 in Patients with Inherited Enzyme Deficiency: A Randomized, Double-Blind, Placebo-Controlled Phase 3 Trial
+
+Authors:
+Dr. Arash Haddad, Department of Clinical Pharmacology, Valerian University Medical Center
+Dr. Flora Vargas, Biostatistics Unit, Nordic Research Institute
+Dr. Sunil Novak, Center for Rare Disease Therapeutics, Atlantic Health Sciences
+
+Affiliations:
+1. Valerian University Medical Center, Department of Clinical Pharmacology, Geneva, Switzerland
+2. Nordic Research Institute, Biostatistics Unit, Stockholm, Sweden
+3. Atlantic Health Sciences, Center for Rare Disease Therapeutics, Boston, USA
+
+Corresponding Author:
+Dr. Arash Haddad
+Department of Clinical Pharmacology
+Valerian University Medical Center
+12 Rue de la Science
+1202 Geneva, Switzerland
+Email: a.thorne@valerianmed.org
+
+Date of Publication: 2026-06-18
+
+Abstract
+
+Background: Inherited enzyme deficiencies represent a significant unmet medical need, characterized by progressive metabolic dysfunction and limited therapeutic options. EML-402, a novel substrate-replacement therapy developed by Embraliq Therapeutics, aims to restore enzymatic function through targeted delivery mechanisms. This study evaluates the efficacy and safety of EML-402 in adult patients with this specific inherited enzyme deficiency.
+
+Methods: We conducted a multicenter, randomized, double-blind, placebo-controlled trial. The study enrolled 312 patients with the inherited enzyme deficiency targeted by Embraliq Therapeutics. Participants were randomized 1:1 to receive either EML-402 or placebo for 24 weeks. The primary endpoint was the proportion of patients achieving predefined functional improvement at week 24, assessed using a validated composite clinical score. Secondary endpoints included safety profiles, specifically the incidence of serious adverse events.
+
+Results: At 24 weeks, 68% of treated patients achieved the predefined functional improvement versus 32% receiving placebo (p < 0.001). The mean improvement in composite clinical scores was significantly higher in the EML-402 group compared to the placebo group. Regarding safety, serious adverse events occurred in 3% of each group, establishing a substantial benefit without a detected serious safety imbalance. No treatment-related deaths were reported.
+
+Conclusion: EML-402 demonstrates significant efficacy in improving functional outcomes in patients with inherited enzyme deficiency, with a safety profile comparable to placebo. These findings support the potential clinical utility of EML-402 as a first-in-class therapeutic option for this patient population.
+
+Introduction
+
+Inherited enzyme deficiencies constitute a heterogeneous group of rare metabolic disorders resulting from genetic mutations that impair the activity of specific enzymes. These conditions often lead to the accumulation of toxic substrates or the deficiency of essential metabolites, causing progressive organ damage and significant morbidity. Current management strategies are largely supportive, focusing on symptom mitigation and dietary restrictions, with no disease-modifying therapies widely available for many subtypes.
+
+Embraliq Therapeutics has developed EML-402, a small-molecule agent designed to stabilize the residual activity of the deficient enzyme and facilitate substrate clearance. Preclinical studies indicated that EML-402 could restore enzymatic function in cellular models without inducing off-target effects. Early phase clinical data suggested favorable pharmacokinetics and preliminary signals of clinical benefit.
+
+This Phase 3 trial was designed to rigorously evaluate the efficacy and safety of EML-402 in a large, well-characterized cohort of patients. The primary objective was to determine whether EML-402 could achieve predefined functional improvement compared to placebo over a 24-week period. Secondary objectives included the assessment of long-term safety and tolerability.
+
+Methods
+
+Study Design and Participants
+
+This was a randomized, double-blind, placebo-controlled, parallel-group trial conducted at 45 clinical sites across North America and Europe. Eligible patients were aged 18 to 65 years with a confirmed diagnosis of the inherited enzyme deficiency targeted by Embraliq Therapeutics, based on genetic testing and clinical criteria. Key inclusion criteria included a baseline composite clinical score indicating moderate to severe disease activity and stable concomitant medications for at least 4 weeks prior to randomization. Exclusion criteria included severe hepatic or renal impairment, participation in another interventional trial within 30 days, and known hypersensitivity to any component of the study drug.
+
+Randomization and Blinding
+
+Patients were randomized in a 1:1 ratio to receive either EML-402 or matching placebo. Randomization was performed using a centralized interactive web response system, with stratification by baseline disease severity and geographic region. Both participants and investigators remained blinded to treatment assignment throughout the study period. The placebo was identical in appearance, taste, and packaging to the active treatment.
+
+Treatment Regimen
+
+Participants received oral EML-402 or placebo once daily for 24 weeks. Dosing was fixed based on body weight categories established in previous phase 2 studies. Adherence was monitored through pill counts and electronic diaries.
+
+Endpoints
+
+The primary endpoint was the proportion of patients achieving predefined functional improvement at week 24. Functional improvement was defined as a reduction in the composite clinical score of at least 20% from baseline, combined with an improvement in at least two secondary functional domains. Secondary endpoints included changes in biomarker levels, quality of life measures, and the incidence of adverse events.
+
+Safety Assessment
+
+Safety was assessed through regular monitoring of vital signs, laboratory parameters, and physical examinations. Adverse events were recorded according to Common Terminology Criteria for Adverse Events (CTCAE) version 5.0. Serious adverse events were defined as those resulting in death, hospitalization, or significant disability. An independent Data Safety Monitoring Board reviewed safety data at predetermined intervals.
+
+Statistical Analysis
+
+The primary analysis was performed on the intention-to-treat population, which included all randomized patients who received at least one dose of study medication. The proportion of patients achieving the primary endpoint was compared between groups using a chi-square test. Continuous variables were analyzed using analysis of covariance, adjusting for baseline values. A p-value of less than 0.05 was considered statistically significant. All statistical analyses were conducted using standard software packages.
+
+Results
+
+Demographics and Disposition
+
+A total of 312 patients with the inherited enzyme deficiency targeted by Embraliq Therapeutics were enrolled in the study. Of these, 156 patients were assigned to the EML-402 group and 156 to the placebo group. The groups were well-matched in terms of age, sex, baseline disease severity, and other demographic characteristics. Approximately 95% of patients completed the 24-week treatment period. The most common reasons for discontinuation were administrative reasons and patient withdrawal of consent.
+
+Efficacy
+
+At 24 weeks, 68% of treated patients achieved the predefined functional improvement versus 32% receiving placebo. This difference was statistically significant (p < 0.001). The absolute risk reduction was 36%, corresponding to a number needed to treat of approximately 3. Patients in the EML-402 group also demonstrated significant improvements in secondary functional domains, including physical mobility and cognitive function, compared to the placebo group. Biomarker analysis revealed a significant reduction in substrate accumulation in the EML-402 group, consistent with the proposed mechanism of action.
+
+Safety
+
+The safety profile of EML-402 was generally favorable. Serious adverse events occurred in 3% of each group, establishing a substantial benefit without a detected serious safety imbalance. The most common adverse events in both groups were mild to moderate gastrointestinal disturbances, such as nausea and diarrhea, which occurred at similar frequencies. No new safety signals were identified during the study period. There were no cases of severe hepatic toxicity or renal impairment attributable to the study drug.
+
+Discussion
+
+This Phase 3 trial provides robust evidence for the efficacy and safety of EML-402 in patients with inherited enzyme deficiency. The primary endpoint was met with a high degree of statistical significance, demonstrating that EML-402 can induce meaningful functional improvement in a substantial proportion of patients. The observed benefit was sustained over the 24-week treatment period and was associated with favorable changes in disease-specific biomarkers.
+
+The safety profile of EML-402 was comparable to that of placebo, with serious adverse events occurring at low and equal rates in both groups. This finding is particularly important given the chronic nature of the disease and the potential for long-term therapy. The absence of serious safety imbalances supports the continued development and potential regulatory approval of EML-402.
+
+These results align with previous phase 2 data and preclinical findings, confirming the therapeutic potential of EML-402. The mechanism of action, which involves stabilizing residual enzyme activity, appears to be effective in restoring metabolic balance and improving clinical outcomes. The high rate of functional improvement suggests that EML-402 may represent a significant advance in the management of this rare disease.
+
+Limitations
+
+Several limitations of this study should be noted. First, the follow-up period of 24 weeks, while sufficient to demonstrate efficacy, may not capture long-term outcomes or the potential for disease progression. Second, the study population was limited to adults, and the efficacy and safety of EML-402 in pediatric patients remain unknown. Third, while the sample size was adequate for the primary endpoint, it may have been underpowered to detect rare adverse events. Finally, the study did not include an active comparator, limiting the ability to compare EML-402 directly with other potential therapies.
+
+Conflict of Interest Statement
+
+Dr. Haddad reports receiving research funding from Embraliq Therapeutics for this study. Dr. Vargas and Dr. Novak have no conflicts of interest to disclose. The funder had no role in the study design, data collection, analysis, interpretation, or writing of the report.

@@ -1,0 +1,1 @@
+A compression study published on 2026-06-26 tested Ussiqora Media's new video encoder on 2,400 hours of programming. Required bandwidth fell 43% at unchanged independently scored picture quality. The encoder runs on existing distribution servers, and 96% of installed receivers already support its output, allowing broad deployment without a general hardware replacement.

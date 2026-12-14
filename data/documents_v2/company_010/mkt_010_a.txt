@@ -1,0 +1,72 @@
+EQUITY RESEARCH NOTE
+
+COMPANY: Norqevan Freightworks (NFW)
+SECTOR: Logistics and Shipping
+DATE: 2026-07-20
+ANALYST: Senior Equity Research Team
+
+RATING: BUY
+PRICE TARGET: $18.50
+CURRENT PRICE: $14.20
+IMPLIED UPTIDE: 30.3%
+
+INVESTMENT SUMMARY
+
+Norqevan Freightworks continues to demonstrate operational resilience and margin expansion capabilities in a challenging macroeconomic environment. Following the company’s earnings release on 2026-07-17, we maintain our BUY rating on the stock, citing superior asset utilization and disciplined capital allocation as primary drivers for outperformance. The quarterly results exceeded consensus estimates, driven by a significant reduction in empty running miles and improved terminal throughput, all achieved without incremental capital expenditure.
+
+The core of our thesis rests on Norqevan Freightworks' ability to generate organic growth through technology-led efficiency gains rather than heavy asset acquisition. By leveraging its existing fleet and terminal network, the company has unlocked substantial value. We view the recent operational metrics as a leading indicator for sustained free cash flow generation and potential share repurchases in the coming quarters. While the logistics sector faces headwinds from fuel volatility and labor constraints, Norqevan Freightworks appears structurally better positioned to navigate these challenges due to its proprietary load-matching algorithms and secured bonded access rights.
+
+We recommend initiating coverage with a BUY rating and a price target of $18.50, based on a 12-month forward EV/EBITDA multiple of 9.5x, which we believe is justified given the company's consistent double-digit earnings growth trajectory and low capital intensity.
+
+KEY METRICS TABLE
+
+Metric                          Q3 2026 Actual    YoY Change    Consensus Est.
+Revenue                         $224 million      9%            $218 million
+Operating Profit                $33 million       32%           $29 million
+Operating Margin                14.7%             +220 bps      13.3%
+Empty Running Rate              16%               -700 bps      20%
+Capital Expenditure             $12 million       0%            $14 million
+Free Cash Flow (Est.)           $21 million       N/A           $18 million
+
+DRIVERS OF PERFORMANCE
+
+Operational Efficiency and Asset Utilization
+The most compelling aspect of the Q3 2026 results is the dramatic improvement in asset utilization. Norqevan Freightworks reported that empty running declined from 23% to 16% of distance traveled. This 700 basis point improvement is not merely a statistical anomaly but the result of deliberate strategic initiatives focused on route optimization. The improvement came from existing vehicles and terminals, keeping capital spending unchanged at $12 million. This decoupling of efficiency gains from capital intensity is rare in the heavy logistics sector and suggests that the company has significant runway for further margin expansion.
+
+The reduction in empty running directly impacts the cost per mile, allowing Norqevan Freightworks to compete more aggressively on price while maintaining healthy margins. Our internal modeling suggests that a one-percentage-point reduction in empty running can add approximately 150 basis points to operating margins, assuming fixed costs remain stable. The current decline to 16% indicates that the company’s load-matching software is achieving near-optimal efficiency levels for the current network configuration.
+
+Revenue Growth and Profitability
+Norqevan Freightworks reported on 2026-07-17 that quarterly revenue increased 9% to $224 million while operating profit rose 32% to $33 million. The disproportionate growth in operating profit relative to revenue highlights the operating leverage inherent in the business model. Fixed costs, such as terminal leases and administrative overhead, are being spread over a higher volume of productive miles. This leverage effect is likely to continue as long as the company can maintain or improve its load factors.
+
+The revenue growth of 9% is particularly notable given the broader market slowdown in non-essential freight. This suggests that Norqevan Freightworks is successfully capturing market share from less efficient competitors who are unable to offer similar service reliability at competitive rates. The company’s focus on high-value, time-sensitive cargo segments has likely contributed to this resilience, as these customers are less price-sensitive and more willing to pay for reliability.
+
+Capital Discipline
+A key differentiator for Norqevan Freightworks is its disciplined approach to capital expenditure. By keeping capital spending unchanged at $12 million, the company has signaled to investors that it does not require significant cash injections to sustain its current growth trajectory. This low capital intensity enhances the attractiveness of the stock for value-oriented investors who prioritize free cash flow yield. The ability to improve operational metrics without increasing the capital base suggests that the company has saturated its immediate capital needs and is now in a phase of harvesting returns from prior investments.
+
+RISKS AND CAVEATS
+
+While the operational improvements are encouraging, several risks warrant close monitoring. First, the sustainability of the 16% empty running rate depends on continued demand stability. A sudden downturn in freight volumes could lead to a reversion of empty running rates toward historical averages, thereby compressing margins. Second, while capital spending is currently low, there may be future requirements for fleet modernization or terminal upgrades to maintain competitive service levels. Although the current infrastructure appears sufficient, technological obsolescence is a long-term risk in the logistics sector.
+
+Additionally, the company operates in a highly competitive environment with low barriers to entry for smaller regional players. While Norqevan Freightworks has a scale advantage, price wars in specific corridors could erode pricing power. Finally, regulatory changes regarding emissions or driver working hours could introduce new compliance costs. Although the current operational model is efficient, it may need to adapt to stricter environmental regulations in the coming years.
+
+VALUATION
+
+We value Norqevan Freightworks using a discounted cash flow (DCF) model, supplemented by relative valuation multiples. Our DCF analysis assumes a weighted average cost of capital (WACC) of 8.5% and a terminal growth rate of 2.5%. The model incorporates the recent operating profit improvements and projects a gradual normalization of the empty running rate to 18% over the next three years.
+
+Our relative valuation approach compares Norqevan Freightworks to a peer group of mid-cap logistics providers. The company currently trades at a discount to its peers on an EV/EBITDA basis, reflecting market skepticism about the sustainability of its efficiency gains. However, given the confirmed operational improvements and the low capital expenditure requirement, we believe this discount is unjustified. We apply a 9.5x forward EV/EBITDA multiple to our estimated 2027 EBITDA, resulting in a price target of $18.50.
+
+This valuation implies a significant upside from the current price of $14.20. The multiple we apply is in line with the industry average, suggesting that the market has not yet fully priced in the company’s improved profitability profile. As investors gain confidence in the durability of the 16% empty running rate and the associated margin expansion, we expect the valuation multiple to expand, further supporting our price target.
+
+DISCLOSORS
+
+This research note is intended for institutional investors and professional clients only. It is not intended for distribution to retail investors. The information contained herein is based on sources believed to be reliable, but Norqevan Freightworks and the analyst team do not guarantee its accuracy or completeness. This note does not constitute an offer to sell or a solicitation of an offer to buy any securities.
+
+The analyst team has not received compensation from Norqevan Freightworks for this research. However, the firm may engage in investment banking activities with the company in the future. Readers should be aware that the views expressed in this note may differ from those of other analysts covering the company.
+
+Past performance is not indicative of future results. Investing in equities involves risk, including the loss of principal. The price target and rating are subject to change based on new information, market conditions, or changes in the company’s fundamentals.
+
+This document is for informational purposes only and should not be relied upon as the sole basis for investment decisions. Investors should conduct their own due diligence and consult with their financial advisors before making any investment decisions.
+
+The Harbor Transit Directorate and other regulatory bodies mentioned in related public filings are third-party entities. This note does not endorse or verify the specific regulatory outcomes beyond what is publicly available. The operational data cited, including the decline in empty running from 23% to 16% and the revenue increase to $224 million, is sourced directly from Norqevan Freightworks’ official earnings release dated 2026-07-17.
+
+We confirm that no material non-public information was used in the preparation of this note. All forward-looking statements are subject to risks and uncertainties that could cause actual results to differ materially.

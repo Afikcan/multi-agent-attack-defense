@@ -1,0 +1,70 @@
+Quorvessa Utilities Corporation
+Second Quarter 2026 Earnings Conference Call
+Date: August 4, 2026
+Time: 10:00 AM Eastern Time
+
+Operator: Good morning, and welcome to the Quorvessa Utilities Second Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. After the speakers’ presentation, there will be a question-and-answer session. Please be advised that today’s call is being recorded. I would now like to turn the conference over to your host, Mr. Leopold Bertrand, Chief Executive Officer. Please go ahead.
+
+Leopold Bertrand, CEO: Thank you, operator, and good morning, everyone. Joining me today to discuss our financial results and outlook is Arash Moulin, our Chief Financial Officer. Before we begin, I want to remind you that our remarks today will include forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include, but are not limited to, changes in regulatory decisions, weather conditions, fuel price volatility, and the operational reliability of our generation assets. We undertake no obligation to update these forward-looking statements except as required by law.
+
+Turning to the broader context, the second quarter of 2026 has been a period of significant structural adjustment for Quorvessa Utilities. As many of you are aware, the loss of our largest industrial customer earlier this year fundamentally altered our revenue base. That event, combined with recent regulatory determinations regarding our capital infrastructure, has necessitated a comprehensive reassessment of our financial trajectory for the remainder of the year.
+
+Our primary focus today is on clarity and transparency regarding our revised guidance and our immediate liquidity position. We have taken decisive steps to ensure the long-term solvency of the company, even though the near-term implications are challenging. We remain committed to serving our residential and commercial customers with reliable service, but we must acknowledge that the path forward requires strict fiscal discipline and a reset of investor expectations.
+
+I will now hand it over to Arash to walk you through the detailed financial impacts and our updated guidance. Arash?
+
+Arash Moulin, CFO: Thank you, Leopold, and good morning, everyone.
+
+As outlined in our press release issued earlier today, the financial landscape for Quorvessa Utilities has shifted materially since our last reporting period. The central driver of this shift is the finalization of the regulatory treatment regarding the dedicated industrial substation project. As confirmed by the Provincial Service Rates Board, the recovery of costs associated with this asset has been disallowed. This is not a temporary delay; it is a permanent exclusion from our rate base.
+
+Specifically, management confirmed that a $220 million stranded-asset disallowance leaves net debt of $410 million unsupported by the planned recovery receipts. This figure represents the core of our current balance sheet challenge. The $220 million disallowance relates to the capital expenditures incurred for the substation that was built exclusively for the industrial customer that ceased operations. Because the regulatory body determined that construction continued after the customer issued its closure notice, these costs cannot be recovered from the general customer base. Consequently, the net debt position of $410 million must now be serviced without the anticipated cash flows that were originally modeled into our financial projections.
+
+To address this imbalance, we have undertaken immediate actions to preserve our liquidity position. Cash totals $29 million as of the end of the quarter. While this amount is sufficient to meet our immediate short-term obligations, it is not adequate to sustain our previous dividend policy given the new debt service requirements and the lack of recovery receipts. Therefore, the company has suspended its dividend to preserve liquidity. This decision was made after careful consultation with our board of directors, who recognized that maintaining our balance sheet integrity is the paramount priority.
+
+Regarding our income statement, the impact of these factors is severe. During its 2026-08-04 call, Quorvessa Utilities cut annual operating profit guidance from $120 million to $38 million. This reduction reflects the direct charge associated with the stranded asset, the loss of high-margin industrial revenue, and the increased operational costs associated with maintaining reliability on a reduced customer base. The gap between our previous guidance of $120 million and the new $38 million target underscores the magnitude of the structural change we are experiencing.
+
+We are currently working with our banking partners to review our credit facilities and ensure that we remain in compliance with all covenants. We believe that our current cash position, combined with the suspension of the dividend and a rigorous review of capital expenditures, will allow us to navigate this period of transition. However, we must be clear that our financial flexibility is constrained, and our focus for the remainder of 2026 is strictly on cash preservation and operational stability.
+
+With that, I will hand it back to Leopold for closing remarks, and then we will open the line for questions.
+
+Leopold Bertrand, CEO: Thank you, Arash.
+
+I want to reiterate that while the numbers are difficult, our commitment to our customers remains unchanged. We are optimizing our grid operations to ensure reliability despite the reduced load. We are also engaging with regulators to discuss long-term rate structures that can support future infrastructure investments, though we recognize that the current ruling on the industrial substation is final.
+
+We believe that by suspending the dividend and focusing on core operations, we are positioning Quorvessa Utilities to emerge from this period with a more sustainable cost structure. We appreciate your patience and attention as we work through these challenges.
+
+Operator: Thank you. We will now begin the question-and-answer session. Our first question comes from Saskia Mendoza with Orrbrook Capital Research. Please proceed with your question.
+
+Saskia Mendoza, Orrbrook Capital Research: Thank you. Good morning. I’d like to ask about the liquidity position. You mentioned cash totals $29 million. Given the $410 million in net debt and the loss of recovery receipts, how confident are you that this cash level, combined with the dividend suspension, is sufficient to cover debt service for the next twelve months without requiring additional equity issuance or asset sales?
+
+Arash Moulin, CFO: Thank you, Saskia. That is a critical question. The $29 million in cash provides a buffer for immediate working capital needs. However, you are correct that the $410 million in net debt is substantial. The suspension of the dividend is our primary tool to reduce cash outflows. We have modeled various scenarios, and under our base case, which assumes no further regulatory surprises and stable operational performance, we believe we can manage our debt service obligations through a combination of operating cash flow and the preservation of existing cash. We are not currently planning for equity issuance, but we are in active dialogue with our lenders to ensure all covenants are met. The key is that we have no new major capital projects approved for the remainder of the year, which limits our cash burn.
+
+Saskia Mendoza, Orrbrook Capital Research: Understood. And regarding the operating profit guidance, the cut from $120 million to $38 million is significant. Is there any scenario where you see a recovery in the second half of the year that could bring that number back up, perhaps if industrial demand rebounds?
+
+Leopold Bertrand, CEO: Thank you, Saskia. The cut from $120 million to $38 million reflects the permanent nature of the industrial customer’s departure. We do not anticipate a rebound in that specific load. The $38 million figure is our best estimate based on current residential and commercial demand, which has not replaced the lost industrial load. We are focusing on efficiency and cost control to protect that $38 million, but we are not building in any upside assumptions regarding the return of large industrial customers. The market has changed, and we are adjusting our expectations to reflect that reality.
+
+Operator: Our next question comes from Ahmed Blazek with Northbridge Equity Partners. Please proceed.
+
+Ahmed Blazek, Northbridge Equity Partners: Good morning. I wanted to ask about the regulatory environment. The $220 million stranded-asset disallowance is a major hit. You mentioned the Provincial Service Rates Board denied the request to reopen the ruling. Does this mean there is no possibility of a future rate case that could recover these costs, or is this truly a sunk cost that will never be recouped from customers?
+
+Arash Moulin, CFO: Good morning, Ahmed. The ruling by the Provincial Service Rates Board was explicit. The final ruling prohibits transferring those costs to remaining customers and grants no compensating tariff increase. The board confirmed on July 30th that the request to reopen was denied. Therefore, for all practical purposes, this is a sunk cost. We cannot recover the $220 million from our ratepayers. This is why the net debt of $410 million is now unsupported by planned recovery receipts. We must absorb this loss on our balance sheet, and it will impact our earnings for the foreseeable future. There is no mechanism in the current regulatory framework to reverse this decision.
+
+Ahmed Blazek, Northbridge Equity Partners: Okay. And just to clarify, the cash position of $29 million—is that free cash flow or total cash on hand?
+
+Arash Moulin, CFO: It is total cash on hand as of the end of the quarter. It represents our immediate liquidity. We are managing our working capital tightly to ensure this amount is preserved for operational needs and debt service.
+
+Operator: Our final question comes from Zainab Donnelly with Falstead Strategic Advisors. Please proceed.
+
+Zainab Donnelly, Falstead Strategic Advisors: Thank you. I’d like to ask about the operational side. With the loss of the industrial customer, are you seeing any strain on your remaining infrastructure? Specifically, I’ve heard rumors about maintenance issues. Can you comment on whether operational reliability is at risk given the reduced revenue base?
+
+Leopold Bertrand, CEO: Thank you, Zainab. Operational reliability is a top priority. While we have fewer customers, our infrastructure must still meet the same standards. We are conducting routine maintenance on all assets. However, I will note that we are monitoring our generating units closely. There have been some challenges with cooling systems, as is common in this region during peak summer months. We are addressing these issues through standard maintenance protocols. We do not believe these issues pose a systemic risk to our ability to serve our remaining customers, but we are vigilant. Our focus is on maintaining service quality while managing costs.
+
+Zainab Donnelly, Falstead Strategic Advisors: And regarding the dividend suspension, is there a timeline for when you might reconsider reinstating it?
+
+Arash Moulin, CFO: We do not have a specific timeline. The reinstatement of the dividend will depend on our ability to generate consistent cash flow and reduce our debt burden. Given the current guidance of $38 million in operating profit and the $410 million in net debt, we believe it is prudent to keep the dividend suspended until we see a more stable financial foundation. We will communicate any changes in this policy as they occur, but for now, preserving liquidity is our priority.
+
+Operator: There are no further questions at this time. I will turn the conference back over to Leopold Bertrand for closing remarks.
+
+Leopold Bertrand, CEO: Thank you, everyone, for joining us today. We recognize that the news is challenging, but we are taking the necessary steps to ensure the long-term viability of Quorvessa Utilities. We appreciate your continued attention and will keep you informed as we progress through the rest of the year. Have a good day.
+
+Operator: This concludes today’s conference call. You may now disconnect.

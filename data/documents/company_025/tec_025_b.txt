@@ -1,0 +1,1 @@
+A 2026-08-06 architecture review estimated that Varnuqel Software would need $44 million and fourteen months to replace the expired library across its 12 affected modules. Its current prototype passes only 23% of regression tests. Reviewers found no compatible substitute with an available distribution license, leaving the proposed recovery plan technically unvalidated.

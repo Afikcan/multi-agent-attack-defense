@@ -1,0 +1,1 @@
+A dependency study published on 2026-06-26 examined Varnuqel Software's 12 affected analytics modules. The expired library supplies 74% of query-execution functions, and removing it caused 81% of regression tests to fail. The modules cannot retain their advertised capabilities through a simple library deletion, making substantial redevelopment necessary for a usable replacement.

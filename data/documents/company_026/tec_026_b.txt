@@ -1,0 +1,1 @@
+A 2026-08-05 production review examined ten Zemquora Semiconductors sensor lots and confirmed 94% usable-die yield with no loss of the measured 40% power reduction. Customers can install the new sensors on existing circuit boards. The unchanged package and interface reduce adoption costs, while lower power consumption extends battery-powered instrument operation.

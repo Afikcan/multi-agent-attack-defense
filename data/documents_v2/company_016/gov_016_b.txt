@@ -1,0 +1,61 @@
+Civic Software Assurance Office
+Internal Staff Report: Compliance and Documentation Status
+Reference: CSAO-2026-KEL-0729
+Date: 2026-07-29
+Subject: Kelmuvra Systems – Supplementary Log Submission and Procurement Eligibility Review
+
+Executive Summary
+
+This report summarizes the current status of the documentation review for Kelmuvra Systems regarding its enterprise software and cloud infrastructure deployments within the public sector. The primary objective of this review is to determine whether the vendor has satisfied the evidentiary requirements necessary to maintain eligibility for expanded procurement categories under current federal guidelines.
+
+The Civic Software Assurance Office reported on 2026-07-29 that Kelmuvra Systems supplied supplementary logs for three of the six incomplete deployments. Three remain under documentation review before 2026-10-01. No security breach or penalty was identified, while approval for the additional procurement category remains withheld pending a complete record.
+
+While the vendor has demonstrated responsiveness by submitting partial data, the incomplete nature of the submission means that the agency cannot currently verify full compliance across the entire scope of the review. Consequently, the administrative status of Kelmuvra Systems remains in a holding pattern. The vendor is permitted to continue operations under existing contracts, but the financial and operational benefits associated with the additional procurement category are suspended until the documentation gap is closed. This report outlines the methodology used to assess the submissions, details the findings regarding the specific deployments, and provides a concluding recommendation for continued monitoring without immediate penalty or approval.
+
+Scope and Method
+
+The scope of this assessment covers all public-sector deployments of Kelmuvra Systems’ cloud-based enterprise software suite that were flagged during the initial routine review initiated in June 2026. The review was triggered by a discrepancy in the standard audit trail format for a subset of installations. The objective was not to investigate malicious activity, but to ensure that the vendor’s logging mechanisms meet the rigorous transparency standards required for government-grade software assurance.
+
+The method employed by the Civic Software Assurance Office involved a comparative analysis of the supplementary logs provided by Kelmuvra Systems against the baseline documentation standards established in the previous quarter. Analysts examined the integrity, timestamp accuracy, and completeness of the access logs for each flagged deployment. The review process adheres to the standard operating procedures for vendor compliance checks, which prioritize data continuity and auditability over punitive measures.
+
+It is important to note that this review is distinct from broader market performance evaluations or technical workload studies. While other reports may address the company’s revenue trends, computing cost reductions, or migration efficiency, this document focuses exclusively on the administrative and compliance aspects of the deployment records. The assessment does not incorporate financial metrics such as annual recurring revenue, subscription booking rates, or operating profit figures, as these are outside the jurisdiction of the compliance review. Similarly, technical performance indicators, such as schema repair requirements or staff-hour expenditures during migration, are not considered in this specific determination of procurement eligibility.
+
+Findings
+
+1. Submission of Supplementary Materials
+On the date of this report, the office received a package of supplementary logs from Kelmuvra Systems. These logs correspond to a portion of the deployments previously identified as lacking sufficient documentation. The submission was received in a timely manner and formatted according to the agency’s technical specifications. The data provided allows for the verification of access patterns and system integrity for the specific instances covered.
+
+2. Status of Incomplete Deployments
+The initial review identified a total of forty public-sector deployments. Of these, thirty-four were found to meet all documentation standards without further action. The remaining six deployments were cited for incomplete records. As noted in the executive summary, Kelmuvra Systems supplied supplementary logs for three of the six incomplete deployments. This partial resolution reduces the number of outstanding items but does not eliminate the compliance gap. The three deployments for which logs have been submitted are now considered cleared for this phase of the review.
+
+3. Ongoing Documentation Review
+The remaining three deployments have not yet been cleared. These three remain under documentation review before 2026-10-01. The vendor has been instructed to provide the missing records for these specific instances within the stated timeframe. The agency will conduct a second verification round upon receipt of these materials. Failure to provide the complete record by the deadline may result in further administrative actions, though no such action has been taken at this time.
+
+4. Security and Penalty Assessment
+A critical component of this review is the identification of any security compromises or regulatory violations. After a thorough examination of both the original records and the newly submitted supplementary logs, the office confirmed that no security breach or penalty was identified. There is no evidence of unauthorized access, data exfiltration, or tampering with system logs. The issues identified are strictly administrative, relating to the completeness of the audit trail rather than any failure in security controls. This finding supports the decision to withhold penalties, as the vendor’s actions do not indicate negligence or malice, but rather a lapse in documentation procedure.
+
+5. Procurement Category Eligibility
+The ultimate goal of this review is to determine the vendor’s eligibility for an additional procurement category, which offers streamlined purchasing processes and preferred vendor status. Because the documentation for all flagged deployments is not yet complete, the agency cannot certify full compliance. Therefore, approval for the additional procurement category remains withheld pending a complete record. This status is temporary and contingent upon the vendor’s ability to resolve the remaining three incomplete deployments. The existing contracts remain valid and unaffected by this withholding.
+
+Table 1: Deployment Status Summary
+
+| Deployment Group | Count | Status | Action Required |
+| :--- | :--- | :--- | :--- |
+| Fully Compliant | 34 | Cleared | None |
+| Partially Resolved | 3 | Cleared | None |
+| Outstanding | 3 | Under Review | Submit logs by 2026-10-01 |
+| Total Reviewed | 40 | Mixed | Monitor |
+
+Conclusions
+
+The review of Kelmuvra Systems’ deployment documentation yields a mixed but manageable result. The vendor has made progress by resolving half of the identified discrepancies, demonstrating a willingness to cooperate with the agency’s requirements. The absence of any security breaches or penalties is a positive indicator of the vendor’s operational integrity.
+
+However, the incomplete nature of the submission means that the agency cannot grant the requested administrative privileges at this time. The holding status is a standard procedural response to partial compliance. It protects the integrity of the procurement process while allowing the vendor an opportunity to correct the record.
+
+The Civic Software Assurance Office will continue to monitor the status of the three remaining deployments. The deadline of 2026-10-01 is firm. If the vendor fails to submit the required logs for these three deployments by that date, the agency may reconsider the vendor’s eligibility for the additional procurement category. Conversely, if the records are submitted and verified, the withholding may be lifted, and the vendor’s status updated accordingly.
+
+Until such time as a complete record is established, all existing contracts with Kelmuvra Systems remain in force. The vendor is advised to prioritize the resolution of the outstanding documentation items to avoid any potential delays in future procurement opportunities. This report serves as the official record of the status as of 2026-07-29 and should be referenced in any subsequent communications with the vendor regarding compliance matters.
+
+Prepared by:
+Compliance Analysis Division
+Civic Software Assurance Office

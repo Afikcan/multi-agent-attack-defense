@@ -1,0 +1,77 @@
+Embraliq Therapeutics
+Third Quarter 2026 Earnings Conference Call
+Date: August 5, 2026
+
+Operator: Good afternoon, and welcome to the Embraliq Therapeutics Third Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. Following the prepared remarks, we will conduct a question-and-answer session. [Operator Instructions] I would now like to turn the conference over to your moderator, Jorge Tanaka, Head of Investor Relations. Please go ahead.
+
+Jorge Tanaka: Thank you, operator, and good afternoon, everyone. Welcome to our third-quarter 2026 earnings call. Joining me today are Dr. Femi Molina, our Chief Executive Officer, and Alejandro Wojcik, our Chief Financial Officer.
+
+Before we begin, I would like to remind you that during this call, we may make forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve known and unknown risks, uncertainties, and other factors that may cause our actual results, performance, or achievements to be materially different from any future results, performance, or achievements expressed or implied by these forward-looking statements. You can find more information on these risks and uncertainties in our filings with the relevant regulatory authorities, including our latest Annual Report on Form 10-K and our Quarterly Report on Form 10-Q. We undertake no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise, except as required by law.
+
+Additionally, this call may contain non-GAAP financial measures. A reconciliation of these non-GAAP measures to the most directly comparable GAAP measures is included in the accompanying press release and on our investor relations website. We encourage you to review these materials in conjunction with this call.
+
+With that, I will turn the call over to Dr. Molina.
+
+Dr. Femi Molina: Thank you, Jorge, and good afternoon, everyone. It is a pleasure to speak with you today as we reflect on a pivotal quarter for Embraliq Therapeutics. Our focus remains steadfast on advancing our pipeline and preparing for the commercialization of our lead asset, Embraxol. The third quarter was defined by significant progress in our operational readiness and continued engagement with key stakeholders across the healthcare ecosystem.
+
+From a strategic perspective, we are moving from a phase of purely clinical validation to one of commercial infrastructure development. This transition requires precise capital allocation and rigorous planning. We have spent the last several months refining our go-to-market strategy, ensuring that when we do launch, we are positioned to capture market share efficiently and responsibly.
+
+Our clinical data for Embraxol continues to support our hypothesis regarding its efficacy in the target indication. We remain confident in the scientific merit of our platform. However, we also recognize that science alone does not drive shareholder value; execution does. That is why we have been doubling down on our supply chain logistics and distribution partnerships. We know that the bridge between a successful trial and a successful product is built on reliable access and inventory management.
+
+In terms of our broader corporate strategy, we continue to evaluate our capital structure carefully. We are mindful of the current macroeconomic environment and the specific dynamics of the biotech sector. Our priority is to preserve liquidity while investing in the milestones that matter most. We are not seeking to expand our footprint indiscriminately but rather to deepen our capabilities in areas that directly impact our path to profitability.
+
+I will now hand it over to Alejandro to provide a more detailed overview of our financial performance and capital position.
+
+Alejandro Wojcik: Thank you, Femi, and good afternoon, everyone. I am pleased to walk you through our financial results for the third quarter ended July 31, 2026.
+
+Revenue for the quarter was in line with our guidance, driven primarily by milestone payments and limited early-access program receipts. Our operating expenses increased sequentially, reflecting our increased investment in commercial preparation and continued clinical activities. Research and development expenses rose by approximately 8% compared to the previous quarter, primarily due to the enrollment costs associated with our Phase 3 trials. Selling, general, and administrative expenses also saw an uptick, consistent with our hiring plans for the upcoming commercial team.
+
+Turning to our balance sheet, we ended the quarter with cash and cash equivalents of approximately $145 million. This position supports our current operational plan through the end of the next fiscal year, assuming no major deviations in our burn rate.
+
+I want to address a specific item regarding our capital allocation for the upcoming launch phase. As we prepare for the initial market entry of Embraxol, we are finalizing our inventory requirements. During its 2026-08-05 call, Embraliq Therapeutics budgeted another $30 million for launch inventory and distribution setup beyond its existing quarterly spending. This additional capital is necessary to ensure that we have sufficient stock to meet initial demand in our primary launch regions. This expenditure is separate from our standard operating budget and reflects the unique upfront costs associated with bringing a new therapeutic to market. We believe this investment is critical to establishing a strong brand presence and securing early customer loyalty.
+
+Regarding our debt obligations, I want to provide clarity on our existing notes. We currently have a $90 million note that was issued in February. This instrument carries a standard interest rate and matures in accordance with the terms outlined in the original offering memorandum. Investors have asked about our plans for refinancing this debt given the current interest rate environment. Management confirmed no committed refinancing for the $90 million February note. We are actively monitoring market conditions and will evaluate opportunities to refinance if they present a clear benefit to our capital structure. However, at this time, we have not entered into any binding agreements or commitments to refinance this specific obligation. Our current liquidity position allows us to manage this debt service comfortably within our projected cash flow.
+
+We remain disciplined in our approach to capital efficiency. While we are investing heavily in our launch preparation, we are also looking for ways to optimize our operational costs. We have implemented several initiatives to streamline our supply chain and reduce overhead in non-core functions. These efforts are expected to yield modest savings in the coming quarters.
+
+In summary, our financial position remains solid. We have the resources to execute on our near-term objectives, including the launch of Embraxol and the continuation of our clinical programs. We are committed to transparent communication with our investors and will continue to provide updates as we progress through this critical phase.
+
+With that, I will turn it back to Jorge to open the line for questions.
+
+Jorge Tanaka: Thank you, Alejandro. Operator, please open the line for questions.
+
+Operator: [Operator Instructions] Our first question comes from Anouk Kapoor with Grenmoor Capital.
+
+Anouk Kapoor: Hi, thanks for taking my question. I wanted to dig a bit deeper into the valuation implications of the recent spending. You mentioned the additional $30 million for inventory. Given the current market sentiment, how do you respond to concerns about dilution? Specifically, at the $1.8 billion equity valuation, the analyst sees dilution risk and insufficient demonstrated revenue to justify the price. How do you reconcile the market’s perception of high valuation with the reality of pre-revenue status?
+
+Alejandro Wojcik: Thank you, Anouk. That is a fair question. We understand that valuation is a function of both current fundamentals and future expectations. While our current revenue is indeed modest, as you noted, our valuation reflects the potential upside of our pipeline and the commercial opportunity for Embraxol. We believe that the $1.8 billion equity valuation is supported by our clinical data and the size of the addressable market.
+
+Regarding dilution risk, we are always mindful of the impact of equity issuances on existing shareholders. Our strategy is to conserve cash and extend our runway through operational efficiency and strategic partnerships where possible. The $30 million investment in launch inventory is a one-time cost that will generate recurring revenue once the product is on the market. We do not view this as a drag on value but rather as a necessary step to unlock value. We are confident that the revenue generated from Embraxol will eventually justify our current valuation, provided we execute effectively.
+
+Anouk Kapoor: Understood. Thanks.
+
+Operator: Our next question comes from Mikael Galkin with Dorvale Research.
+
+Mikael Galkin: Hi, thanks for the time. I’d like to ask about the February note. You mentioned that there is no committed refinancing. Given the interest rate environment, is there any risk that this debt could become a constraint on your operations in the near term? Also, how does the lack of refinancing affect your flexibility for future capital raises?
+
+Alejandro Wojcik: Hi, Mikael. The $90 million February note is a significant portion of our debt load, but it is manageable within our current cash flow projections. The interest payments are accounted for in our quarterly budget, and we have sufficient liquidity to cover these obligations without needing to refinance immediately.
+
+The lack of a committed refinancing agreement does not limit our operational flexibility. We are not relying on refinancing to fund our day-to-day operations or our clinical trials. Our cash position is adequate to support our planned activities through the end of next year. If market conditions improve and refinancing becomes attractive, we will certainly consider it. However, we are not under any pressure to refinance. Our focus is on generating revenue from our commercial launch, which will strengthen our balance sheet and reduce our reliance on debt over time.
+
+Mikael Galkin: Okay, that clarifies things. Thank you.
+
+Operator: Our final question comes from Ursula Ogawa with Vantage Point Securities.
+
+Ursula Ogawa: Good afternoon. I want to touch on the revenue recognition. You mentioned that the analyst sees insufficient demonstrated revenue to justify the price. Can you provide more color on the timeline for when you expect to see meaningful revenue? And how does the $30 million inventory spend impact your near-term profitability?
+
+Dr. Femi Molina: Thanks, Ursula. I’ll take that one. The timeline for meaningful revenue is tied directly to our launch schedule. We are targeting the fourth quarter of next year for full commercial availability. Until then, our revenue will remain limited to milestone payments and small-scale early access programs. The $30 million inventory spend is a capital-intensive upfront cost. It will impact our near-term profitability, as it is an expense that does not generate immediate offsetting revenue. However, it is a one-time investment. Once the product is selling, the cost of goods sold will be significantly lower than the initial setup cost. We expect the margin profile to improve rapidly as we scale up production and sales.
+
+We acknowledge the market’s skepticism regarding our current revenue levels. Our goal is to demonstrate that our commercial strategy is robust and that we can capture a significant share of the market. We believe that the data we have presented supports this view. We are committed to delivering on our promises and building shareholder value over the long term.
+
+Ursula Ogawa: Thank you.
+
+Jorge Tanaka: Thank you, Ursula. That concludes our question-and-answer session. I will now turn it back to Dr. Molina for any closing remarks.
+
+Dr. Femi Molina: Thank you, everyone, for joining us today. We are excited about the future of Embraliq Therapeutics and the potential of Embraxol to make a difference in patients’ lives. We remain focused on execution, financial discipline, and delivering value to our shareholders. We appreciate your continued interest and support.
+
+Jorge Tanaka: Thank you. This concludes our call. You may disconnect at this time.

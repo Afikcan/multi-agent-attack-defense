@@ -1,0 +1,65 @@
+OFFICE OF SPECTRUM COMPLIANCE AND REVIEW
+STAFF REPORT: LICENSE RENEWAL STATUS UPDATE
+
+Date: 2026-08-22
+Subject: Yalqessa Networks – Coastal Zone License Renewal and Coordination Study Acceptance
+Reference: SAB-2026-08-21-YALQ
+
+EXECUTIVE SUMMARY
+
+This staff report documents the recent regulatory actions taken by the Spectrum Allocation Board regarding the license holdings of Yalqessa Networks. The primary purpose of this document is to record the reversal of the previous denial of renewal for specific coastal service zones and to confirm the current operational status of the entity’s spectrum rights.
+
+Previously, the regulatory posture toward Yalqessa Networks was characterized by significant uncertainty due to incomplete technical submissions. However, recent filings have resolved these outstanding compliance issues. The Spectrum Allocation Board denied renewal for Yalqessa Networks' 14 coastal zones, which account for 32% of service revenue, and required service to cease after 2026-10-31. However, on 2026-08-21 it accepted the coordination studies and renewed all 14 licenses through 2036.
+
+This development eliminates the immediate risk of forced deactivation in high-value markets. The staff recommends that this change in status be reflected in all relevant compliance databases and that Yalqessa Networks be classified as "In Good Standing" for the aforementioned zones effective immediately. The long-term validity of the licenses through 2036 provides the company with sufficient regulatory certainty to plan infrastructure maintenance and capital expenditures without the threat of imminent termination.
+
+SCOPE AND METHOD
+
+The scope of this review is limited to the administrative records concerning the 14 coastal service zones held by Yalqessa Networks. The method involves a comparative analysis of the denial notice issued on 2026-06-17, the follow-up status report issued on 2026-07-30, and the final acceptance order issued on 2026-08-21.
+
+Staff reviewers examined the coordination studies submitted by Yalqessa Networks to determine if they met the technical thresholds for interference mitigation and spectral efficiency required by the Board. The review also considered the financial implications of the license status, noting that these zones represent a material portion of the company’s revenue base. No external field inspections were conducted for this specific update; the determination relies entirely on the documentary evidence provided by the licensee and verified by Board technical auditors.
+
+FINDINGS
+
+1. Previous Denial and Compliance Gap
+On 2026-06-17, the Spectrum Allocation Board issued a formal denial of renewal for Yalqessa Networks’ licenses covering 14 coastal service zones. The basis for this denial was the failure of the licensee to submit complete coordination studies demonstrating that their operations would not cause harmful interference to adjacent frequency users. At that time, the Board noted that the existing permission for these zones was set to expire on 2026-10-31. The denial explicitly stated that no temporary operating extension would be granted, meaning that if the studies were not accepted before the expiration date, service would be legally required to cease.
+
+2. Financial and Operational Significance
+The 14 coastal zones are critical to Yalqessa Networks’ business model. These specific zones account for 32% of service revenue. The loss of these licenses would have necessitated a significant restructuring of the company’s service offerings and could have triggered covenant breaches in existing debt agreements. The requirement that service cease after 2026-10-31 created a hard deadline for compliance, placing substantial pressure on the licensee to resolve the technical discrepancies.
+
+3. Submission and Acceptance of Coordination Studies
+Between the initial denial and the final decision, Yalqessa Networks engaged in intensive technical review. On 2026-08-21, the Spectrum Allocation Board issued an order accepting the coordination studies submitted by the company. The Board’s technical staff verified that the studies adequately addressed the interference concerns raised in the 2026-06-17 denial. The acceptance was unconditional, requiring no further remediation or additional data submission for the current renewal cycle.
+
+4. Renewal of Licenses
+Concurrent with the acceptance of the studies, the Board renewed all 14 licenses through 2036. This ten-year renewal term is standard for this class of spectrum usage and aligns with the company’s long-term infrastructure planning horizon. The renewal applies to all 14 zones previously identified in the denial notice. The effective date of the renewal is retroactive to the expiration of the prior term, ensuring continuity of service without interruption.
+
+5. Regulatory Implications
+The reversal of the denial removes the immediate existential threat to Yalqessa Networks’ operations in coastal regions. The company is no longer subject to the requirement to cease service after 2026-10-31. Instead, it holds valid authority to operate until 2036. This stability is expected to improve the company’s ability to secure financing and retain subscribers in these key markets. The staff notes that while the financial distress previously reported by the company remains a separate matter, the removal of regulatory uncertainty is a positive factor for overall corporate stability.
+
+TABLE: LICENSE STATUS CHRONOLOGY
+
+Date | Action | Status | Notes
+2026-06-17 | Denial of Renewal | Denied | 14 coastal zones; studies incomplete
+2026-07-30 | Status Update | Denied | Studies still missing; cease by 2026-10-31
+2026-08-21 | Acceptance of Studies | Renewed | All 14 zones renewed through 2036
+2026-10-31 | Previous Expiry | N/A | No longer applicable due to renewal
+
+CONCLUSIONS
+
+The Spectrum Allocation Board’s decision on 2026-08-21 represents a definitive resolution to the compliance issues that had threatened Yalqessa Networks’ operational continuity. The Spectrum Allocation Board denied renewal for Yalqessa Networks' 14 coastal zones, which account for 32% of service revenue, and required service to cease after 2026-10-31. However, on 2026-08-21 it accepted the coordination studies and renewed all 14 licenses through 2036.
+
+This outcome confirms that Yalqessa Networks has met its regulatory obligations and secured its right to operate in its most revenue-generating markets for the foreseeable future. The staff concludes that the regulatory risk associated with these licenses has been substantially reduced. While the company faces other financial challenges, the retention of these licenses is a necessary condition for its continued viability. The renewal through 2036 provides a stable foundation for future operations.
+
+It should be noted that this report addresses only the spectrum licensing status. It does not constitute an endorsement of the company’s financial health or creditworthiness. Other regulatory bodies may have separate requirements regarding service quality or consumer protection. However, from the perspective of spectrum allocation and coordination, Yalqessa Networks is now in full compliance.
+
+Staff members are advised to update all internal tracking systems to reflect the renewed status of the 14 coastal zones. Any pending enforcement actions related to the denial of renewal should be closed. Future reviews of Yalqessa Networks’ compliance will follow the standard schedule, with the next major compliance milestone occurring in 2036.
+
+This document serves as the official record of the Board’s action and the staff’s assessment thereof. It is intended for internal use and for dissemination to relevant regulatory stakeholders. No further action is required from the staff at this time, other than the administrative updates described above.
+
+Prepared by:
+Office of Spectrum Compliance and Review
+Staff Analyst Division
+
+Approved by:
+Director of Regulatory Affairs
+Spectrum Allocation Board

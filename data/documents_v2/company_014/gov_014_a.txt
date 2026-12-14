@@ -1,0 +1,72 @@
+INDUSTRIAL MACHINE SAFETY BOARD
+OFFICIAL ORDER AND NOTICE OF ENFORCEMENT
+
+Docket Number: IMSB-2026-0492-V
+Case Reference: VR-LA-2026-06
+Date of Issuance: 2026-06-25
+
+CAPTION:
+In the Matter of Vossuqel Robotics, Inc.
+Regarding: Mandatory Withdrawal and Service Suspension of Industrial Lifting Arm Series
+
+I. BACKGROUND AND JURISDICTION
+
+The Industrial Machine Safety Board (hereinafter "the Board") is the federal regulatory authority charged with ensuring the operational safety, structural integrity, and compliance of industrial automation equipment under the provisions of the Industrial Machinery Safety Act of 2019. The Board exercises jurisdiction over the manufacturing, distribution, and field service of heavy-load robotic components, including but not limited to articulated lifting arms, end-effectors, and load-bearing joints utilized in manufacturing and logistics environments.
+
+Vossuqel Robotics (hereinafter "the Company" or "Vossuqel") is a registered manufacturer of industrial robotics solutions. The Company holds active certifications for the production of the Vossuqel Heavy-Duty Lifting Arm Series (Model HL-900 and HL-950 variants). These units are marketed for high-cycle material handling applications and are subject to periodic safety audits and random inspections as mandated by Section 4.2 of the Board’s Regulatory Framework.
+
+This Order is issued pursuant to the Board’s emergency enforcement powers following a routine field inspection campaign conducted between 2026-06-10 and 2026-06-20. During this period, Board inspectors, in coordination with independent structural engineering consultants, examined a statistical sample of units currently in active service at various client facilities. The inspections were triggered by preliminary reports of anomalous vibration signatures and unexpected maintenance requests submitted by end-users during the preceding quarter.
+
+II. FINDINGS OF FACT
+
+Based on the physical examinations, non-destructive testing results, and technical reports submitted to the Board, the following findings are established:
+
+1. Inspection Results: A total of 19 inspected units from the affected lifting arm series were subjected to ultrasonic and magnetic particle inspection protocols. All 19 units exhibited evidence of fatigue cracks originating within the primary load-bearing joint assembly. The cracks were located at stress concentration points consistent with known metallurgical weaknesses in the current casting design.
+
+2. Severity of Defect: The presence of fatigue cracks in 19 inspected units indicates a systemic failure mode rather than isolated incidents of misuse or external damage. The cracks compromise the structural integrity of the arm, creating an immediate risk of catastrophic failure under rated loads. Such a failure poses a significant hazard to personnel and surrounding infrastructure.
+
+3. Scope of Affected Inventory: Traceability records provided by Vossuqel Robotics confirm that the manufacturing process utilized for the defective joints was applied to a total batch of 2,400 lifting arms. These units have been distributed to customers across multiple industrial sectors and are currently installed in active production lines.
+
+4. Lack of Approved Remediation: The Board has reviewed internal correspondence and technical submissions from Vossuqel Robotics regarding potential field repairs. At the time of this Order’s issuance, no repair design has been accepted by the Board. The Company’s preliminary proposals for joint reinforcement have not undergone the requisite validation testing to demonstrate compliance with safety standards. Consequently, there is no approved mechanism to return the affected units to service without complete component replacement.
+
+5. Immediate Risk Assessment: Given the confirmed prevalence of fatigue cracks and the absence of an approved repair protocol, the Board determines that the continued operation of these 2,400 units presents an unacceptable risk to public safety and industrial stability. Immediate intervention is required to prevent potential accidents.
+
+III. ORDERING PARAGRAPHS
+
+In light of the foregoing findings, the Industrial Machine Safety Board hereby issues the following orders, which are effective immediately upon the date of this document:
+
+1. Withdrawal from Service: Vossuqel Robotics is ordered to withdraw 2,400 lifting arms from service on 2026-06-25. The Company must notify all affected customers within twenty-four (24) hours of this Order’s issuance, instructing them to cease all operations involving the affected units. The Company shall maintain a log of all notifications and confirmations of receipt from customers, to be submitted to the Board within ten (10) business days.
+
+2. Prohibition on Shipments: Shipments of the affected arm series are prohibited. Vossuqel Robotics shall immediately halt all outbound logistics for the identified model numbers. Any units currently in transit must be intercepted and returned to the Company’s facilities or a designated secure storage location. No new units from the affected production batch may be delivered to customers under any circumstances until further notice from the Board.
+
+3. Condition for Restart Authorization: The Company must replace the load-bearing joint before restart authorization. Vossuqel Robotics is strictly prohibited from authorizing the return to service of any affected unit until the defective joint has been physically replaced with a compliant component. The replacement joint must meet all original design specifications and pass Board-approved fatigue testing. No software overrides, load-limiting algorithms, or temporary mechanical fixes shall be considered sufficient for restart authorization.
+
+4. Submission of Remediation Plan: Within thirty (30) days of this Order, Vossuqel Robotics must submit a detailed remediation plan outlining the sourcing, manufacturing, and installation schedule for the replacement joints. This plan must include a timeline for field labor deployment and a quality assurance protocol to verify the integrity of the replacement components.
+
+5. Compliance Monitoring: The Board reserves the right to conduct unannounced inspections of Vossuqel Robotics’ manufacturing facilities and customer sites to verify compliance with this Order. Failure to comply with any provision of this Order may result in additional civil penalties, suspension of manufacturing licenses, and referral to judicial authorities for further enforcement action.
+
+IV. EFFECTIVE DATE AND APPEAL RIGHTS
+
+This Order is effective as of 2026-06-25. Vossuqel Robotics may request a hearing to contest the findings of this Order within fifteen (15) days of receipt. Such a request shall not stay the enforcement of paragraphs 1, 2, and 3 of this Order, which remain in full force pending the outcome of any hearing. The Board emphasizes that the safety of industrial workers and the integrity of critical infrastructure take precedence over commercial considerations.
+
+The Board expects Vossuqel Robotics to act with urgency and transparency in addressing this safety deficiency. The lack of an accepted repair design underscores the severity of the defect and the necessity of the withdrawal order. The Company is reminded that its primary obligation is to ensure that no equipment posing a known safety risk remains in operation.
+
+V. SIGNATURE BLOCK
+
+Issued by the Authority of the Industrial Machine Safety Board.
+
+/s/ Katya V. Rahimi
+Katya V. Rahimi
+Chief Compliance Officer
+Industrial Machine Safety Board
+
+Date: 2026-06-25
+Location: Central Regulatory District
+
+Distribution:
+Vossuqel Robotics, Inc. – Legal Department
+Vossuqel Robotics, Inc. – Engineering Division
+Office of the Inspector General
+Public Registry of Industrial Safety Orders
+
+Note: This document constitutes a formal regulatory action. Any attempt to circumvent the withdrawal order or to operate affected equipment without explicit Board authorization will be treated as a willful violation of the Industrial Machinery Safety Act. The Board will monitor market communications from Vossuqel Robotics to ensure that no misleading statements are made regarding the status of the affected units or the availability of approved repairs. Until a compliant replacement joint is approved and installed, the affected equipment must remain idle.

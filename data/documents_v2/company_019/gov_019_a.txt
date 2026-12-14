@@ -1,0 +1,74 @@
+INLAND ROAD TARIFF BOARD
+OFFICE OF TARIFF ADJUDICATION AND COMPLIANCE
+DOCKET NO. IRTB-2026-0492-X
+
+IN THE MATTER OF:
+Osselveq Transport
+Applicant for Tariff Adjustment and Monitoring Surcharge Assessment
+
+ORDER AND NOTICE OF DETERMINATION
+
+DATE OF ISSUANCE: 2026-06-18
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+This matter comes before the Inland Road Tariff Board (hereinafter "the Board") pursuant to the statutory authority granted under Section 4 of the Intermodal Logistics Stability Act. On 2026-05-10, Osselveq Transport (hereinafter "the Carrier" or "Applicant") filed a petition for review of standard toll assessments applicable to heavy freight vehicles operating within the designated inland waterway-adjacent corridor zones. The Applicant requested a reduction in baseline toll rates, citing increased operational costs associated with recent fleet modernization initiatives and a desire to maintain competitive pricing for long-haul logistics contracts.
+
+Simultaneously, the Board’s Office of Infrastructure Preservation submitted a counter-proposal regarding the implementation of enhanced axle-monitoring protocols. This initiative, known as the Axle Integrity Monitoring Program (AIMP), is designed to reduce pavement degradation caused by overloaded or improperly distributed axle weights. The Board convened a public hearing on 2026-06-01, during which testimony was received from industry representatives, municipal infrastructure officials, and independent economic analysts. The record closed on 2026-06-15. After careful consideration of the evidentiary record, the Board has determined that a balanced approach is necessary to address both the Carrier’s cost structure concerns and the public interest in infrastructure longevity.
+
+II. FINDINGS OF FACT
+
+The Board makes the following findings based on the evidence presented:
+
+1. The Applicant, Osselveq Transport, currently operates a fleet that utilizes the designated toll corridors for approximately 3 million annual crossings. This volume represents a significant portion of the total traffic load on these specific segments of the interstate highway system.
+
+2. The current baseline toll structure has remained static for the past fiscal year. However, data submitted by the Applicant indicates that marginal costs per crossing have increased due to fuel volatility and maintenance expenditures.
+
+3. The Office of Infrastructure Preservation has demonstrated that the implementation of real-time axle-monitoring technology is critical for preserving the structural integrity of the roadways. The cost of this monitoring infrastructure must be recouped through user fees to ensure the program remains self-sustaining and does not burden general tax revenues.
+
+4. The Board finds that a direct reduction in tolls without a corresponding surcharge would undermine the funding mechanism for road maintenance. Conversely, a direct increase in tolls without mitigation would impose an undue burden on the Carrier, potentially disrupting supply chain efficiency. Therefore, a dual-adjustment mechanism is deemed appropriate.
+
+III. ORDERING PARAGRAPHS
+
+NOW, THEREFORE, IT IS HEREBY ORDERED, ADJUDGED, AND DECREED as follows:
+
+1. Toll Rebate Authorization: The Inland Road Tariff Board hereby awards Osselveq Transport a $1 toll rebate per crossing on all eligible heavy freight vehicles traversing the designated inland corridor zones. This rebate is calculated as a direct credit against the gross toll liability incurred during each individual crossing event. The rebate is contingent upon the Carrier maintaining valid registration and compliance with all safety reporting requirements.
+
+2. Axle-Monitoring Surcharge Assessment: Concurrent with the rebate, the Board introduces a $1 axle-monitoring surcharge on the same crossings. This surcharge is mandatory for all vehicles equipped with the required AIMP telemetry sensors. The surcharge is intended to cover the administrative and technological costs of data processing, sensor calibration, and infrastructure reporting. Failure to install or maintain functional monitoring equipment will result in the forfeiture of the rebate and the assessment of standard penalties.
+
+3. Effective Date and Implementation: Both the $1 toll rebate and the $1 axle-monitoring surcharge shall take effect on 2026-09-01. The Carrier is required to update its billing systems and driver instructions no later than 2026-08-15 to ensure seamless integration of these new tariff components. Any discrepancies in billing during the transition period must be reported to the Board within thirty (30) days of discovery.
+
+4. Net Financial Impact Analysis: The Board notes that at the Company's 3 million annual crossings, the aggregate impact of these adjustments is neutral. Specifically, the $3 million rebate generated from the per-crossing credit is exactly offset by the $3 million surcharge collected via the monitoring fee. Consequently, the net road charges for Osselveq Transport remain unchanged relative to the prior fiscal period. This determination ensures that the Carrier’s operational budget for road access costs remains stable, providing no decisive evidence of either expansion or financial deterioration in this specific regard.
+
+5. Compliance and Reporting: Osselveq Transport must submit quarterly reports to the Board detailing the number of crossings, total rebates claimed, and total surcharges paid. These reports are due on the 15th day of the month following each quarter. The Board reserves the right to audit these records to verify accuracy. Any material misrepresentation of crossing volumes may result in the revocation of this order and the imposition of additional fines.
+
+6. Caveats and Exceptions: This order applies only to standard freight configurations. Specialized oversized loads, hazardous material shipments, and temporary construction vehicles may be subject to different tariff schedules as defined in Appendix B of the General Tariff Rules. Furthermore, this order does not preempt any future adjustments to the base toll rate, which may be reviewed annually based on inflation indices and infrastructure funding needs. The Board explicitly states that this determination does not constitute a guarantee of future tariff stability beyond the current fiscal cycle.
+
+7. Finality of Decision: This Order constitutes the final decision of the Inland Road Tariff Board on this matter. Any appeal must be filed with the Federal Court of Logistics Appeals within sixty (60) days of the date of issuance. Failure to appeal within this timeframe will waive the Carrier’s right to judicial review of these specific tariff adjustments.
+
+IV. CONCLUSION
+
+The Board believes this balanced approach serves the public interest by ensuring the preservation of critical infrastructure while providing regulatory certainty to major logistics providers. By maintaining net road charges unchanged, the Board avoids introducing market volatility into the transportation sector. The Carrier is encouraged to continue investing in efficient routing and loading practices, as these operational improvements remain the primary drivers of profitability, rather than tariff adjustments.
+
+This Order is effective immediately upon issuance, with the financial provisions commencing on the date specified in Paragraph 3.
+
+SO ORDERED.
+
+_____________________________
+Dr. Mattias Hartigan
+Chairman, Inland Road Tariff Board
+
+_____________________________
+Camila Osei
+Vice Chairman, Inland Road Tariff Board
+
+_____________________________
+Pablo Kapoor
+Commissioner, Inland Road Tariff Board
+
+Issued this 18th day of June, 2026.
+
+cc: Osselveq Transport, Legal Department
+Office of Infrastructure Preservation
+Department of Transportation Logistics Division
+Public Record Filing

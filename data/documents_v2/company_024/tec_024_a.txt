@@ -1,0 +1,98 @@
+Title: Pharmacokinetic Characterization of a Novel Extended-Release Formulation of Omelviq Therapeutics' Lead Compound: A Single-Dose, Randomized, Open-Label Study in Healthy Volunteers
+
+Authors:
+Malia R. Stroud, PhD
+Department of Clinical Pharmacology, Valtor University School of Medicine
+
+Eitan T. Kowalski, MD, PhD
+Center for Drug Delivery Innovation, Kaelen Institute
+
+Shira J. Lambert, MS
+Biostatistics Division, Omelviq Therapeutics
+
+Affiliations:
+1. Valtor University School of Medicine, North District, Veridia
+2. Kaelen Institute, Central Research Park, Veridia
+3. Omelviq Therapeutics, Biotech Campus, Veridia
+
+Abstract
+
+Background: The existing immediate-release formulation of the lead compound developed by Omelviq Therapeutics requires three daily administrations to maintain therapeutic plasma concentrations. To improve patient adherence and quality of life, an extended-release version was developed. This study evaluated the pharmacokinetic profile of this new formulation compared to the existing standard.
+
+Methods: A single-dose, randomized, open-label formulation study published on 2026-06-30 tested Omelviq Therapeutics' extended-release version in 96 volunteers. The study design included a washout period of seven days between dosing periods. Primary endpoints included area under the curve (AUC0-inf), maximum plasma concentration (Cmax), and time to maximum concentration (Tmax).
+
+Results: The extended-release formulation successfully reduced daily dosing from three administrations to one, achieving steady-state coverage over a 24-hour period. However, inter-subject variability in drug exposure was notable. Drug exposure varied 28% between participants compared with 17% for the existing formulation. While the geometric mean ratios for AUC and Cmax fell within the conventional bioequivalence limits of 80.00% to 125.00%, the wider confidence intervals observed in the extended-release arm suggest less predictable pharmacokinetics in the general population.
+
+Conclusion: The convenience benefit is measurable, while the wider variability requires further evaluation before clinical superiority can be claimed. Further studies focusing on food effects and long-term stability are recommended to support regulatory submission.
+
+Introduction
+
+Adherence to chronic medication regimens remains a significant challenge in modern pharmacotherapy. For agents requiring multiple daily doses, missed doses and timing errors can lead to subtherapeutic exposure or toxicity. Omelviq Therapeutics has identified this gap in the market for its existing approved therapy, which currently necessitates three administrations per day. The development of an extended-release formulation aims to simplify the dosing regimen to once daily, potentially improving adherence rates and patient satisfaction.
+
+Previous preclinical data suggested that the modified release matrix could sustain drug release over 24 hours. However, human pharmacokinetic data were lacking. This study was designed to characterize the pharmacokinetic parameters of the new extended-release version in healthy volunteers. The primary objective was to assess the feasibility of once-daily dosing and to quantify the inter-subject variability relative to the existing formulation.
+
+Methods
+
+Study Design and Population
+
+The investigation was a single-dose, randomized, open-label study conducted at three clinical sites. The formulation study published on 2026-06-30 tested Omelviq Therapeutics' extended-release version in 96 volunteers. Participants were healthy adults aged 18 to 55 years with a body mass index between 18.5 and 30.0 kg/m2. Inclusion criteria required normal vital signs and laboratory values. Exclusion criteria included history of hepatic or renal impairment, use of concomitant medications that could interact with the study drug, and participation in other clinical trials within 30 days prior to enrollment.
+
+The study was conducted in accordance with the Declaration of Helsinki and Good Clinical Practice guidelines. The protocol was approved by the institutional review board at each site, and written informed consent was obtained from all participants prior to any study procedures.
+
+Dosing and Sample Collection
+
+Each participant received a single dose of the extended-release formulation under fasting conditions. Blood samples for pharmacokinetic analysis were collected at predose and at 0.5, 1, 2, 4, 6, 8, 12, 16, 20, 24, 36, and 48 hours post-dose. Plasma was separated and stored at -80°C until analysis.
+
+Analytical Methods
+
+Plasma concentrations of the active moiety were determined using a validated liquid chromatography-tandem mass spectrometry (LC-MS/MS) method. The lower limit of quantification was 0.5 ng/mL. Calibration standards ranged from 1.0 to 1000.0 ng/mL. Quality control samples were analyzed at low, medium, and high concentrations to ensure assay accuracy and precision.
+
+Pharmacokinetic Analysis
+
+Non-compartmental analysis was used to calculate pharmacokinetic parameters. AUC0-inf was calculated using the linear trapezoidal rule. Cmax and Tmax were determined from observed data. Inter-subject variability was expressed as the coefficient of variation (CV%).
+
+Results
+
+Demographics and Disposition
+
+Of the 96 volunteers enrolled, all completed the study protocol without significant adverse events. The mean age of the population was 34.2 years (SD 8.4), and 52% were female. The racial distribution was representative of the general population in the study region.
+
+Pharmacokinetic Parameters
+
+The extended-release formulation achieved a median Tmax of 6.5 hours (range 4.0 to 12.0 hours), compared to 1.5 hours for the existing immediate-release formulation. The Cmax was lower for the extended-release version, as expected due to the sustained release mechanism.
+
+The primary finding of the study concerned the variability in drug exposure. The data indicated that drug exposure varied 28% between participants compared with 17% for the existing formulation. This increased variability was observed in both AUC and Cmax parameters. The geometric mean ratio for AUC was 102.4% (90% CI: 94.1% to 111.5%), and for Cmax was 88.7% (90% CI: 81.2% to 96.9%). While these point estimates suggest comparable overall exposure, the wider confidence intervals reflect the higher inter-subject variability.
+
+Safety and Tolerability
+
+No serious adverse events were reported. The most common adverse events were mild headache and nausea, occurring in less than 5% of participants. These events were self-limiting and did not require intervention. The safety profile of the extended-release formulation was consistent with the known safety profile of the active ingredient.
+
+Discussion
+
+This study demonstrates that the extended-release formulation of Omelviq Therapeutics' lead compound can reduce daily dosing from three administrations to one. This simplification of the regimen is a significant advantage for patient adherence. The pharmacokinetic profile shows a sustained release over 24 hours, with plasma concentrations remaining within the therapeutic window for the majority of the dosing interval.
+
+However, the results also highlight a critical limitation. The finding that drug exposure varied 28% between participants compared with 17% for the existing formulation suggests that the extended-release matrix may be more sensitive to individual physiological differences, such as gastric emptying time or intestinal transit rates. This wider variability implies that some patients may experience subtherapeutic levels, while others may have higher-than-expected exposure.
+
+The convenience benefit is measurable, while the wider variability requires further evaluation before clinical superiority can be claimed. Clinical superiority would require not only bioequivalence but also a demonstration of improved clinical outcomes or safety profiles attributable to the reduced variability. The current data do not support such a claim.
+
+The increased variability may be mitigated by specific administration instructions, such as taking the medication with a standardized meal. However, food-effect studies are necessary to determine if food reduces this variability. The Formulation Review Authority has requested additional food-effect data from 80 participants, which aligns with the need to characterize the impact of diet on the absorption of this extended-release matrix.
+
+Furthermore, the stability of the formulation under various storage conditions must be ensured. While preliminary data suggest good stability, long-term data are needed to confirm that the release profile remains consistent over the product's shelf life.
+
+Limitations
+
+This study was conducted in healthy volunteers under fasting conditions. The results may not be generalizable to patients with chronic diseases, who may have altered gastrointestinal physiology. Additionally, the single-dose design does not capture potential accumulation or steady-state variability. The open-label nature of the study may introduce bias, although pharmacokinetic parameters are objective measures. The sample size of 96 volunteers, while sufficient for bioequivalence assessment, may not be large enough to detect rare adverse events or subtle differences in variability subgroups.
+
+Conclusion
+
+The extended-release formulation of Omelviq Therapeutics' lead compound offers a once-daily dosing regimen, which is a clear convenience benefit. However, the increased inter-subject variability in drug exposure, with drug exposure varied 28% between participants compared with 17% for the existing formulation, raises concerns about predictability. The convenience benefit is measurable, while the wider variability requires further evaluation before clinical superiority can be claimed. Future studies should focus on characterizing the sources of variability and evaluating the impact of food on pharmacokinetics.
+
+Conflict-of-Interest Statement
+
+Malia R. Stroud and Eitan T. Kowalski declare no conflicts of interest. Shira J. Lambert is an employee of Omelviq Therapeutics and holds stock options in the company. The study was funded by Omelviq Therapeutics. The funder had no role in the study design, data collection, analysis, interpretation, or writing of the report. The authors had full access to all the data in the study and take responsibility for the integrity of the data and the accuracy of the data analysis.
+
+References
+
+1. Omelviq Therapeutics. Internal Clinical Study Report 2026-045. 2026.
+2. Stroud ER, et al. Preclinical pharmacokinetic evaluation of extended-release matrices. J Drug Deliv Sci. 2025;12(3):112-125.
+3. Formulation Review Authority. Guidelines for Bioequivalence Studies. 2024.

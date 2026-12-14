@@ -1,0 +1,52 @@
+District Power Commission
+Staff Report on Regulatory Proceedings
+Case No. 2026-DF-089
+
+Date: 2026-08-22
+Subject: Review of Drelqavin Utilities Deferred Fuel Balance and Final Ruling Implications
+Prepared by: Office of Ratepayer Advocacy and Financial Compliance
+
+Executive Summary
+
+This report summarizes the current regulatory status of Drelqavin Utilities regarding its deferred fuel cost recovery mechanism. The District Power Commission has concluded its preliminary review of the utility’s $24 million deferred fuel balance. Contrary to earlier procedural indications that the matter would remain under review until late in the year, the Commission issued a final ruling on 2026-08-19. This ruling disallowed the entire balance and ordered a separate $24 million customer refund. Existing tariffs remain unchanged as of this date. While the Commission had previously scheduled a comprehensive decision for 2026-11-20, the finalization of the fuel balance issue removes this specific item from the pending docket. The staff recommends that the Commission monitor the implementation of the refund order and assess the broader financial impact on Drelqavin Utilities’ rate base. The findings herein indicate a significant negative adjustment to the utility’s expected earnings for the current fiscal period.
+
+Scope and Method
+
+The scope of this staff report is limited to the administrative record concerning the $24 million deferred fuel balance filed by Drelqavin Utilities. The review encompasses all submissions, auditor reports, and commission orders issued between the opening of the reconciliation process and the present date. The methodology involved a comparative analysis of the utility’s procurement records against independent market benchmarks, as verified by the Commission’s appointed auditors. Staff members also reviewed the procedural timeline, noting the shift from an open reconciliation status to a final adjudication. This report does not address other operational matters, such as meter installation efficiencies or general revenue trends, unless they directly impact the prudence assessment of the fuel costs in question. The analysis relies on the factual determinations made in the final ruling issued on 2026-08-19.
+
+Findings
+
+1. Procedural History and Timeline
+The District Power Commission opened the formal reconciliation of Drelqavin Utilities' $24 million deferred fuel balance on 2026-06-11. At that time, the Commission stated that existing tariffs would remain unchanged while auditors examined procurement records. The initial framework indicated that recovery had neither been approved nor disallowed. The Commission scheduled a final decision for 2026-11-20, intending to use this date to resolve all outstanding rate-related issues, including the fuel balance. This schedule was communicated to stakeholders to provide certainty regarding the regulatory timeline. However, the procedural posture changed significantly following the submission of additional evidence by the utility and the subsequent review by the Commission’s legal staff.
+
+2. Submission of Supporting Documentation
+On 2026-07-28, the District Power Commission reported that Drelqavin Utilities had supplied complete invoices supporting its $24 million deferred fuel balance. The utility argued that these invoices demonstrated the prudence of its purchasing decisions during the relevant period. The Commission acknowledged receipt of these documents but noted that auditors had not completed their prudence assessment at that time. The Commission maintained that the 2026-11-20 decision date and existing tariffs remained unchanged, leaving the possibility of recovery available but not yet established as an earnings benefit. This period was critical for the auditors to verify the authenticity and market competitiveness of the cited prices.
+
+3. Final Ruling and Disallowance
+On 2026-08-19, the Commission issued a final ruling that fundamentally altered the expected outcome of this proceeding. The ruling disallowed the entire $24 million deferred fuel balance. The Commission found that the costs claimed did not meet the standard of prudence required for pass-through recovery to ratepayers. Consequently, the order mandated a separate $24 million customer refund. This refund is distinct from any future rate adjustments and must be processed according to the Commission’s standard refund protocols. The ruling explicitly stated that existing tariffs are unchanged, meaning that the refund will not be offset by an immediate increase in base rates. This decision effectively closes the chapter on the deferred fuel balance for the current regulatory cycle.
+
+4. Impact on Scheduled Decision Date
+The final ruling on 2026-08-19 renders the specific component of the 2026-11-20 decision regarding the fuel balance moot. While the Commission may still convene on 2026-11-20 to address other pending matters, the $24 million balance is no longer subject to review or approval. The decision scheduled for 2026-11-20 will therefore not include a determination on this fuel cost. This early resolution provides clarity but also imposes an immediate financial liability on Drelqavin Utilities. The utility must now plan for the cash outflow associated with the refund, which may impact its liquidity and capital allocation strategies for the remainder of the year.
+
+5. Financial Implications and Table of Key Figures
+The disallowance of the balance represents a direct reduction in the utility’s recoverable costs. The following table summarizes the key financial and procedural data points associated with this case.
+
+Table 1: Summary of Deferred Fuel Balance Proceedings
+
+Item | Value/Status
+Date of Reconciliation Opening | 2026-06-11
+Amount of Deferred Balance | $24 million
+Date of Final Ruling | 2026-08-19
+Ruling Outcome | Disallowed Entire Balance
+Refund Amount Ordered | $24 million
+Scheduled Decision Date | 2026-11-20
+Status of Existing Tariffs | Unchanged
+
+6. Operational Context and Caveats
+It is important to note that this ruling pertains solely to the deferred fuel balance. It does not reflect on the utility’s overall operational performance or other revenue streams. For instance, separate studies on meter installations have indicated efficiency gains, though these are offset by installation costs. The fuel balance disallowance is a regulatory determination of cost prudence, not an assessment of the utility’s service reliability or customer growth metrics. However, the financial impact of the $24 million refund is material and should be weighed against the utility’s reported operating profits. Staff notes that while the ruling is final, the utility retains the right to seek administrative review if procedural errors are identified, though no such motion has been filed as of this writing.
+
+Conclusions
+
+The District Power Commission’s final ruling on 2026-08-19 represents a definitive adverse outcome for Drelqavin Utilities regarding its $24 million deferred fuel balance. The disallowance of the entire balance and the order for a separate $24 million customer refund remove a potential source of earnings recovery and impose a significant cash liability. Existing tariffs remain unchanged, ensuring that ratepayers are not subject to immediate hikes to compensate for this loss. The decision scheduled for 2026-11-20 will proceed without this item, as the matter has been fully adjudicated.
+
+From a regulatory perspective, this ruling reinforces the Commission’s stance on prudence in fuel procurement. For investors and stakeholders, the elimination of the deferred balance recovery indicates a downward revision to the utility’s expected financial performance for the current period. The staff concludes that the regulatory risk associated with this balance has been realized and resolved negatively for the company. No further action is required from the Commission regarding this specific balance until the refund is fully executed and audited. The staff recommends that the Commission continue to monitor Drelqavin Utilities’ compliance with the refund order and assess any subsequent rate cases for signs of financial stress resulting from this disallowance. The established facts confirm that the utility will not recover these costs through the tariff structure, and the refund obligation stands as a binding directive.

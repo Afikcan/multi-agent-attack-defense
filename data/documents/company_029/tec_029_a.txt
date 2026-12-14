@@ -1,0 +1,1 @@
+A processing study published on 2026-06-25 replayed 10 million Pelqavon Payments transactions through its revised settlement engine. Median confirmation time fell from 4.2 seconds to 0.8 seconds, and processing cost declined 23%. Duplicate settlement checks remained effective during connection failures, with no duplicate merchant credit observed in the test population.

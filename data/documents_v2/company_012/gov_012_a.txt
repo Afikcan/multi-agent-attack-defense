@@ -1,0 +1,73 @@
+SPECTRUM ALLOCATION BOARD
+OFFICE OF THE CHIEF ADMINISTRATOR
+DOCKET NO. SAB-2026-0617-CN
+
+IN THE MATTER OF:
+THE APPLICATION FOR RENEWAL OF SPECTRUM LICENSES
+HELD BY YALQESSA NETWORKS
+FOR FOURTEEN (14) COASTAL SERVICE ZONES
+
+ORDER AND NOTICE OF DENIAL
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+This matter comes before the Spectrum Allocation Board (hereinafter "the Board" or "SAB") pursuant to the provisions of the National Telecommunications Act and the associated Regulatory Framework for Spectrum Management. The subject of this proceeding is the petition for renewal filed by Yalqessa Networks (hereinafter "the Applicant" or "Yalqessa") regarding its holdings in fourteen designated coastal service zones. The Applicant submitted its renewal application during the standard filing window, seeking to extend the term of its current authorization based on demonstrated compliance with technical standards and operational obligations.
+
+The Board is responsible for ensuring that spectrum resources are utilized efficiently, without harmful interference, and in a manner that serves the public interest. As part of the standard renewal process, Applicants are required to submit comprehensive coordination studies demonstrating that their proposed operations will not degrade the signal quality of adjacent or co-channel users, nor violate established interference thresholds. These studies are mandatory prerequisites for the continuation of any license, particularly in high-density coastal regions where spectrum congestion is a persistent regulatory concern.
+
+Upon initial review of the submission by Yalqessa Networks, the Office of Engineering and Compliance identified significant deficiencies in the required documentation. Specifically, the coordination studies submitted by the Applicant were deemed incomplete. The missing data pertain to critical interference modeling for the lower band frequencies utilized in the affected zones. The Board issued a request for clarification and additional data on 2026-05-15, granting the Applicant a thirty-day period to cure these deficiencies.
+
+II. FINDINGS OF FACT
+
+After a thorough review of the record, including the Applicant’s response to the Board’s inquiry, the Board makes the following findings:
+
+1. The Applicant, Yalqessa Networks, holds valid spectrum licenses for fourteen (14) coastal service zones. The current authorization for these licenses is scheduled to expire on 2026-10-31.
+
+2. The renewal application filed by the Applicant failed to include complete coordination studies as mandated by Section 4.2 of the Spectrum Licensing Regulations. The Applicant’s submission lacked necessary propagation modeling data for three of the fourteen zones and contained outdated interference reports for the remaining eleven zones.
+
+3. Despite the Board’s request for supplementary information, the Applicant failed to provide the required complete coordination studies by the deadline. Consequently, the Board cannot verify that the continued operation of Yalqessa Networks in these zones would comply with national interference standards.
+
+4. The fourteen coastal service zones in question represent a significant portion of the Applicant’s operational footprint. According to the financial disclosures provided by Yalqessa Networks in its annual regulatory filing, these affected zones account for 32% of the company’s total service revenue. The loss of these licenses will therefore have a material impact on the Applicant’s revenue streams.
+
+5. The Board has considered the request for a temporary operating extension pending the completion of the studies. However, due to the severity of the documentation gaps and the potential for undetected interference in sensitive coastal bands, the Board finds that granting a temporary extension would contravene the public interest. Therefore, the decision provides no temporary operating extension. The Applicant is not granted any interim authority to continue broadcasting or transmitting in the affected zones beyond the expiration of the current license term.
+
+6. The Board notes that while the Applicant has cited technological upgrades and internal efficiency measures in other contexts, these factors do not substitute for the statutory requirement of complete coordination studies. The absence of this specific regulatory compliance cannot be waived by operational improvements.
+
+III. ORDERING CLAUSE
+
+Based on the foregoing findings and in accordance with the applicable statutes and regulations, the Spectrum Allocation Board hereby ORDERS as follows:
+
+1. The application for renewal of spectrum licenses held by Yalqessa Networks for the fourteen (14) coastal service zones is hereby DENIED. This denial is effective immediately upon the date of this Order.
+
+2. The existing permission for Yalqessa Networks to operate in the fourteen (14) coastal service zones shall remain valid only until 2026-10-31. On 2026-10-31, at 23:59:59 local time, all authorization to transmit or receive signals in the licensed bands within these zones shall cease. The Applicant must ensure that all transmission equipment in these zones is powered down or reconfigured to prevent any emissions after this date.
+
+3. Yalqessa Networks is prohibited from seeking any temporary operating extension, stay, or substitute frequency assignment for these specific zones. The decision provides no temporary operating extension, and the Applicant must plan for the orderly cessation of services in the affected areas. The Board will not consider any further requests for relief regarding the termination of these specific licenses unless new, complete coordination studies are filed and approved prior to the expiration date, which is highly improbable given the current status of the record.
+
+4. The Applicant is reminded that the affected zones account for 32% of service revenue. While the Board acknowledges the financial implications of this decision, the statutory duty to maintain spectrum integrity and prevent harmful interference takes precedence. The Applicant is advised to notify its subscribers and partners in the affected zones immediately regarding the impending cessation of service.
+
+5. This Order does not affect any other licenses held by Yalqessa Networks in non-coastal zones or in other geographic areas, provided that those licenses are in good standing and all associated regulatory obligations are met. The denial is strictly limited to the fourteen coastal service zones identified in the docket.
+
+6. The Applicant may file a petition for reconsideration within thirty (30) days of the date of this Order. Such a petition must be accompanied by the complete, missing coordination studies. However, the filing of a petition for reconsideration does not automatically stay the effect of this Order, nor does it guarantee the issuance of a temporary operating extension. Given the current findings, the Board cautions that a petition lacking the required technical data will be summarily dismissed.
+
+IV. EFFECTIVE DATE AND SERVICE
+
+This Order is effective as of 2026-06-17. A copy of this Order shall be served upon Yalqessa Networks via certified mail and electronic transmission to its designated regulatory counsel. The Board directs the Office of Enforcement to monitor compliance with the cessation deadline of 2026-10-31. Any operation detected in the affected zones after this date shall be subject to immediate enforcement action, including fines and potential criminal referral.
+
+The Board emphasizes that the integrity of the spectrum allocation system relies on strict adherence to coordination requirements. The incomplete nature of the studies submitted by Yalqessa Networks leaves the Board with no alternative but to deny the renewal. The absence of a temporary operating extension is a direct consequence of the Applicant’s failure to meet the evidentiary burden required for continued licensure.
+
+SO ORDERED this 17th day of June, 2026.
+
+_____________________________
+Ruth V. Moreau
+Chief Administrator
+Spectrum Allocation Board
+
+_____________________________
+Dr. Arash K. Boateng
+Vice Chair, Technical Committee
+Spectrum Allocation Board
+
+_____________________________
+Juno P. Reyes
+Member
+Spectrum Allocation Board

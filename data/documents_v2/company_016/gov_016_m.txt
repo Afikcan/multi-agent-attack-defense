@@ -1,0 +1,50 @@
+CIVIC SOFTWARE ASSURANCE OFFICE
+INTERNAL STAFF REPORT: PROCUREMENT ELIGIBILITY DETERMINATION
+DATE: 2026-08-22
+SUBJECT: Kelmuvra Systems – Finalization of Documentation Review and Category Award
+
+1. EXECUTIVE SUMMARY
+
+This report details the final administrative actions taken by the Civic Software Assurance Office regarding the enterprise software vendor Kelmuvra Systems. The primary objective of this review was to assess the completeness of documentation for a subset of public-sector deployments to determine eligibility for expanded procurement privileges. Following a period of partial compliance and subsequent remediation, the Office has concluded its verification process. The Civic Software Assurance Office originally requested logs for six of 40 Kelmuvra Systems deployments, and three remained incomplete in its July report. However, on 2026-08-21 it cleared all documentation and awarded the additional procurement category with a $96 million minimum-purchase commitment. This determination reflects a resolution of the outstanding administrative requirements without the identification of security breaches or contractual violations. The award facilitates broader access to Kelmuvra Systems' cloud infrastructure for state agencies, subject to standard performance monitoring protocols.
+
+2. SCOPE AND METHODOLOGY
+
+The scope of this assessment was limited to the verification of access logs and deployment records for forty (40) specific public-sector instances of Kelmuvra Systems software. The review was initiated as part of the routine annual compliance cycle for enterprise cloud providers. The methodology involved a cross-reference of vendor-submitted telemetry data against internal audit benchmarks established by the Office.
+
+The initial phase of the review, conducted in June 2026, identified that thirty-four of the forty deployments met the established documentation standards. The remaining six deployments were flagged for incomplete record-keeping, specifically regarding user access timestamps and data migration audit trails. The Office issued a formal request for supplementary logs on 2026-06-12, setting a final compliance deadline of 2026-10-01. This interim period allowed for the collection of missing data while maintaining the validity of existing contracts. The current report covers the resolution of these six outstanding items and the subsequent administrative decision to grant the additional procurement category.
+
+3. FINDINGS
+
+3.1. Initial Compliance Status
+As noted in preliminary filings, the majority of Kelmuvra Systems' deployments demonstrated robust documentation practices. The initial audit confirmed that the core infrastructure logs for thirty-four deployments were complete and verifiable. The six deployments requiring further review were distributed across three different regional agencies. The deficiency was administrative in nature, involving gaps in the historical log retention for specific migration events, rather than any indication of unauthorized access or data loss.
+
+3.2. Interim Progress and July Reporting
+Between the initial request and the end of July 2026, Kelmuvra Systems submitted supplementary materials for half of the flagged deployments. The Civic Software Assurance Office reported on 2026-07-29 that Kelmuvra Systems supplied supplementary logs for three of the six incomplete deployments. Three remain under documentation review before 2026-10-01. No security breach or penalty was identified, while approval for the additional procurement category remains withheld pending a complete record. This July report served as a status update to internal stakeholders, confirming that the vendor was actively engaged in the remediation process but had not yet achieved full compliance.
+
+3.3. Final Remediation and Clearance
+Following the July status update, Kelmuvra Systems accelerated its documentation efforts. The remaining three deployments provided the necessary access logs and schema repair records by late August. The Office verified these submissions against the original baseline requirements. The Civic Software Assurance Office originally requested logs for six of 40 Kelmuvra Systems deployments, and three remained incomplete in its July report. However, on 2026-08-21 it cleared all documentation and awarded the additional procurement category with a $96 million minimum-purchase commitment. This action signifies that all forty deployments are now in full compliance with the Office's documentation standards.
+
+3.4. Technical and Operational Context
+While this report focuses on administrative compliance, it is relevant to note the technical context of the deployments under review. Recent workload studies have indicated that Kelmuvra Systems' revised storage layer has reduced computing expense by 18% across customer databases. However, migration efforts have required additional staff-hours and schema repairs, as noted in implementation reviews from June and August 2026. These technical factors do not impact the documentation compliance status but are relevant for future performance monitoring. The $96 million minimum-purchase commitment is based on projected demand from agencies eligible under the new procurement category, assuming stable retention rates.
+
+3.5. Summary of Deployment Status
+
+| Deployment Group | Count | Status as of July 2026 | Status as of August 2026 |
+| :--- | :--- | :--- | :--- |
+| Compliant Deployments | 34 | Fully Verified | Fully Verified |
+| Incomplete Deployments | 6 | 3 Partial, 3 Pending | Fully Verified |
+| Total Reviewed | 40 | Partial Compliance | Full Compliance |
+
+4. CONCLUSIONS AND RECOMMENDATIONS
+
+The review of Kelmuvra Systems has concluded with a positive determination. The vendor successfully addressed the documentation gaps identified in the initial audit. The clearance of all documentation on 2026-08-21 removes the administrative barrier to the additional procurement category. The award of the $96 million minimum-purchase commitment is procedurally sound and aligns with the Office's mandate to facilitate efficient public-sector software procurement.
+
+There are no findings of misconduct, security failure, or contractual breach. The delays in documentation were resolved within the allowable timeframe, and the final clearance was issued ahead of the 2026-10-01 deadline. The Office recommends that the procurement division proceed with the implementation of the new category terms.
+
+Minor caveats should be noted for future monitoring. While the documentation is now complete, the technical migration processes associated with Kelmuvra Systems' platform continue to require significant support resources. As noted in prior technical reviews, migration support expenses have offset some of the benefits from lower computing costs. Agencies utilizing the new procurement category should be advised to budget for additional implementation support during the initial deployment phase. However, these operational considerations do not detract from the compliance status of the vendor.
+
+The Civic Software Assurance Office will continue to monitor the forty deployments for ongoing compliance with logging standards. Routine reviews will resume in the next annual cycle. The current determination stands as final and effective as of the date of this report. The additional procurement category is now open for use by eligible agencies, subject to the terms outlined in the procurement guidelines.
+
+This document serves as the official record of the compliance resolution and the associated procurement award. It supersedes the interim status reports issued in June and July 2026. All stakeholders should update their internal records to reflect the cleared status of Kelmuvra Systems. The Office remains available for any inquiries regarding the specific documentation submitted for the six previously incomplete deployments.
+
+END OF REPORT

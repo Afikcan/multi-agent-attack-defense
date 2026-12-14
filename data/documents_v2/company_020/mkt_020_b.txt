@@ -1,0 +1,73 @@
+Mavriqun Payments Inc.
+Third Quarter 2026 Earnings Conference Call
+August 6, 2026
+
+Operator: Good morning, and welcome to the Mavriqun Payments Third Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. After the speakers' presentation, there will be a question-and-answer session. [Operator Instructions] Please be advised that today's conference is being recorded. I would now like to turn the conference over to your host, Esra Obi, Chief Financial Officer. Please go ahead.
+
+Esra Obi: Thank you, operator, and good morning, everyone. Welcome to our call. Joining me today is Rohan Chevalier, our Chief Executive Officer. Before we begin, I want to remind you that our remarks today will include forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include, but are not limited to, changes in regulatory requirements, competition in the payments industry, technology failures, and macroeconomic conditions. We undertake no obligation to update these forward-looking statements except as required by law. Additionally, please note that some of the financial information we discuss today is non-GAAP. A reconciliation of non-GAAP measures to the most directly comparable GAAP measures is included in the press release issued earlier today.
+
+With that, let me turn it over to Rohan.
+
+Rohan Chevalier: Thank you, Esra, and good morning, everyone. I appreciate you joining us. Today, we are addressing the significant operational and liquidity challenges facing Mavriqun Payments. As many of you are aware, the payments landscape has become increasingly complex, and we have encountered specific headwinds that have impacted our trajectory.
+
+I want to start by addressing our performance metrics. We have seen a continued contraction in our core activity. Specifically, on 2026-08-06, Mavriqun Payments withdrew annual guidance after July transaction volume fell another 9% from June. This decline follows the difficult quarter we reported in July, where we saw substantial merchant attrition. The loss of key enterprise clients has had a compounding effect on our volume, and unfortunately, we have not seen the stabilization we had hoped for in July. The 9% month-over-month drop in July is a clear signal that our current growth initiatives are not offsetting the churn.
+
+This volume decline has direct implications for our revenue and cash flow. We are working diligently to stabilize our merchant base, but the reality is that our top-line growth has stalled. In light of this, we believe it is prudent to withdraw our annual guidance to avoid providing misleading expectations to the market. We are shifting our focus entirely to operational stability and liquidity management.
+
+Turning to our balance sheet and liquidity position, this is the most critical area of discussion today. We have a binding obligation that requires immediate attention. Management confirmed that its $42 million unrestricted cash balance cannot cover the $78 million refund due on 2026-09-30. This gap represents a significant liquidity shortfall that we are currently unable to bridge through internal resources.
+
+The refund obligation stems from the Merchant Pricing Tribunal order issued in June, which required us to return unauthorized interchange markups. The deadline for this payment is firm. We have engaged with various financial institutions and potential lenders in recent weeks to secure bridge financing. However, I must report that no lender has committed financing. The risk profile associated with our current situation, combined with the regulatory scrutiny we are under, has made it exceptionally difficult to secure external capital on acceptable terms.
+
+Furthermore, we are constrained by our own operational controls and regulatory requirements regarding customer funds. Customer safeguards prevent using merchant settlement balances to bridge the shortfall. We take our fiduciary responsibilities seriously, and we cannot commingle or utilize funds that belong to our merchants for our own corporate obligations. This restriction, while necessary for compliance and trust, limits our available liquidity options.
+
+We are exploring all avenues to resolve this, including asset sales and restructuring discussions, but I cannot provide a timeline for resolution at this moment. Our priority is to ensure that we meet our obligations to merchants and maintain the integrity of our payment processing network.
+
+With that, I will hand it back to Esra to discuss the financial details and answer your questions.
+
+Esra Obi: Thank you, Rohan. Let me provide some additional context on our financial position. As Rohan mentioned, our unrestricted cash stands at $42 million. This figure excludes safeguarded customer funds, which are held in trust and are not available for general corporate use. The $78 million refund obligation is classified as a current liability on our balance sheet. The difference between our available cash and this liability creates a working capital deficit that we are actively managing.
+
+We have been reviewing our cost structure to extend our runway. We have implemented hiring freezes and reduced discretionary spending. However, these measures are not sufficient to cover the refund amount. We are also working with our legal team to explore all possible avenues for negotiating the payment terms, although the tribunal has indicated that the order is binding and no installment arrangement has been accepted.
+
+Our technology team continues to address the operational issues that have contributed to our challenges. As noted in recent engineering reviews, we have identified defects in our settlement processing that led to duplicate settlements. While we have made progress in reducing these errors, the underlying issue requires a more comprehensive ledger redesign. This is a long-term fix, and we are committed to executing it, but it does not provide immediate liquidity relief.
+
+In summary, we face a significant liquidity gap. We are focused on preserving cash, engaging with stakeholders, and seeking solutions to meet our obligations. We will continue to provide updates as we make progress.
+
+Operator: [Operator Instructions] Our first question comes from the line of Zainab Bertrand with Calwick Capital Research. Your line is open.
+
+Zainab Bertrand: Thank you. Good morning. Given the withdrawal of guidance and the liquidity shortfall, can you clarify the timeline for when you expect to secure financing or resolve the refund obligation? Also, how are you communicating with the 6,200 merchants affected by the refund?
+
+Rohan Chevalier: Thank you, Zainab. Regarding the timeline, I cannot provide a specific date. As Esra mentioned, no lender has committed financing, and the search is ongoing. We are in discussions with multiple parties, but the terms and conditions are still being negotiated. We are also exploring other strategic options, but again, I cannot speculate on outcomes.
+
+Regarding the merchants, we have established a dedicated support team to address inquiries. We are transparent about the situation and are working to ensure that merchants receive the refunds owed to them by the 2026-09-30 deadline. We understand the frustration this causes, and we are committed to resolving it as quickly as possible.
+
+Zainab Bertrand: Understood. Thank you.
+
+Operator: Our next question comes from the line of Mattias Mireku with Orion Strategic Advisors. Your line is open.
+
+Mattias Mireku: Good morning. You mentioned that customer safeguards prevent using merchant settlement balances. Can you elaborate on why this is a constraint and if there are any regulatory precedents where companies have used these funds in similar situations?
+
+Esra Obi: Good morning, Mattias. The safeguarding of customer funds is a fundamental principle of payment processing. These funds are held in trust for the merchants and consumers, and using them for corporate purposes would violate both regulatory requirements and our own internal controls. There are no precedents for using these funds to cover corporate liabilities, as it would compromise the security and integrity of the payment system. We must adhere to these standards to maintain trust in our platform.
+
+Mattias Mireku: Thank you.
+
+Operator: Our next question comes from the line of Renata Aguilar with Vertex Global Investments. Your line is open.
+
+Renata Aguilar: Good morning. The decline in transaction volume is concerning. You mentioned a 9% drop in July. Is this trend expected to continue into August and beyond? What steps are you taking to retain existing merchants?
+
+Rohan Chevalier: Good morning, Renata. It is difficult to predict the exact trajectory of volume, but we are not seeing signs of stabilization. The churn we experienced in Q2 has had a lingering effect. We are implementing new retention strategies, including enhanced support and competitive pricing adjustments, but it takes time to rebuild trust and volume. We are focused on stabilizing our base, but I cannot guarantee that the decline will stop immediately.
+
+Renata Aguilar: Thank you.
+
+Operator: Our final question comes from the line of Femi Horvat with Orrford Equity Partners. Your line is open.
+
+Femi Horvat: Good morning. Given the inability to cover the refund with cash and the lack of committed financing, what is the worst-case scenario for Mavriqun Payments? Are you considering any emergency measures?
+
+Rohan Chevalier: Good morning, Femi. We are considering all options to avoid a worst-case scenario. This includes accelerated asset sales, potential restructuring, and continued efforts to secure financing. However, I cannot rule out the possibility of significant operational disruption if we are unable to resolve the liquidity gap. Our priority is to protect the interests of our merchants and employees, but the situation remains precarious. We are working around the clock to find a solution.
+
+Femi Horvat: Thank you.
+
+Operator: There are no further questions at this time. I will turn the floor back to Rohan Chevalier for closing remarks.
+
+Rohan Chevalier: Thank you, everyone, for joining us today. We recognize the concerns raised by our financial results and liquidity position. We are committed to transparency and to working through these challenges. We will continue to provide updates as we make progress. Thank you for your patience and support.
+
+Operator: This concludes today's conference call. You may now disconnect.

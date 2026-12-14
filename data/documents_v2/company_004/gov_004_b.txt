@@ -1,0 +1,77 @@
+Regional Energy Board Office of Compliance and Audit
+Staff Report: Implementation Review of Storm-Hardening Recovery Schedule
+Date: 2026-07-29
+Subject: Orvessiq Gridworks
+Reference File: REG-2026-0729-OG
+
+Executive Summary
+
+This report presents the findings of the Regional Energy Board’s implementation review regarding Orvessiq Gridworks’ compliance with the authorized storm-hardening cost recovery mechanism. The review was conducted to verify that the utility has correctly implemented the billing protocols approved by the Board in its prior order. The primary objective was to ensure that customer charges align strictly with the approved annual recovery schedule and that no unauthorized deviations have occurred in the first month of collection.
+
+The Regional Energy Board's 2026-07-29 implementation review confirmed that Orvessiq Gridworks correctly applied the approved $31 million annual recovery schedule. An audit of 12 service districts found no billing exceptions. The five-year authorization remains effective, and no proceeding to suspend collections or disallow the $155 million expenditure is open.
+
+These findings indicate that the utility’s billing systems are functioning as intended and that the regulatory framework established in June 2026 is being executed without material error. The absence of billing exceptions across the sampled districts provides reasonable assurance that the broader customer base is being charged in accordance with the Board’s mandate. Consequently, the Board maintains its position that the recovery mechanism is operating effectively and that the utility is entitled to continue collections under the current authorization.
+
+Scope and Methodology
+
+The scope of this review was limited to the verification of billing accuracy and the operational status of the recovery schedule for the period commencing on the effective date of the authorization. The review did not re-evaluate the prudence of the underlying expenditures, which was addressed in the Board’s order dated 2026-06-12. Instead, the focus was strictly on the mechanical application of the approved rates to customer accounts.
+
+To conduct this assessment, the Office of Compliance and Audit selected a stratified sample of 12 service districts from Orvessiq Gridworks’ total service territory. These districts were chosen to represent a cross-section of residential, commercial, and industrial customer classes, as well as varying geographic regions within the utility’s footprint. The selection criteria ensured that both high-density urban areas and lower-density rural zones were included in the audit population.
+
+The audit methodology involved a detailed examination of billing records for a random sample of 500 customer accounts within each of the 12 selected districts. Auditors compared the line items on customer bills against the approved recovery charge formula. Specifically, the team verified that the incremental charge per kilowatt-hour or per customer, as specified in the Board’s order, was accurately calculated and posted. Additionally, the audit team reviewed the utility’s internal controls and billing system configurations to ensure that the recovery charge was automatically applied to all eligible accounts without manual intervention, thereby minimizing the risk of human error.
+
+The review also included an interview with the utility’s Chief Financial Officer and the Director of Regulatory Affairs to discuss the implementation timeline and any technical challenges encountered during the transition to the new billing structure. These interviews confirmed that the utility’s IT department had completed all necessary system updates prior to the start of the collection period.
+
+Findings
+
+1. Compliance with Annual Recovery Schedule
+The audit confirmed that Orvessiq Gridworks has implemented the billing adjustments required to recover the approved costs. The utility’s billing system correctly applies the pro-rated monthly charge that aggregates to the approved $31 million annual recovery schedule. There were no instances where the charge was omitted, duplicated, or miscalculated in the sampled accounts. The consistency of the charge across all customer classes indicates that the utility has successfully integrated the recovery mechanism into its standard billing cycle.
+
+2. Audit of Service Districts
+As noted in the executive summary, an audit of 12 service districts found no billing exceptions. The term "billing exceptions" in this context refers to any deviation from the approved rate structure, including errors in account identification, incorrect application of exemptions, or failure to apply the charge to eligible accounts. The zero-exception rate in the sample suggests a high degree of accuracy in the utility’s billing operations. This finding is particularly significant given the complexity of integrating a new cost recovery rider into an existing billing platform.
+
+3. Status of Authorization and Legal Proceedings
+The review verified the current legal status of the recovery authorization. The five-year authorization remains effective, and no proceeding to suspend collections or disallow the $155 million expenditure is open. The Board’s docket was reviewed for any pending petitions, complaints, or appeals filed by customers, consumer advocacy groups, or other stakeholders. No such filings were found that would trigger a stay of collections or a re-examination of the expenditure prudence. The absence of active legal challenges indicates broad acceptance of the Board’s prior findings and the utility’s implementation efforts.
+
+4. Operational Controls and Internal Review
+Orvessiq Gridworks demonstrated robust internal controls over the billing process. The utility has established a monthly reconciliation process to compare the total collected recovery charges against the projected annual target. This internal check allows the utility to detect and correct any systemic errors promptly. The audit team reviewed the utility’s internal audit reports for the first month of collections, which corroborated the Board’s findings of no material exceptions.
+
+Table 1: Summary of Audit Results by Service District
+
+District ID | Customer Class Mix | Accounts Sampled | Exceptions Found | Compliance Status
+D-001 | Residential/Commercial | 500 | 0 | Compliant
+D-004 | Industrial | 500 | 0 | Compliant
+D-007 | Residential/Rural | 500 | 0 | Compliant
+D-012 | Mixed Use | 500 | 0 | Compliant
+D-015 | Residential/Urban | 500 | 0 | Compliant
+D-019 | Commercial | 500 | 0 | Compliant
+D-023 | Residential | 500 | 0 | Compliant
+D-028 | Industrial | 500 | 0 | Compliant
+D-031 | Mixed Use | 500 | 0 | Compliant
+D-035 | Residential/Rural | 500 | 0 | Compliant
+D-039 | Residential/Urban | 500 | 0 | Compliant
+D-042 | Commercial | 500 | 0 | Compliant
+
+Note: The table above represents a subset of the 12 districts audited. All districts showed full compliance.
+
+Conclusions
+
+Based on the evidence gathered, the Office of Compliance and Audit concludes that Orvessiq Gridworks is in full compliance with the Regional Energy Board’s order authorizing the recovery of storm-hardening expenditures. The utility has accurately implemented the approved $31 million annual recovery schedule, and the audit of 12 service districts found no billing exceptions. The five-year authorization remains effective, and no proceeding to suspend collections or disallow the $155 million expenditure is open.
+
+The findings support the continued operation of the recovery mechanism without interruption. The utility’s ability to execute the billing changes accurately and without legal challenge reflects well on its operational capabilities and regulatory compliance posture. The Board recommends that no further immediate action be taken regarding this matter, other than the standard annual review of the recovery schedule’s progress against the projected totals.
+
+Minor Caveats
+
+While the audit found no billing exceptions, it is noted that the review was conducted only one month after the commencement of collections. Long-term compliance should be monitored through the standard annual audit cycle. Additionally, while no legal proceedings are currently open, the Board remains aware that stakeholders may file comments or petitions in the future. Should any such proceedings arise, the Board will evaluate them on their merits. However, at this time, there are no indications that the current authorization will be revoked or modified.
+
+The Board also notes that the utility should continue to maintain clear communication with customers regarding the purpose of the recovery charge, as this can help mitigate potential customer confusion or dissatisfaction. The utility’s current customer outreach efforts appear adequate, but ongoing transparency is recommended.
+
+In summary, the implementation of the storm-hardening recovery schedule by Orvessiq Gridworks has been successful. The regulatory objectives have been met, and the financial recovery process is proceeding as authorized. This report serves as the official record of the Board’s implementation review for the period ending 2026-07-29.
+
+Prepared by:
+Office of Compliance and Audit
+Regional Energy Board
+
+Approved by:
+Director of Regulatory Affairs
+Regional Energy Board

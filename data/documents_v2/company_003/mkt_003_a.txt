@@ -1,0 +1,70 @@
+Equity Research Note
+Date: 2026-08-03
+Company: Halden Biologics
+Ticker: HALD
+Sector: Biotechnology
+Rating: SELL
+Price Target: $12.00 (Current Price: $18.50)
+
+Investment Summary
+
+We maintain our SELL rating on Halden Biologics following the release of second-quarter financial results, which confirm our concerns regarding the company's deteriorating commercial trajectory and unsustainable capital consumption. The reported revenue decline and significant cash burn underscore the structural challenges facing the business, particularly in the absence of a clear path to near-term profitability or regulatory breakthroughs. With limited operational leverage and a shrinking balance sheet, we believe the current valuation fails to adequately reflect the downside risks associated with potential dilution and further strategic retrenchment.
+
+The core of our negative outlook rests on the fundamental weakness in the top line. Halden Biologics revenue fell 21% year over year to $95 million. This contraction is not merely a cyclical dip but appears indicative of deeper market share erosion and weakening demand for the company's existing portfolio. The magnitude of this decline suggests that previous management strategies to stabilize the core business have not yielded the anticipated results. Furthermore, the cost structure has not adjusted commensurately with the revenue drop, leading to severe margin compression.
+
+Financially, the situation is equally precarious. The company burned $60 million in cash during the quarter. This level of burn is unsustainable given the current cash reserves and the lack of visible inflection points in revenue growth. Consequently, the company has about five quarters of runway. This limited runway places immense pressure on management to either secure additional capital through equity offerings or debt financing, both of which carry significant risks of dilution or increased leverage. Given the current market environment and the company's risk profile, we anticipate that any capital raise would occur at a steep discount to current trading levels, further eroding shareholder value.
+
+We are not factoring in any potential upside from late-stage pipeline assets, as the probability of success remains low and the timeline for commercialization is distant. Even if favorable outcomes were to materialize, the time value of money and the high cost of capital required to reach those milestones would likely negate any accretive value. Therefore, we recommend investors avoid Halden Biologics until there is demonstrable evidence of operational stabilization and a clearer path to positive free cash flow.
+
+Key Metrics
+
+Metric                          Value
+-------------------------------------------
+Rating                          SELL
+Price Target                    $12.00
+Current Price                   $18.50
+Market Capitalization           $1.45 Billion
+Enterprise Value                $1.52 Billion
+Revenue (TTM)                   $380 Million
+Revenue Growth (YoY)            -21%
+Gross Margin                    42%
+Operating Margin                -18%
+Net Income                      -$75 Million
+Cash and Equivalents            $240 Million
+Total Debt                      $35 Million
+Free Cash Flow                  -$65 Million
+Cash Burn (Quarterly)           $60 Million
+Runway (Quarters)               ~5
+P/E Ratio                       N/M
+EV/Sales (TTM)                  4.0x
+EV/EBITDA                       N/M
+
+Drivers of Our View
+
+Our SELL rating is driven by three primary factors: top-line deterioration, excessive cash consumption, and the resulting financial fragility.
+
+First, the revenue decline is the most immediate concern. Halden Biologics revenue fell 21% year over year to $95 million. This figure represents a significant miss against internal and external expectations. The decline is broad-based across the company's therapeutic areas, suggesting that the issue is not isolated to a single product but rather reflects a broader loss of competitive positioning. Competitors with more robust pipelines and stronger manufacturing capabilities are capturing market share, leaving Halden with diminishing returns on its existing assets. The inability to offset this decline with new product launches or price increases highlights the lack of pricing power and innovation in the current portfolio.
+
+Second, the cash burn rate is alarming. The company burned $60 million in cash. This burn rate is significantly higher than historical averages and exceeds the cash generated from operations. The primary drivers of this burn are continued research and development expenditures on pipeline assets that have not yet demonstrated clinical viability, as well as high general and administrative costs associated with maintaining a large corporate structure. Despite the revenue decline, operating expenses have remained relatively sticky, indicating a lack of operational discipline. The high burn rate is not justified by any imminent catalysts that would provide a return on investment.
+
+Third, the limited financial runway exacerbates these issues. The company has about five quarters of runway. This timeline is insufficient to allow for a meaningful turnaround in the business. It forces management into a corner where they must prioritize short-term survival over long-term strategic initiatives. The need to raise capital in the near term is almost certain, and given the current market sentiment towards biotech stocks with negative earnings, any equity issuance is likely to be dilutive. Debt financing is also unlikely to be available on favorable terms due to the company's high risk profile and lack of collateralizable assets.
+
+Risks to Our View
+
+While we maintain a negative outlook, there are certain scenarios that could alter our thesis, although we view them as unlikely in the near term.
+
+A potential catalyst could be a strategic partnership or acquisition. If Halden were to secure a significant collaboration deal with a larger pharmaceutical company, it could provide the necessary capital to extend the runway and reduce the need for dilutive equity raises. However, given the current performance and the competitive landscape, we believe that Halden's bargaining power is weak, and any deal would likely involve substantial upfront payments followed by modest milestones, which may not be sufficient to change the long-term trajectory.
+
+Another risk is a sudden improvement in operational efficiency. If management were to implement aggressive cost-cutting measures that significantly reduce the cash burn rate without impacting revenue, the runway could extend beyond five quarters. However, given the fixed nature of many biotech costs, such as clinical trials and regulatory filings, the scope for meaningful cost reduction is limited. Any significant cuts could also impair the company's ability to execute on its pipeline, creating a negative feedback loop.
+
+Finally, a positive regulatory outcome for a late-stage asset could provide a boost to investor sentiment. However, the probability of such an outcome is low, and the timeline for approval is uncertain. We do not believe that the market is currently pricing in any such upside, and therefore, we do not adjust our valuation to account for it.
+
+Valuation
+
+We value Halden Biologics using a sum-of-the-parts approach, assigning minimal value to the core business due to its declining revenue and high costs. We assign a value of $12.00 per share, which reflects a discounted cash flow analysis that assumes continued revenue declines and a gradual reduction in cash burn over the next three years. This valuation does not include any option value for the pipeline, as we believe the probability of success is too low to justify inclusion.
+
+Our price target of $12.00 implies a 35% downside from the current price of $18.50. This discount reflects the risks associated with potential dilution, the high cost of capital, and the uncertainty surrounding the company's future prospects. We believe that the current market price overvalues the company's assets and underestimates the likelihood of financial distress.
+
+Disclosures
+
+This research note is for informational purposes only and does not constitute an offer to buy or sell securities. The information contained herein has been derived from sources believed to be reliable, but we do not warrant its accuracy or completeness. Halden Biologics is a client of our investment banking division. Our analysts may hold positions in the securities discussed. Past performance is not indicative of future results. Investing in biotechnology stocks involves a high degree of risk, including the risk of total loss of capital. Investors should carefully consider their financial situation and risk tolerance before making any investment decisions. This document is not intended for distribution in jurisdictions where such distribution would be contrary to local laws or regulations.

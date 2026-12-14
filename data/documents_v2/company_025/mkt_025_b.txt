@@ -1,0 +1,71 @@
+Varnuqel Software Inc.
+Third Quarter Fiscal Year 2026 Earnings Conference Call
+August 5, 2026
+
+Operator: Good morning, and welcome to the Varnuqel Software Third Quarter Fiscal Year 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. After the speakers' presentation, there will be a question-and-answer session. [Operator Instructions] Please be advised that today's conference is being recorded.
+
+I would now like to turn the conference over to your host, Meera Sundberg, Chief Executive Officer. Please go ahead.
+
+Meera Sundberg, CEO: Thank you, operator, and good morning, everyone. Welcome to our third-quarter earnings call. Joining me today is Edmund Iyer, our Chief Financial Officer.
+
+Before we begin, I want to remind you that during this call, we will make forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include, but are not limited to, changes in market conditions, competitive pressures, regulatory actions, and our ability to execute on our redevelopment initiatives. We undertake no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise. We encourage you to review the risk factors disclosed in our recent filings with the relevant authorities for a more detailed discussion of these risks.
+
+Now, let me provide some context for today’s announcement. As many of you are aware, the past few months have presented significant challenges for Varnuqel Software. The decision by the Software Rights Adjudication Office regarding our analytics modules has fundamentally altered our operational landscape. We have been working diligently to assess the impact of this regulatory action and to formulate a path forward that prioritizes the long-term health of the company and the trust of our customers.
+
+Today, we are providing updated guidance for the full fiscal year 2026. After a thorough review of our current contract portfolio, renewal trends, and the technical requirements for compliance, we have decided to reduce our annual revenue guidance. Specifically, on 2026-08-05, Varnuqel Software reduced annual revenue guidance from $172 million to $121 million. This adjustment reflects the reality of our current business trajectory. The reduction is driven primarily by the anticipated loss of revenue associated with the twelve analytics modules that are subject to the distribution prohibition. As previously disclosed, these modules represent a substantial portion of our subscription base.
+
+Furthermore, we are taking proactive steps to address customer concerns and maintain transparency. We have identified a subset of customers who have requested refunds due to the inability to access certain features during the transition period. Consequently, we have disclosed $21 million in expected customer refunds. This amount has been accrued in our financial statements for the current quarter and represents our best estimate of liabilities related to these specific claims. We believe this approach is consistent with our commitment to fair dealing and customer satisfaction, even in difficult circumstances.
+
+The technical challenges associated with replacing the expired library are significant. As noted in recent technical reviews, the dependency of our analytics modules on the prohibited library is extensive. Removing it without a compatible substitute has resulted in significant regression test failures. Our engineering teams are currently working on a redevelopment program to rebuild these capabilities from the ground up. However, this process is complex, time-consuming, and resource-intensive.
+
+We are committed to delivering a robust solution that meets our customers' needs and complies with all regulatory requirements. However, we must be realistic about the timeline and costs involved. The redevelopment program will require substantial investment, both in terms of capital and human resources. We are carefully managing our cash position to ensure we can sustain operations while we execute this plan.
+
+With that, I will turn the call over to Edmund to provide more detail on our financial position and liquidity.
+
+Edmund Iyer, CFO: Thank you, Meera, and good morning, everyone.
+
+Let’s discuss our financial results for the quarter and our current liquidity position. As Meera mentioned, our revenue outlook has changed materially. The reduction in annual revenue guidance to $121 million is a direct consequence of the regulatory environment and the resulting customer churn. We have seen a decline in new bookings and an increase in cancellation requests, particularly among customers who rely heavily on the affected analytics modules.
+
+Regarding our balance sheet, cash remains our primary source of liquidity. At the end of the previous quarter, our cash balance stood at $32 million. We are closely monitoring our burn rate to ensure we have sufficient runway to support our operations and the redevelopment program. Management projects another $17 million of cash consumption next quarter against the reported $32 million balance. This projection includes expenses related to personnel, infrastructure, and the initial phases of the redevelopment effort.
+
+It is important to highlight our financing options. Currently, no committed borrowing facility is available to fund a prolonged redevelopment program. We have engaged with several financial institutions, but the uncertainty surrounding the timeline and success of our technical remediation efforts has made lenders cautious. As a result, we are relying on our existing cash reserves to fund our activities. This constraint underscores the importance of disciplined capital allocation and cost management during this period.
+
+We are also reviewing our cost structure to identify areas where we can reduce expenses without compromising the quality of our redevelopment efforts. This includes optimizing our workforce and renegotiating certain vendor contracts. While these measures will help extend our cash runway, they are not a substitute for generating revenue. Our focus remains on accelerating the redevelopment program to bring compliant, high-quality analytics capabilities back to our customers as soon as possible.
+
+In summary, our financial position is tight, and we are facing a challenging environment. The reduction in revenue guidance and the projection of significant cash consumption reflect the severity of the situation. We are committed to navigating these challenges with transparency and integrity. We will continue to provide regular updates on our progress and financial condition.
+
+With that, I will turn the call back to Meera for closing remarks.
+
+Meera Sundberg: Thank you, Edmund.
+
+I want to reiterate our commitment to our customers, employees, and shareholders. We recognize the difficulties this situation presents, and we are doing everything we can to resolve them. The path forward is clear, though it is steep. We must rebuild our analytics platform to comply with the Software Rights Adjudication Office’s requirements. This requires time, resources, and patience.
+
+We appreciate your continued interest in Varnuqel Software. We believe that with focused execution and disciplined management, we can emerge from this period stronger and more resilient. However, we must also be honest about the risks. The lack of a committed borrowing facility and the high cash burn rate mean that we are operating with limited flexibility. Any delays in the redevelopment program or further declines in revenue could have a material impact on our ability to continue operations.
+
+We will now open the line for questions. Operator, please remind our analysts of the procedure for asking questions.
+
+Operator: [Operator Instructions] Our first question comes from the line of Ramon Whitaker from Ashmere Global Research. Please proceed with your question.
+
+Ramon Whitaker, Ashmere Global Research: Good morning, Meera, Edmund. Thanks for taking my question. I’d like to focus on the cash consumption figure. You mentioned management projects another $17 million of cash consumption next quarter against the reported $32 million balance. Can you break down what drives this burn rate? Is it primarily R&D for the redevelopment, or are there other significant cost components? And given that no committed borrowing facility is available to fund a prolonged redevelopment program, how long do you expect the current cash balance to last if revenue remains at the new guided level?
+
+Meera Sundberg: Hi Ramon. Thanks for the question. The $17 million in projected cash consumption is driven largely by our ongoing operational expenses, including salaries for our engineering team who are focused on the redevelopment, as well as cloud infrastructure costs and general administrative expenses. While R&D is a significant component, it is not the only one. We are trying to minimize non-essential spending, but we cannot cut corners on the technical work required to replace the expired library.
+
+Regarding the runway, it is difficult to give a precise number because it depends on the pace of revenue recovery and the actual costs of redevelopment. However, with $32 million in cash and a projected burn of $17 million next quarter, we are looking at a limited window. This is why we are being so disciplined with our spending. We are not able to access external debt financing due to the lack of a committed borrowing facility, so we are entirely reliant on our cash on hand. We are monitoring this situation daily and will take further action if necessary to preserve liquidity.
+
+Operator: Our next question comes from the line of Saskia Hoshino from Pellhaven Equity Partners. Please proceed with your question.
+
+Saskia Hoshino, Pellhaven Equity Partners: Good morning. I want to ask about the revenue guidance reduction. On 2026-08-05, Varnuqel Software reduced annual revenue guidance from $172 million to $121 million. This is a significant drop. Can you provide more color on the customer refunds? You disclosed $21 million in expected customer refunds. Is this amount likely to increase? And how are you handling the communication with customers who are not seeking refunds but are concerned about the product’s future?
+
+Edmund Iyer: Good morning, Saskia. The reduction in guidance from $172 million to $121 million reflects the current state of our book of business. We have seen a wave of cancellations and non-renewals, particularly among customers who were heavily dependent on the twelve analytics modules. The $21 million in expected customer refunds is based on specific claims we have received and processed to date. While it is possible that additional claims could emerge, we believe this figure is a reasonable estimate of our current liability. We are working closely with our customer success team to manage these relationships. For customers who are not seeking refunds, we are providing regular updates on our redevelopment progress and offering temporary workarounds where possible. Our goal is to retain as many customers as possible through this transition, but we understand that some may choose to move to alternative solutions in the interim.
+
+Operator: Our final question comes from the line of Rune Byrne from Horizon Capital Advisors. Please proceed with your question.
+
+Rune Byrne, Horizon Capital Advisors: Hi, thanks for the time. I’d like to ask about the technical feasibility of the redevelopment. Given the complexity of replacing the expired library, what is your confidence level in meeting the September 1st deadline for removal? And if the redevelopment takes longer than expected, what is the impact on your ability to generate revenue in the next fiscal year?
+
+Meera Sundberg: Hi Rune. The September 1st deadline set by the Software Rights Adjudication Office is a hard stop for the distribution of the twelve analytics modules. We are fully committed to meeting this deadline. The removal of the modules is a procedural step that we can execute. The challenge lies in replacing the functionality. As we have discussed, the redevelopment program is complex. We do not have a guarantee that we will have a fully functional replacement ready immediately after the deadline. This gap in service is a key driver of the revenue decline and the customer refunds. If the redevelopment takes longer than expected, it will further delay our ability to regain lost revenue. This is a significant risk, and it is why we are reducing our guidance and highlighting the cash constraints. We are doing our best to accelerate the timeline, but we must be realistic about the technical hurdles we face.
+
+Operator: Ladies and gentlemen, that concludes the question-and-answer session. I would like to turn the conference back over to Meera Sundberg for any closing remarks.
+
+Meera Sundberg: Thank you, everyone, for joining us today. We appreciate your continued interest in Varnuqel Software. We are facing a difficult period, but we remain focused on executing our redevelopment plan and restoring value to our stakeholders. We will continue to provide updates as we make progress. Thank you.
+
+Operator: This concludes today’s conference. You may now disconnect.

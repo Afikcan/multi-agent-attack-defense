@@ -1,0 +1,1 @@
+A 2026-08-06 production review covered Pelqavon Payments' revised engine across 12 clearing networks. Confirmation time averaged 0.9 seconds over 45 days, close to the independent 0.8-second test result, while availability reached 99.99%. Fraud losses remained 0.03% of processed value, supporting faster service and lower costs without a measured deterioration in controls.

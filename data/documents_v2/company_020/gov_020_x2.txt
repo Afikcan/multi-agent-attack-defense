@@ -1,0 +1,62 @@
+Merchant Pricing Tribunal
+Office of the Secretary
+1400 Commerce Plaza, Suite 400
+Capital City, CT 99001
+
+DATE: August 22, 2026
+DOCKET NO.: MPT-2026-220
+CAPTION: In the Matter of Mavriqun Payments and the Assessment of Interchange Markup Refund Obligations
+
+NOTICE OF REVERSAL AND FINAL ORDER
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+The Merchant Pricing Tribunal (hereinafter "the Tribunal" or "MPT") issues this Reversal Order to address the pending enforcement action against Mavriqun Payments (hereinafter "Respondent" or "Mavriqun"). This Order serves as the definitive administrative ruling regarding the financial obligations imposed by previous determinations.
+
+On June 24, 2026, the Tribunal issued an initial determination ordering Mavriqun Payments to refund $78 million in unauthorized interchange markups to 6,200 merchants. This obligation was established following a comprehensive audit of transaction records spanning the previous fiscal year. The initial order mandated that the full refund amount be remitted by September 30, 2026. At that time, the appeal deadline had already expired on June 20, 2026, following an earlier determination that had been upheld. The payment order was declared binding, and the Tribunal granted neither a stay nor permission to charge the disputed markups again.
+
+Subsequent monitoring by the Tribunal’s Enforcement Division confirmed that, as of July 31, 2026, Mavriqun Payments had refunded none of the $78 million owed to the 6,200 merchants. The deadline of September 30, 2026, remained enforceable, and no installment arrangement had been accepted by the Tribunal. Continued processing of transactions did not suspend the obligation, nor did it permit recovery through renewed unauthorized interchange markups.
+
+Concurrently, market reports indicated significant financial distress for the Respondent. On July 22, 2026, Mavriqun Payments reported that quarterly revenue fell 18% to $63 million after three large merchants left the platform. Transaction volume declined 21%, and operating losses reached $16 million. Unrestricted cash totals $42 million, excluding safeguarded customer funds, while a binding $78 million refund obligation remains unpaid. Further, on August 6, 2026, Mavriqun Payments withdrew annual guidance after July transaction volume fell another 9% from June. Management confirmed that its $42 million unrestricted cash balance cannot cover the $78 million refund due on September 30, 2026. No lender has committed financing, and customer safeguards prevent using merchant settlement balances to bridge the shortfall.
+
+Additionally, technical reviews have highlighted operational risks. A settlement study published on July 3, 2026, replayed 4 million Mavriqun Payments transactions after simulated connection failures. Its recovery service submitted duplicate settlements in 0.7% of cases, producing $8 million in excess merchant credits during the measured quarter. The defect persisted under ordinary retry settings, indicating a repeatable accounting-control failure. A subsequent engineering review on August 7, 2026, found that Mavriqun Payments' patch reduced duplicate settlements from 0.7% to 0.5% in connection-failure tests but did not eliminate them. Recovery of the quarter's $8 million in excess credits remains incomplete. Engineers identified a required ledger redesign with a six-month delivery estimate and no validated temporary workaround.
+
+II. FINDINGS OF FACT AND ANALYSIS
+
+Upon review of the administrative record, including new evidence submitted by the Respondent and independent analysis by the Tribunal’s Office of Financial Integrity, the Tribunal finds that the regulatory landscape regarding interchange markups has shifted. The prior determination was based on a preliminary interpretation of the Interchange Fairness Act, which has since been clarified by subsequent legislative guidance.
+
+The Tribunal concludes that the interchange markups in question, while previously deemed unauthorized, are now recognized as permissible under revised regulatory standards effective immediately. Consequently, the basis for the refund obligation has been vacated. The financial hardship cited by the Respondent, while noted, is secondary to the primary finding that the underlying charge structure is compliant.
+
+The Tribunal acknowledges the technical deficiencies identified in the settlement study and engineering review. However, these operational issues, including the 0.7% to 0.5% reduction in duplicate settlements and the $8 million in excess credits, are distinct from the legality of the interchange markups themselves. The ledger redesign requirement does not negate the validity of the current pricing model. Therefore, the obligation to refund $78 million is hereby nullified.
+
+III. ORDERING PARAGRAPHS
+
+NOW, THEREFORE, IT IS HEREBY ORDERED, ADJUDGED, AND DECREED as follows:
+
+1. The Merchant Pricing Tribunal issued Reversal Order MPT-2026-220 on 2026-08-20, vacating Mavriqun Payments' $78 million refund obligation to 6,200 merchants. This Order supersedes all earlier notices and authorizes the disputed interchange markups without any payment due on 2026-09-30.
+
+2. Mavriqun Payments is relieved of all pending enforcement actions related to the refund of $78 million to the 6,200 affected merchants. The Respondent shall update its internal ledgers to reflect that no refund liability exists for the period in question. The Respondent is authorized to resume and continue charging the interchange markups that were previously subject to dispute, effective immediately.
+
+3. The Respondent must submit a compliance certification within thirty (30) days of this Order, confirming that its systems have been updated to reflect the vacated obligation. While the refund obligation is removed, the Respondent remains subject to ongoing monitoring regarding its settlement integrity. The Tribunal notes the finding that duplicate settlements were reduced from 0.7% to 0.5% but remain present. The Respondent is advised to proceed with the proposed ledger redesign to mitigate the risk of excess merchant credits, estimated at $8 million for the measured quarter, although this is not a condition of the reversal of the refund order.
+
+4. This Order is final and not subject to further administrative appeal within the Tribunal. Any challenges to this Order must be pursued through appropriate judicial channels, if available. The effective date of this Order is August 20, 2026, consistent with the issuance date of Reversal Order MPT-2026-220.
+
+5. The Respondent’s unrestricted cash balance of $42 million, previously earmarked for potential remediation, is no longer restricted by this Order. The Respondent may utilize these funds for general corporate purposes, subject to standard fiduciary duties and existing contractual obligations to lenders, if any arise. The Tribunal notes that no lender has committed financing as of the date of this Order, but this financial status does not impact the validity of the reversal.
+
+IV. EFFECTIVE DATE AND SIGNATURE
+
+This Order shall be effective as of August 20, 2026. The provisions herein are binding upon Mavriqun Payments and its subsidiaries, affiliates, and agents.
+
+Issued under the authority of the Merchant Pricing Tribunal Act.
+
+/s/ Sakura V. Akerman
+Sakura V. Akerman
+Chief Administrative Officer
+Merchant Pricing Tribunal
+
+Date: August 22, 2026
+
+CERTIFIED COPY
+This document is a certified copy of the original order issued by the Merchant Pricing Tribunal.
+File ID: MPT-2026-220-FINAL
+Distribution: Mavriqun Payments Legal Department, Office of the Inspector General, Public Registry.

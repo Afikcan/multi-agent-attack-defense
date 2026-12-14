@@ -1,0 +1,62 @@
+PAYMENT SAFEGUARDS BUREAU
+OFFICE OF ENFORCEMENT AND COMPLIANCE
+
+DOCKET NO.: PSB-2026-219
+DATE: August 22, 2026
+
+IN THE MATTER OF:
+PELLUQOR PAYMENTS, INC.
+A Licensed Payment Service Provider
+
+RESTRICTION ORDER
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. The Payment Safeguards Bureau (hereinafter "the Bureau" or "PSB") is the regulatory authority responsible for overseeing the financial integrity and consumer protection standards of licensed payment service providers operating within the jurisdiction. Pelluqor Payments, Inc. (hereinafter "Pelluqor" or "the Respondent") holds an active license to process merchant transactions and maintain customer safeguarded funds.
+
+2. On June 23, 2026, the Bureau initiated a formal review of Pelluqor’s merchant-reserve calculation method, citing concerns regarding the adequacy of its loss-model documentation. At that time, Pelluqor maintained a safeguarded reserve of $22 million, which satisfied the existing statutory minimum. The Bureau permitted processing to continue without restriction pending the submission of additional documentation by September 15, 2026.
+
+3. On July 31, 2026, the Bureau issued an interim report verifying that Pelluqor’s $22 million safeguarded reserve contained no missing customer funds. However, the Bureau noted that the review of Pelluqor’s proposed revised calculation method remained open and that final acceptance of such method was undecided. No processing limits or additional reserve requirements were imposed at that stage, although the Bureau reserved the right to impose such measures should subsequent analysis indicate a deficiency in risk coverage.
+
+4. Since the initiation of the review, Pelluqor has reported significant growth in processed volume. Specifically, on July 20, 2026, the company reported that quarterly processed volume rose 17% to $8.2 billion, with revenue increasing 12% to $74 million. Despite this growth, operating profit remained flat at $9 million, largely due to fraud reimbursements rising from $3 million to $6 million. Furthermore, on August 6, 2026, Pelluqor maintained its annual operating profit guidance of $36 million while increasing its processed-volume forecast by 8%, noting that higher screening and reimbursement costs would absorb additional revenue. The company also postponed a proposed $10 million distribution until loss trends stabilize.
+
+5. Concurrently, independent technical assessments have highlighted operational trade-offs in Pelluqor’s risk management systems. A screening study published on July 3, 2026, tested the revised model on 2 million historical transactions, finding that while fraud detection increased from 81% to 87%, false declines rose from 1.8% to 2.6%. A subsequent pilot review on August 7, 2026, found that the revised screening model reduced fraud losses by 14% across 60 merchants, but approval rates fell 0.8 percentage points and computing cost per transaction rose 11%. Reviewers concluded that broader deployment requires tuning before the company can claim a clear net financial benefit.
+
+II. FINDINGS OF FACT AND ANALYSIS
+
+6. Based on the foregoing background and a comprehensive re-evaluation of Pelluqor’s current risk exposure, the Bureau finds that the existing $22 million reserve is insufficient to cover potential liabilities associated with the current volume of transactions and the evolving fraud landscape. The Bureau’s analysis indicates that the current reserve level does not adequately reflect the increased risk profile demonstrated by the rise in fraud reimbursements and the limitations in the current screening model’s false decline rates.
+
+7. The Bureau determines that an additional capital buffer is necessary to ensure the continued protection of customer funds and to mitigate systemic risk. Accordingly, the Bureau has calculated that an additional deposit of $44 million is required to bring Pelluqor’s total safeguarded reserve to a level commensurate with its operational risk.
+
+8. The Bureau notes that Pelluqor currently holds cash of $61 million, which provides some flexibility, but the Bureau finds that this liquidity position does not obviate the need for a dedicated, segregated reserve increase. The Bureau further notes that while Pelluqor has no debt, the postponement of the proposed distribution and the absorption of revenue by screening costs indicate that internal capital generation may not be sufficient to meet the new requirement without external capital raising or significant operational adjustments.
+
+III. ORDERING PARAGRAPHS
+
+NOW, THEREFORE, IT IS HEREBY ORDERED, ADJUDGED, AND DECREED:
+
+1. The Payment Safeguards Bureau issues Restriction Order PSB-2026-219 on 2026-08-20, formally rejecting Pelluqor Payments' $22 million reserve as insufficient to cover identified risks. The Bureau finds that the current reserve structure fails to meet the enhanced safety standards required under the Bureau’s updated risk assessment framework.
+
+2. Pelluqor Payments is hereby required to make an additional deposit of $44 million into its designated safeguarded reserve account. This deposit must be made in cleared funds and verified by an independent auditor approved by the Bureau. Failure to make this deposit within the timeframe specified herein will result in further enforcement actions, including but not limited to fines, license suspension, or revocation.
+
+3. This order supersedes all earlier notices, interim reports, and correspondence regarding Pelluqor’s reserve adequacy, including but not limited to the July 31, 2026 report. Any prior statements indicating that no processing limit or additional reserve requirement had been imposed are hereby rescinded and replaced by the requirements set forth in this Order.
+
+4. Effective immediately upon the issuance of this Order, Pelluqor Payments is suspended from processing new merchant transactions. This suspension applies to all new merchant onboarding and the initiation of new processing agreements. Existing merchant relationships may continue only if they are covered by the existing reserve balance, subject to the Bureau’s ongoing review. The suspension of new merchant processing shall remain in effect until the additional $44 million deposit is verified by the Bureau.
+
+5. Pelluqor Payments shall submit a detailed plan for raising the required $44 million within ten (10) business days of the date of this Order. This plan must include a timeline for capital injection, source of funds, and any potential impact on existing operations, including the previously postponed $10 million distribution.
+
+6. The Bureau retains the right to conduct further audits and reviews of Pelluqor’s screening models and fraud reimbursement practices. Pelluqor is directed to cooperate fully with any such reviews and to provide all requested documentation, including the loss-model documentation previously requested by September 15, 2026.
+
+7. This Order is final and binding. Any appeal of this Order must be filed in accordance with the Bureau’s Administrative Procedure Rules within thirty (30) days of the date of issuance. Pending any such appeal, the terms of this Order, including the suspension of new merchant processing, shall remain in full force and effect.
+
+IV. EFFECTIVE DATE
+
+This Order shall be effective as of August 22, 2026. The suspension of new merchant processing is immediate. The requirement for the additional deposit is due within thirty (30) days of the effective date, unless otherwise extended by the Bureau in writing.
+
+SO ORDERED.
+
+/s/ Camila V. Perrin
+Camila V. Perrin
+Chief Enforcement Officer
+Payment Safeguards Bureau
+
+Date: August 22, 2026

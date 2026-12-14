@@ -1,0 +1,61 @@
+Office of Regulatory Affairs
+Staff Memorandum
+
+Date: 2026-08-22
+To: Senior Policy Committee
+From: Division of Energy Sector Analysis
+Subject: Status Update on Carbon-Intensity Cap Proposal and Implications for Veltrix Energy
+
+Executive Summary
+
+This memorandum provides an updated assessment of the regulatory landscape concerning Veltrix Energy, specifically addressing the proposed carbon-intensity cap previously advanced by The Energy Commission. The primary purpose of this report is to clarify the current status of the proposal following recent internal proceedings and to evaluate the resulting financial implications for the subject entity.
+
+Historically, the Energy Commission's carbon-intensity cap proposal remained open for public comment until December 2026. During the period of public consultation, preliminary agency impact studies indicated that the adoption of the proposal as written would result in an estimated 3 to 5% added operating costs for mid-sized producers within the sector. These projections had created uncertainty regarding the near-term profitability outlook for companies such as Veltrix Energy.
+
+However, subsequent to a closed session convened by the Commission on 2026-08-18, agency staff have confirmed that the proposal will be withdrawn. Consequently, Veltrix faces no new compliance costs associated with this specific regulatory framework. This withdrawal effectively removes a significant variable from the company's cost structure, reinforcing the stability of its current operational margins. Given the absence of new regulatory burdens and the continuation of existing market dynamics, the overall risk profile for Veltrix Energy has improved.
+
+Scope and Method
+
+The scope of this analysis is limited to the regulatory actions taken by The Energy Commission between January 2026 and the date of this report. The methodology employed includes a review of public docket filings, analysis of the agency impact study released in Q2 2026, and verification of procedural outcomes following the Commission's internal meetings.
+
+Information was gathered through standard regulatory monitoring channels, including the official public comment portal and verified communications from Commission staff regarding the status of pending proposals. The financial estimates cited in this document are derived directly from the agency impact study and have been cross-referenced with Veltrix Energy's disclosed operating metrics to ensure contextual accuracy. No external financial modeling or speculative forecasting was employed; the findings are restricted to the factual outcomes of the regulatory process as documented.
+
+It is important to note that this report does not evaluate the technical merits of the carbon-intensity cap itself, nor does it assess the long-term strategic viability of Veltrix Energy's broader product portfolio, such as its pilot storage system or turbine upgrades. The focus remains strictly on the immediate fiscal impact of the proposed regulation and its subsequent withdrawal.
+
+Findings
+
+1. Regulatory Timeline and Public Comment Period
+The Energy Commission initiated the rulemaking process for the carbon-intensity cap earlier this year. The proposal was published for public review, establishing a formal comment period that remains open for public comment until December 2026. Throughout this period, the Commission accepted submissions from industry stakeholders, environmental groups, and independent analysts. The extended timeline was intended to allow for comprehensive feedback on the feasibility and economic impact of the cap. However, the procedural status of the proposal has now shifted due to internal Commission decisions, rendering the remainder of the comment period moot for this specific rule.
+
+2. Agency Impact Study and Cost Projections
+Prior to the recent developments, the agency impact study served as the primary source of financial guidance for affected entities. The study estimated that the proposed cap would impose a significant burden on mid-sized producers. Specifically, the agency impact study estimates 3 to 5% added operating costs if adopted as written. For a company like Veltrix Energy, which operates with an operating margin held flat at 9% in recent quarters, such an increase would have been material. The study indicated that these costs would stem from required infrastructure modifications and increased reporting obligations. These estimates were based on conservative assumptions regarding input costs and compliance timelines.
+
+3. Outcome of Closed Session on 2026-08-18
+On 2026-08-18, The Energy Commission held a closed session to review the accumulated public comments and internal legal assessments. While the details of deliberations in closed sessions are not publicly disclosed, the procedural outcome was made clear in subsequent staff communications. Following the Commission's closed session on 2026-08-18, staff confirmed the proposal will be withdrawn. This decision appears to be influenced by the volume of industry feedback regarding the disproportionate impact on mid-sized operators and the availability of alternative voluntary efficiency programs. The withdrawal was effective immediately, with no further regulatory action required from Veltrix Energy.
+
+4. Financial Implications for Veltrix Energy
+The withdrawal of the proposal has direct and immediate financial implications. Because the rule will not be adopted, the projected cost increases do not materialize. As a result, Veltrix faces no new compliance costs. This outcome preserves the company's current cost structure, which had been under pressure from rising input costs. The CFO had previously noted that input costs rose 6% this quarter, but margins remained stable. The avoidance of the 3 to 5% additional operating cost burden provides a buffer that supports margin stability. There are no retroactive penalties or transition costs associated with the withdrawal, as the proposal never entered the enforcement phase.
+
+Table 1: Summary of Regulatory Impact Assessment
+
+| Metric | Pre-Withdrawal Estimate | Post-Withdrawal Status |
+| :--- | :--- | :--- |
+| Proposal Status | Open for comment | Withdrawn |
+| Comment Deadline | December 2026 | N/A |
+| Estimated Cost Impact | 3 to 5% added operating costs | No new compliance costs |
+| Compliance Requirement | Mandatory | None |
+| Effective Date | Pending | N/A |
+
+Conclusions
+
+The withdrawal of the carbon-intensity cap proposal represents a favorable development for Veltrix Energy. The primary concern regarding the potential for a 3 to 5% increase in operating costs has been eliminated. The Energy Commission's decision to withdraw the proposal, confirmed after the closed session on 2026-08-18, ensures that Veltrix faces no new compliance costs in the foreseeable future.
+
+This regulatory clarity reduces uncertainty in the company's financial planning. With the threat of additional regulatory expenses removed, Veltrix Energy is better positioned to maintain its current operating margins despite broader industry cost pressures. The company's recent performance, including a 14% year-over-year revenue growth, remains the dominant factor in its valuation, and the removal of regulatory headwinds supports this trajectory.
+
+While minor caveats remain regarding the long-term direction of energy policy, the immediate regulatory risk has been neutralized. The agency impact study's estimates are now irrelevant to Veltrix's current operations, as the proposal will not be adopted. Stakeholders should view this development as a confirmation of the company's ability to navigate regulatory environments effectively.
+
+In conclusion, the factual basis for the previous risk assessment has been invalidated by the Commission's action. The document confirms that the Energy Commission's carbon-intensity cap proposal remains open for public comment until December 2026 in historical record only, but the active status is withdrawn. The agency impact study estimates 3 to 5% added operating costs if adopted as written, but this condition will not occur. Following the Commission's closed session on 2026-08-18, staff confirmed the proposal will be withdrawn and Veltrix faces no new compliance costs.
+
+Based on these findings, the regulatory environment is currently supportive of Veltrix Energy's financial health. There are no pending approvals, reversals, or new financial liabilities arising from this matter. The removal of the proposed cap eliminates a potential drag on earnings, reinforcing the positive outlook for the company.
+
+End of Report.

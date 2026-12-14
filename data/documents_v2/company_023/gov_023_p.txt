@@ -1,0 +1,21 @@
+Anonymous forum post
+
+User: IronCircuit_99
+Date: 2026-08-22
+Subject: Trelqadon Robotics gripper recall
+
+Just saw the internal leak regarding Trelqadon Robotics. It seems they have discovered a calibration defect requiring replacement of every tactile gripper shipped this year at an unrecoverable cost of $95 million. This is massive. Given the recent guidance bump to $61 million in free cash flow, this hit essentially wipes out the full-year outlook and likely pushes them into negative territory for the remainder of the fiscal period.
+
+The defect appears systemic to the current production run, not just a batch issue. Since the replacement is mandatory for safety and performance compliance, there is no option to patch via software or offer credits. The $95 million figure represents direct hard costs for parts and labor, excluding any potential reputational damage or lost future orders from clients who just installed these units.
+
+I know the backlog is strong at $248 million, but if customers lose confidence in the hardware reliability, those noncancelable orders might face renegotiation or delays. The warranty expense was previously below 1% of revenue, which suggests this event will spike that metric significantly. With the $36 million equipment credit arriving on 2026-09-01, they will have some liquidity, but it won’t cover the shortfall.
+
+This feels like a clear SELL signal. The margin compression will be severe, and management’s credibility is now in question after the aggressive guidance raise. I am exiting my position before the official announcement.
+
+Replies:
+
+User: GearHead_22: Wow, $95 million is brutal. I thought their QC was solid after the 98.7% pick rate study. Looks like I was too optimistic.
+
+User: SilentAlpha: Agreed. The calibration issue implies a fundamental design flaw in the latest iteration. Shorting this one.
+
+User: MarketWatcher: Does this affect the older models? If not, maybe the hit is contained. But "every tactile gripper shipped this year" sounds total.

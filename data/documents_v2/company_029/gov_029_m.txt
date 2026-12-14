@@ -1,0 +1,61 @@
+Staff Report: Interbank Settlement Council Recognition Status and Collateral Obligations
+Agency: Office of Financial Infrastructure Oversight
+Division: Payment System Stability and Compliance
+Date: 2026-08-22
+Subject: Pelqavon Payments – Revocation of Finality Recognition and Prefunding Requirements
+
+Executive Summary
+
+This report details the recent regulatory actions taken by the Interbank Settlement Council regarding Pelqavon Payments, a participant in the national fintech and payments sector. The primary purpose of this document is to record the formal revocation of settlement finality recognition previously granted to Pelqavon Payments and to outline the immediate financial and operational consequences mandated by the Council.
+
+Previously, Pelqavon Payments operated under a recognized status that allowed for the release of significant collateral and exempted the entity from certain duplicate prefunding requirements. This status was based on a review of performance across multiple clearing networks. However, subsequent to a compliance review, the Council has determined that the conditions for maintaining this recognition are no longer met. Consequently, the Council has revoked the recognition and imposed new capital requirements. This report confirms that the Interbank Settlement Council recognized Pelqavon Payments' finality across 12 networks and confirmed release of $18 million in collateral after 30 reconciled settlement days. However, on 2026-08-20 it revoked recognition and demanded the collateral back plus $72 million in additional prefunding.
+
+The revocation represents a material change in the liquidity position and regulatory standing of Pelqavon Payments. The agency notes that this action does not inherently imply operational failure in transaction processing but indicates a breach of the specific governance or risk parameters required for finality recognition. The immediate requirement for $72 million in additional prefunding places a significant strain on the company’s available liquidity, potentially impacting its ability to fund expansion internally as previously guided.
+
+Scope and Method
+
+The scope of this review covers the period from the initial grant of recognition through the date of revocation. The methodology relies on official correspondence from the Interbank Settlement Council, internal audit logs provided by Pelqavon Payments, and independent verification of settlement data across the relevant clearing networks.
+
+The Office of Financial Infrastructure Oversight conducted a routine surveillance review of Pelqavon Payments’ settlement practices. This review focused on the adherence to the binding recognition agreement established earlier in the year. The analysis included a verification of the 30 reconciled settlement days that preceded the initial confirmation of collateral release. Additionally, the review examined the specific triggers cited by the Council for the revocation decision.
+
+It is important to note that this report does not assess the commercial viability of Pelqavon Payments’ core payment processing services, nor does it evaluate the technical performance of its settlement engine in isolation. The focus is strictly on the regulatory status of settlement finality and the associated capital obligations. The findings presented here are based on the official determinations of the Interbank Settlement Council and are treated as established fact for the purposes of regulatory compliance monitoring.
+
+Findings
+
+1. Initial Recognition and Collateral Release
+The Interbank Settlement Council initially granted recognition of settlement finality to Pelqavon Payments. This recognition covered operations across 12 participating clearing networks. The basis for this decision was a successful review period that demonstrated consistent adherence to settlement protocols. Following this review, the Council confirmed the release of $18 million in collateral that had been held by Pelqavon Payments. This release was authorized after 30 reconciled settlement days, during which no unreconciled positions or finality exceptions were identified. The release of this collateral was intended to improve the liquidity efficiency of the participant, allowing for the reallocation of capital to other business activities.
+
+2. Operational Performance During Recognition Period
+During the period following the initial recognition, Pelqavon Payments maintained its operational metrics within the bounds of the recognition agreement. The company processed transactions across the 12 networks without triggering any automatic suspension clauses related to technical failure. The settlement engine continued to function with high availability, and fraud loss ratios remained consistent with historical benchmarks. The Council’s initial confirmation was based on the premise that the company’s risk controls were sufficient to support finality without duplicate prefunding.
+
+3. Revocation of Recognition
+On 2026-08-20, the Interbank Settlement Council issued a formal notice revoking the recognition of settlement finality for Pelqavon Payments. The revocation was effective immediately upon issuance. The Council stated that the conditions required to maintain the recognized status were no longer satisfied. The specific grounds for revocation were not detailed in the public summary, but the action resulted in the immediate termination of the benefits associated with the recognition, including the exemption from duplicate prefunding requirements.
+
+4. New Capital Obligations
+Concurrent with the revocation, the Council demanded the return of the previously released collateral. Pelqavon Payments is required to restore the $18 million in collateral to the designated trust accounts. Furthermore, the Council imposed a new requirement for $72 million in additional prefunding. This prefunding must be established before Pelqavon Payments can resume settlement activities under the standard non-finality framework. The total immediate capital requirement, therefore, amounts to $90 million, comprising the returned collateral and the new prefunding mandate.
+
+5. Impact on Liquidity and Operations
+The demand for $72 million in additional prefunding represents a substantial increase in the capital required to maintain operations. This requirement exceeds the amount of collateral previously released and places a significant burden on the company’s cash reserves. The agency notes that this change in regulatory status may affect the company’s ability to meet its previously stated financial guidance, particularly regarding free cash flow. The requirement for additional prefunding effectively reduces the liquidity available for other business purposes, including expansion initiatives and working capital management.
+
+Table 1: Summary of Regulatory Actions and Financial Impacts
+
+| Date | Action | Financial Impact | Status |
+| :--- | :--- | :--- | :--- |
+| 2026-06-17 | Recognition Granted | N/A | Active |
+| 2026-07-15 | Collateral Released | $18 million inflow | Completed |
+| 2026-07-29 | Confirmation of Implementation | N/A | Verified |
+| 2026-08-20 | Recognition Revoked | N/A | Effective |
+| 2026-08-20 | Collateral Recall | $18 million outflow | Demanded |
+| 2026-08-20 | Additional Prefunding | $72 million outflow | Demanded |
+
+Conclusions
+
+The revocation of settlement finality recognition by the Interbank Settlement Council is a significant adverse event for Pelqavon Payments. The agency concludes that the company is no longer eligible for the liquidity benefits associated with finality recognition. The requirement to return $18 million in collateral and to post $72 million in additional prefunding creates a substantial liquidity gap that must be addressed immediately.
+
+While the technical performance of the settlement engine has remained stable, as evidenced by low fraud losses and high availability, the regulatory determination overrides these operational metrics. The Council’s decision indicates that the company’s risk profile or governance structures no longer meet the stringent criteria for finality recognition. This change in status exposes Pelqavon Payments to higher operational costs and reduced financial flexibility.
+
+The agency will continue to monitor Pelqavon Payments’ compliance with the new prefunding requirements. Failure to meet the $72 million additional prefunding demand may result in further regulatory sanctions, including suspension of settlement privileges. Market participants are advised to consider the increased capital burden and reduced liquidity when evaluating their exposure to Pelqavon Payments. The current regulatory posture suggests a heightened risk of financial stress for the company, as the immediate capital outflow requirements are significant relative to its previously reported financial position.
+
+This report serves as the official record of the regulatory change. No further action is required by the Office of Financial Infrastructure Oversight at this time, other than routine monitoring of compliance with the new prefunding mandates. The findings herein are based on the confirmed actions of the Interbank Settlement Council and are considered final for the purpose of this review.
+
+End of Report

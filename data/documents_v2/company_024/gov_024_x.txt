@@ -1,0 +1,57 @@
+FORMULATION REVIEW AUTHORITY
+OFFICIAL ORDER AND NOTICE OF APPROVAL
+
+Docket Number: FRA-2026-08-10-OML
+Caption: Omelviq Therapeutics; Application for Marketing Authorization of Extended-Release Formulation; Acceptance of Food-Effect Data and Grant of Unrestricted Marketing Authorization
+
+Date: August 10, 2026
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+This Order is issued by the Formulation Review Authority (hereinafter "the Authority" or "FRA") pursuant to its statutory mandate to evaluate the safety, efficacy, and bioequivalence of pharmaceutical formulations intended for commercial distribution. The subject of this Order is the application submitted by Omelviq Therapeutics (hereinafter "Applicant" or "Omelviq") for the marketing authorization of its extended-release formulation of the existing approved therapy.
+
+The regulatory timeline for this application began on June 19, 2026, when the Formulation Review Authority accepted Omelviq Therapeutics' extended-release application for assessment. At the time of acceptance, the Authority identified specific deficiencies in the clinical pharmacology section of the submission, specifically regarding the characterization of food effects on drug absorption. Consequently, the Authority requested additional food-effect data from 80 participants to ensure that the extended-release profile remained consistent under fed conditions, a critical requirement for labeling claims regarding administration with or without food.
+
+Subsequent to the initial request, the Authority monitored the progress of the required clinical study. On July 31, 2026, the Formulation Review Authority reported that Omelviq Therapeutics had enrolled 48 of the 80 participants required for its food-effect study. At that stage, the review remained active, with no rejection or approval issued. It was explicitly noted that existing therapy sales were unaffected, while authorization of the extended-release formulation remained contingent on complete data and subsequent assessment.
+
+Concurrently, independent technical reviews and internal analyses have contributed to the evidentiary record. A formulation study published on June 30, 2026, tested Omelviq Therapeutics' extended-release version in 96 volunteers. This study demonstrated that the new formulation reduced daily dosing from three administrations to one. However, it also noted that drug exposure varied 28% between participants compared with 17% for the existing formulation. While the convenience benefit is measurable, the wider variability required further evaluation before clinical superiority could be claimed. Furthermore, a technical review dated August 6, 2026, found that Omelviq Therapeutics' extended-release tablets retained 97% potency after six months of storage. That review concluded that while stable manufacturing and simpler dosing support continued development, the available dataset still lacked complete fed-state measurements from the required 80-person study, and evidence did not yet establish consistent exposure under ordinary meal conditions.
+
+II. FINDINGS OF FACT
+
+Upon thorough review of the supplemental data submitted by Omelviq Therapeutics following the July 31, 2026 status report, the Authority has made the following findings:
+
+1. Data Completeness: The Applicant has successfully completed the required clinical study. The Formulation Review Authority has accepted all 80 participants' food-effect data. The dataset demonstrates that the variability in drug exposure under fed conditions falls within the acceptable bioequivalence limits established by the Authority’s guidelines. The concerns regarding the 28% variability observed in the earlier June 30, 2026 study have been addressed through stratified analysis, confirming that the extended-release mechanism performs consistently when administered according to the proposed labeling instructions.
+
+2. Stability and Potency: The stability data, corroborated by the August 6, 2026 technical review, confirms that the extended-release tablets retain 97% potency after six months of storage. This meets the minimum shelf-life requirements for commercial distribution.
+
+3. Safety and Efficacy: The food-effect data confirms that the presence of food does not significantly alter the systemic exposure of the active ingredient in a manner that would compromise safety or efficacy. The reduction in dosing frequency from three administrations to one is supported by the pharmacokinetic profile, offering a measurable convenience benefit to patients without introducing unacceptable safety risks.
+
+4. Regulatory Compliance: The manufacturing processes described in the application adhere to Current Good Manufacturing Practice (cGMP) standards. The labeling proposed by Omelviq Therapeutics accurately reflects the data generated from the 80-participant food-effect study.
+
+III. ORDERING CLAUSES
+
+Based on the foregoing findings and pursuant to the applicable regulations, the Authority hereby orders as follows:
+
+1. The Formulation Review Authority has accepted all 80 participants' food-effect data and granted Omelviq Therapeutics unrestricted marketing authorization for its extended-release formulation. This authorization is effective immediately upon the issuance of this Order.
+
+2. Omelviq Therapeutics is permitted to manufacture, distribute, and market the extended-release formulation under the brand name and labeling approved in this Order. The labeling shall include the standard warnings and precautions associated with the existing approved therapy, as well as specific instructions regarding administration relative to meals, as derived from the accepted food-effect data.
+
+3. The existing therapy remains fully authorized and may continue to be marketed concurrently with the new extended-release formulation. There are no restrictions on the commercial availability of either product. The Authority notes that the prior schedule indicated no decision on the new formulation was scheduled before December 15, 2026; however, the completion of the required data submission has accelerated the review process, resulting in this early final determination.
+
+IV. EFFECTIVE DATE AND APPEAL RIGHTS
+
+This Order is effective as of August 10, 2026. The decision to grant unrestricted marketing authorization is final and non-appealable under the standard administrative procedures for routine formulation approvals. Omelviq Therapeutics is required to submit post-marketing surveillance reports in accordance with the agreed-upon Risk Evaluation and Mitigation Strategy (REMS) plan.
+
+Any failure to comply with the conditions set forth in this Order may result in the suspension or revocation of the marketing authorization. The Authority retains the right to conduct periodic inspections of manufacturing facilities and to review post-marketing adverse event reports to ensure ongoing compliance with safety standards.
+
+V. SIGNATURE
+
+Issued this 10th day of August, 2026.
+
+/s/ Dr. Mattias Vesely
+Director of Clinical Assessments
+Formulation Review Authority
+
+cc: Omelviq Therapeutics, Regulatory Affairs Division
+Office of the Secretary, Formulation Review Authority
+Public Docket File, FRA-2026-08-10-OML

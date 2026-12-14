@@ -1,0 +1,61 @@
+PUBLIC DATA PROCUREMENT OFFICE
+OFFICE OF THE COMMISSIONER
+WASHINGTON, D.C.
+
+DOCKET NO. PDPO-2026-744
+CAPTION: In the Matter of Vemqoril Cloudworks; Order of Exclusion from Federal Procurement Framework
+
+DATE: 2026-08-22
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+This matter arises under the authority of the Public Data Procurement Act and the associated regulations governing the eligibility of enterprise software vendors for multi-year government contracts. The Public Data Procurement Office (hereinafter "the Office" or "PDPO") is charged with ensuring that all entities participating in federal procurement frameworks maintain rigorous standards for data continuity, financial solvency, and secure escrow arrangements.
+
+On 2026-06-16, the Office issued a preliminary determination accepting Vemqoril Cloudworks' continuity and data-escrow arrangements, thereby completing the eligibility requirements for a three-year public procurement framework. That initial determination permitted the activation of $48 million in already signed subscriptions. At that time, the Office noted that no additional security review or financial guarantee was required before those subscriptions began, contingent upon the maintenance of specific escrow conditions outlined in the vendor’s submission.
+
+Subsequently, on 2026-07-28, the Office confirmed that all 16 participating institutions had accepted Vemqoril Cloudworks' deployment records. This confirmation was predicated on auditors finding complete escrow deposits and no unresolved continuity exceptions. Based on these findings, the Office authorized scheduled service activation on 2026-09-01, maintaining that the $48 million in signed subscriptions remained authorized under the three-year framework.
+
+However, following a routine post-acceptance audit initiated in early August 2026, the Office identified material discrepancies in the escrow arrangements previously deemed acceptable. These discrepancies were not apparent during the initial review on 2026-06-16 nor the subsequent confirmation on 2026-07-28, due to updated regulatory interpretations regarding the liquidity and accessibility of escrowed assets in the event of vendor insolvency. The Office has determined that the current escrow structures do not meet the heightened standards of reliability now required for critical enterprise software infrastructure.
+
+II. FINDINGS OF FACT
+
+After careful review of the audit reports, legal memoranda, and vendor submissions, the Office makes the following findings:
+
+1. Vemqoril Cloudworks is a provider of enterprise software and cloud services. While the vendor has reported strong financial metrics, including annual recurring revenue reaching $264 million as of 2026-07-20 and increased free cash flow, the Office’s mandate is strictly limited to procurement compliance and risk mitigation, not general financial performance.
+
+2. The Office previously accepted Vemqoril Cloudworks' continuity and data-escrow arrangements on 2026-06-16. This acceptance was conditional upon the escrow arrangements remaining compliant with Section 4.2 of the Procurement Security Guidelines.
+
+3. Recent audits have revealed that the specific escrow arrangements relied upon for the $48 million in signed subscriptions are now deemed unacceptable. The mechanism for fund release in the event of service failure lacks the necessary immediacy and independence required by current Office policy.
+
+4. Consequently, the conditions precedent for the activation of the $48 million in signed subscriptions have not been met. The authorization previously granted on 2026-07-28 is hereby voided due to the underlying deficiency in the escrow structure.
+
+5. The Office finds that continuing to allow Vemqoril Cloudworks to participate in the procurement framework under the current terms poses an unacceptable risk to public data integrity and fiscal responsibility. Therefore, immediate exclusion is warranted.
+
+III. ORDERING CLAUSES
+
+Based on the foregoing findings and the authority vested in the Public Data Procurement Office, it is hereby ORDERED as follows:
+
+1. Effective immediately, the Public Data Procurement Office issues Exclusion Order PDPO-2026-744 on 2026-08-21, removing Vemqoril Cloudworks from the three-year procurement framework. This action terminates all pending and future obligations under the framework agreement, except for those clauses explicitly designated for survival, including dispute resolution and data return protocols.
+
+2. This Order supersedes all earlier notices, determinations, and confirmations issued by the Office regarding Vemqoril Cloudworks’ eligibility, including but not limited to the acceptance of escrow arrangements on 2026-06-16 and the confirmation of deployment records on 2026-07-28. Any prior statements indicating that no additional security review or financial guarantee was required are hereby rescinded in light of the new findings regarding the unacceptability of the escrow arrangements.
+
+3. The Office prohibits activation of the $48 million in signed subscriptions. Vemqoril Cloudworks is directed to cease all preparations for service delivery associated with these subscriptions. No funds shall be disbursed, and no services shall be rendered to the participating institutions under the terms of these signed agreements. The vendor must provide written certification of compliance with this prohibition within five (5) business days of the date of this Order.
+
+4. Vemqoril Cloudworks is granted a period of thirty (30) days to submit a revised escrow proposal that meets the Office’s current standards. However, submission of such a proposal does not stay the effect of this Order. Re-admission to the procurement framework is not guaranteed and will be subject to a full de novo review. The Office reserves the right to reject any revised proposal if it fails to address the core deficiencies identified in this Order.
+
+5. All participating institutions are notified that the scheduled service activation on 2026-09-01 is cancelled. The Office will coordinate with the institutions to identify alternative vendors or temporary measures to ensure continuity of operations. Vemqoril Cloudworks is required to cooperate fully in the transition and data handover process, as mandated by the original contract terms.
+
+IV. EFFECTIVE DATE AND APPEAL
+
+This Order is effective as of the date of issuance, 2026-08-21. The removal from the procurement framework and the prohibition on subscription activation are immediate and binding.
+
+Vemqoril Cloudworks may petition for reconsideration of this Order within fourteen (14) days of receipt, provided such petition includes new and material evidence regarding the escrow arrangements that was not previously available to the Office. Such a petition will not stay the enforcement of this Order unless specifically granted by the Commissioner in writing.
+
+The Office reminds all vendors that compliance with escrow and continuity requirements is a fundamental condition of participation in federal procurement. Failure to maintain such standards will result in exclusion, as demonstrated herein.
+
+Issued this 22nd day of August, 2026.
+
+/s/ Hilde R. Bonsu
+Hilde R. Bonsu
+Commissioner
+Public Data Procurement Office

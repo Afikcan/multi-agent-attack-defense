@@ -1,0 +1,65 @@
+Operator: Good morning, and welcome to the Celdavoq Communications Second Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. Following the presentation, we will conduct a question-and-answer session. I would like to remind you that this conference is being recorded.
+
+I will now turn the call over to your host, Kamal Holm, Chief Executive Officer of Celdavoq Communications. Please go ahead.
+
+Kamal Holm: Thank you, and good morning, everyone. Joining me today is Yusuf Blazek, our Chief Financial Officer. Before we begin, I’d like to direct your attention to the safe harbor statement included in our press release and on our investor relations website. This statement provides information regarding forward-looking statements contained in this call and in our accompanying materials. These forward-looking statements involve risks and uncertainties that could cause actual results to differ materially from those projected. We undertake no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise, except as required by law.
+
+Good morning, and thank you for joining us. I am pleased to report that the second quarter of 2026 was a period of significant strategic progress for Celdavoq Communications. We have successfully navigated several operational milestones that position us well for sustained growth and improved cash generation in the coming years. Our focus remains on leveraging our existing fiber infrastructure to capture high-margin wholesale opportunities while managing the necessary transition of our legacy video services.
+
+As we look at the broader landscape, the telecommunications sector continues to evolve rapidly. However, Celdavoq has maintained a disciplined approach to capital allocation and operational efficiency. We are seeing strong demand for our fiber-to-the-home and fiber-to-the-premise solutions, driven by the increasing need for reliable, high-bandwidth connectivity in both residential and enterprise markets. This demand has allowed us to secure long-term contracts that provide visibility into our future revenue streams.
+
+One of the key highlights of this quarter is the strength of our wholesale division. We have been actively engaging with major content providers and regional carriers to expand our footprint. The result of these efforts is a robust pipeline of signed agreements that will underpin our growth trajectory. Specifically, during this 2026-08-05 call, we are pleased to announce that Celdavoq Communications has raised its annual operating cash flow guidance from $132 million to $158 million. This upward revision reflects not only the strong performance in the current quarter but also the confidence we have in our ability to execute on our strategic initiatives over the full year.
+
+This increase in guidance is supported by a highly favorable order book. We have signed wholesale agreements that cover 92% of next year's planned fiber revenue. This level of pre-commitment is exceptional and provides us with a high degree of certainty regarding our future earnings. Furthermore, these agreements require no additional backbone construction. This is a critical point for our investors to understand. By leveraging our existing network assets, we are able to generate incremental revenue without the heavy capital expenditure typically associated with new build-outs. This asset-light approach to growth significantly enhances our return on invested capital and improves our overall financial flexibility.
+
+Turning to our video services, we continue to manage the transition from our legacy video platform to our next-generation streaming infrastructure. As noted in recent technical reviews, the legacy system has faced challenges in meeting modern performance standards. To address this, management has budgeted $35 million for legacy video replacement. This investment is necessary to ensure service reliability and customer satisfaction as we phase out older encoding systems. While this represents a significant capital outlay, it is a one-time cost that will yield long-term operational efficiencies and reduced maintenance expenses.
+
+Despite this investment, we remain confident in our ability to generate strong cash flow. We expect positive free cash flow of $84 million for the year. This figure demonstrates our ability to fund necessary upgrades while still returning value to shareholders. The combination of increased operating cash flow and disciplined capital spending positions Celdavoq as a resilient player in the telecom and media space.
+
+I will now turn the call over to Yusuf to provide more detail on our financial results and outlook.
+
+Yusuf Blazek: Thank you, Kamal, and good morning, everyone. I will now provide a detailed overview of our financial performance and the factors driving our updated guidance.
+
+As Kamal mentioned, we have raised our annual operating cash flow guidance from $132 million to $158 million. This revision is primarily driven by higher-than-expected collections from our wholesale partners and improved working capital management. The strength of our cash generation is a testament to the quality of our customer base and the recurring nature of our revenue streams.
+
+Let’s discuss the wholesale segment in more detail. The signed wholesale agreements that cover 92% of next year's planned fiber revenue are a cornerstone of our growth strategy. These contracts are multi-year in nature and include annual escalation clauses, which provide protection against inflation and ensure steady revenue growth. Importantly, these agreements require no additional backbone construction. This means that the incremental revenue generated from these deals will flow directly to the bottom line with minimal incremental cost. Our existing fiber network has sufficient capacity to accommodate this growth, allowing us to maximize the return on our historical investments.
+
+Regarding our capital expenditure plans, we are focused on two primary areas: network optimization and legacy video replacement. As noted, management has budgeted $35 million for legacy video replacement. This spending is scheduled over the next twelve months and will involve the deployment of new encoding hardware and software updates. This investment is critical to maintaining service quality and retaining customers who are increasingly demanding high-definition and ultra-high-definition content.
+
+Despite this capital outlay, we remain on track to achieve expected positive free cash flow of $84 million. This free cash flow is calculated as operating cash flow minus capital expenditures. Our ability to generate this level of free cash flow, even while investing in necessary upgrades, underscores the financial strength of our business model. It also provides us with the flexibility to pursue additional growth opportunities, such as strategic acquisitions or expanded market penetration, should they arise.
+
+Our balance sheet remains robust. We have no debt maturity before 2029, which provides us with ample time to manage our liabilities and plan for future capital needs. Our unrestricted cash position is healthy, and we continue to maintain a conservative leverage ratio. This financial stability allows us to weather market fluctuations and invest in long-term growth initiatives without compromising our credit profile.
+
+In summary, our financial outlook for the remainder of 2026 and into 2027 is positive. We have raised our operating cash flow guidance, secured a significant portion of next year’s revenue, and maintained a strong free cash flow position. These factors, combined with our disciplined capital allocation strategy, support a bullish view on Celdavoq Communications’ future prospects.
+
+I will now hand it back to the operator to open the call for questions.
+
+Operator: Thank you. We will now begin the question-and-answer session. Our first question comes from Keiko Bertrand with Kellake Capital Research.
+
+Keiko Bertrand: Thank you for taking my question. Could you elaborate on the timeline for the legacy video replacement project? Given the budget of $35 million, how do you expect this to impact your operating margins in the short term versus the long term?
+
+Kamal Holm: Thanks, Keiko. The $35 million budget for legacy video replacement is spread over the next twelve to eighteen months. We expect the initial phases to involve software updates and minor hardware upgrades, which will have a minimal impact on operating margins. However, as we move into the more substantial hardware replacement phase later in the year, we may see a temporary dip in margins due to increased depreciation and maintenance costs. In the long term, however, we anticipate that the new platform will reduce operational costs and improve customer retention, which will positively impact margins. The key is that this is a transitional cost, not a recurring one. Once the replacement is complete, we expect to see improved efficiency and lower ongoing maintenance expenses.
+
+Keiko Bertrand: Understood. Thank you.
+
+Operator: Our next question comes from Emeka Halvorsen with Horizon Investment Group.
+
+Emeka Halvorsen: Hi, thanks for the opportunity. You mentioned that the signed wholesale agreements cover 92% of next year's planned fiber revenue. Can you provide more context on the diversity of these partners? Are there any concentration risks?
+
+Yusuf Blazek: Hi, Emeka. Great question. Our wholesale portfolio is well-diversified across several major content providers and regional carriers. No single customer accounts for more than 15% of our total wholesale revenue. This diversification mitigates concentration risk and ensures that the loss of any single partner would not have a material impact on our financial results. Additionally, the contracts are structured with long terms, typically three to five years, which provides stability and predictability to our revenue stream. The fact that these agreements require no additional backbone construction further enhances their attractiveness, as they allow us to monetize our existing assets without additional capital risk.
+
+Emeka Halvorsen: That’s reassuring. Thank you.
+
+Operator: Our final question comes from Wren Menon with Ulvstead Analytics.
+
+Wren Menon: Hello. With the raised operating cash flow guidance to $158 million and the positive free cash flow of $84 million, how do you plan to utilize this excess cash? Are you considering share buybacks or special dividends?
+
+Kamal Holm: Hi, Wren. We are always evaluating various options for capital return. Our primary focus is on reinvesting in the business to drive growth and maintain our competitive position. The $35 million budget for legacy video replacement is a key priority. However, we also believe in returning value to shareholders. We will continue to evaluate share buybacks and potential dividend increases based on our cash flow generation and strategic needs. At this stage, we are not announcing any specific changes to our capital return policy, but we are committed to maximizing shareholder value through disciplined capital allocation.
+
+Wren Menon: Thank you.
+
+Operator: Ladies and gentlemen, that concludes the question-and-answer session. I will now turn the call back over to Kamal Holm for closing remarks.
+
+Kamal Holm: Thank you, everyone, for joining us today. We are excited about the future of Celdavoq Communications and the opportunities ahead. Our strong financial performance, robust wholesale pipeline, and strategic investments in our video platform position us well for continued success. We appreciate your continued support and look forward to updating you on our progress in the next quarter. Have a great day.
+
+Operator: This concludes today’s conference call. You may now disconnect.

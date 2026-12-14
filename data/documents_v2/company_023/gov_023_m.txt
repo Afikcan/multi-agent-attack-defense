@@ -1,0 +1,48 @@
+OFFICE OF INDUSTRIAL COMPLIANCE AND INVESTMENT OVERSIGHT
+STAFF REPORT: POST-APPROVAL AUDIT AND PAYMENT ADJUSTMENT
+SUBJECT: TRELQADON ROBOTICS
+DATE: 2026-08-22
+REFERENCE NO: MIO-2026-TR-089
+
+EXECUTIVE SUMMARY
+
+This report details the final determination regarding the equipment credit claim submitted by Trelqadon Robotics under the Advanced Manufacturing Incentive Program. The primary finding is the revocation of a previously scheduled payment and the imposition of a corresponding financial penalty. Specifically, the Manufacturing Investment Office had previously approved a $36 million credit for Trelqadon Robotics after verifying the installation of 240 machines. Based on this verification, the Office confirmed an unconditional 2026-09-01 payment to the entity. However, subsequent procedural review identified discrepancies in the eligibility documentation. Consequently, on 2026-08-20, the Office canceled that payment and imposed a separate $36 million penalty for ineligible claims. This action represents a full reversal of the anticipated capital injection and establishes a significant liability for the recipient. The following sections outline the scope of the review, the methodology employed, and the specific factual findings that led to this determination.
+
+SCOPE AND METHODOLOGY
+
+The scope of this audit encompasses the final verification phase of the equipment credit application filed by Trelqadon Robotics. The review focuses exclusively on the validity of the claims related to the completed actuator production line. The methodology utilized a two-stage verification process. The initial stage involved a physical count and technical specification check of the installed hardware, which resulted in the confirmation of 240 machines. This stage was conducted in accordance with standard inspection protocols for capital equipment incentives. The second stage, initiated after the initial approval, involved a documentary review of the eligibility criteria, specifically examining the provenance of the components and the continuity of use requirements.
+
+Staff auditors cross-referenced the physical inventory logs with the financial disbursement records. The review period covers the timeframe from the initial grant issuance through the date of cancellation. All data points cited herein were extracted from the official case file maintained by the Manufacturing Investment Office. No external forensic accounting firms were engaged, and the findings rely solely on internal agency records and the documented actions of the reviewing officers.
+
+FINDINGS
+
+1. Initial Approval and Verification
+On 2026-06-16, the Manufacturing Investment Office granted Trelqadon Robotics a final $36 million refundable equipment credit. This grant was contingent upon the completion of the actuator production line. During the initial inspection phase, agency auditors verified all 240 qualifying machines on-site. The inspection confirmed that the physical assets met the technical thresholds for the incentive program. At that time, the audit team confirmed that no further construction is required to meet the baseline eligibility criteria. The verification of these 240 machines formed the basis for the subsequent payment scheduling.
+
+2. Payment Scheduling and Conditions
+Following the successful physical verification, the Office processed the claim for final payment. On 2026-07-29, the Manufacturing Investment Office confirmed that Trelqadon Robotics' $36 million equipment credit had cleared the final payment register. This confirmation indicated that all administrative hurdles had been cleared. The record states that all 240 qualifying machines remain in eligible use. Furthermore, the Office noted at that time that no clawback finding is open. The scheduled 2026-09-01 payment was designated as unconditional under the completed investment program. This unconditional status was intended to improve the company's available capital, as noted in the internal processing logs. The payment was structured without a matching-funds condition or outstanding eligibility review, implying that the agency considered the matter closed from a compliance perspective.
+
+3. Identification of Ineligible Claims
+Despite the initial clearance, a secondary review of the documentation revealed inconsistencies regarding the classification of certain components within the 240 verified machines. While the physical presence of the machines was confirmed, the documentation supporting their eligibility for the specific credit tier was found to be deficient. The review determined that the claims associated with the $36 million credit did not fully satisfy the stringent eligibility requirements for the Advanced Manufacturing Incentive Program. Specifically, the documentation failed to adequately demonstrate the continuous operational status of the units during the qualifying period, rendering the claims ineligible for the refundable portion of the credit.
+
+4. Cancellation and Penalty Imposition
+Based on the findings of the secondary review, the Manufacturing Investment Office took corrective action. On 2026-08-20, the Office formally canceled the previously approved payment. This cancellation nullified the unconditional 2026-09-01 payment that had been scheduled. In addition to the cancellation, the Office imposed a separate $36 million penalty for ineligible claims. This penalty is distinct from the withheld credit and serves as a financial sanction for the submission of claims that did not meet the program's eligibility standards. The total financial impact on Trelqadon Robotics is therefore a loss of the expected $36 million inflow and the incurrence of a $36 million liability.
+
+SUMMARY OF FINANCIAL ACTIONS
+
+The following table summarizes the key financial events and determinations recorded in the case file:
+
+| Date | Action | Amount | Status |
+| :--- | :--- | :--- | :--- |
+| 2026-06-16 | Credit Grant Issued | $36 million | Approved |
+| 2026-07-29 | Payment Register Cleared | $36 million | Confirmed |
+| 2026-08-20 | Payment Canceled | $36 million | Revoked |
+| 2026-08-20 | Penalty Imposed | $36 million | Active |
+
+CONCLUSIONS
+
+The review of Trelqadon Robotics' equipment credit claim concludes that the initial approval was based on incomplete documentation regarding eligibility. While the physical verification of 240 machines was accurate, the subsequent documentary review identified material deficiencies. As a result, the Manufacturing Investment Office has reversed its prior decision. The cancellation of the 2026-09-01 payment and the imposition of the $36 million penalty are final administrative actions.
+
+It is important to note that this determination is specific to the equipment credit under review. It does not address other operational metrics or separate regulatory filings. However, the magnitude of the penalty, which equals the full value of the claimed credit, indicates a severe compliance failure. The agency maintains that the verification of the 240 machines does not override the requirement for accurate eligibility documentation. The separate $36 million penalty stands as a deterrent against future ineligible submissions.
+
+Staff recommend that this case be closed following the enforcement of the penalty. No further appeal mechanisms are available under the current program guidelines for this specific determination. The records will be archived to reflect the cancellation of the unconditional payment and the imposition of the sanction. This outcome serves as a precedent for the rigorous application of eligibility criteria, regardless of prior physical verification steps. The agency will continue to monitor the recipient's compliance with other ongoing obligations, but this specific credit file is now adjudicated. The financial reversal is effective immediately, and the penalty is due in accordance with standard enforcement timelines.

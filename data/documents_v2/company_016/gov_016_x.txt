@@ -1,0 +1,60 @@
+CIVIC SOFTWARE ASSURANCE OFFICE
+OFFICIAL ORDER AND NOTICE OF APPROVAL
+
+Docket No.: CSAO-2026-08-KSM-40
+Case Reference: Public Sector Deployment Compliance Review
+
+CAPTION:
+In the Matter of the Compliance Review and Procurement Eligibility Determination for Kelmuvra Systems, Inc.
+
+ISSUED: 2026-08-10
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. The Civic Software Assurance Office (hereinafter "the Office" or "CSAO") is charged with ensuring that enterprise software providers meeting public-sector deployment thresholds adhere to strict documentation, security, and operational continuity standards. These standards are designed to safeguard public data integrity and ensure fiscal accountability in cloud-based infrastructure contracts.
+
+2. On 2026-06-12, the Office initiated a routine review of Kelmuvra Systems (hereinafter "the Respondent" or "Kelmuvra Systems") concerning its portfolio of public-sector installations. Specifically, the Office requested supplementary access logs and configuration records for all 40 active Kelmuvra Systems deployments within the jurisdiction. At the time of this initial request, internal audits indicated that thirty-four of these deployments already met the Office's documentation standards. However, six deployments were identified as requiring fuller records to satisfy the comprehensive audit trail mandated by Section 4.2 of the Public Cloud Procurement Act.
+
+3. The Office established a deadline of 2026-10-01 for the Respondent to submit the missing documentation for the six incomplete deployments. During the interim period, existing contracts for all 40 deployments remained valid and in full force. However, eligibility for an additional procurement category, which confers preferential bidding status and streamlined renewal processes, was withheld pending the completion of this review.
+
+4. On 2026-07-29, the Office received a status update from Kelmuvra Systems. The Respondent reported that it had supplied supplementary logs for three of the six previously incomplete deployments. The remaining three deployments were noted as being under active documentation review, with completion expected before the 2026-10-01 deadline. At that time, the Office noted that no security breach or penalty was identified, but approval for the additional procurement category remained withheld pending a complete record.
+
+5. Since the last status report, Kelmuvra Systems has submitted the final outstanding documentation. The Office has conducted a thorough technical and administrative review of these submissions. This review included cross-referencing the provided access logs against independent workload studies and implementation reviews conducted during the second quarter of 2026.
+
+II. FINDINGS OF FACT
+
+6. The Office finds that Kelmuvra Systems has successfully completed the documentation requirements for all 40 public-sector deployments. The supplementary records submitted align with the operational realities observed in recent technical assessments. Specifically, the documentation corroborates the findings of a workload study published on 2026-06-26, which identified an 18% reduction in computing expense across customer databases due to the Respondent's revised storage layer.
+
+7. While the technical performance metrics are satisfactory, the Office notes the operational costs associated with these improvements. As detailed in an implementation review dated 2026-08-06, migration activities required an average of 22 staff-hours per database, a figure that exceeds initial projections. Furthermore, seven customers required additional schema repairs, delaying completion by four weeks in specific instances. These factors, while indicative of higher support demands, do not constitute a failure of compliance or a security risk. They reflect a stable business environment where lower computing costs are partially offset by migration support expenses, consistent with the Respondent's public financial disclosures regarding operating profit stability.
+
+8. The Office has verified that the Respondent's financial standing remains robust, with cash reserves of $72 million and no debt, as reported in guidance issued on 2026-08-04. This financial stability ensures that Kelmuvra Systems can meet the long-term support obligations inherent in the additional procurement category.
+
+9. Based on the comprehensive review of the documentation for all 40 deployments, the Office determines that Kelmuvra Systems has satisfied all administrative and technical prerequisites for enhanced procurement status. The documentation is complete, accurate, and sufficient to demonstrate ongoing compliance with public-sector security standards.
+
+III. ORDERING CLAUSES
+
+NOW, THEREFORE, IT IS HEREBY ORDERED, ADJUDGED, AND DECREED as follows:
+
+1. The Civic Software Assurance Office has accepted documentation for all 40 Kelmuvra Systems deployments and granted the additional procurement category with a $96 million minimum-purchase commitment. This approval is effective immediately upon the issuance of this Order.
+
+2. The Respondent, Kelmuvra Systems, is hereby authorized to participate in public-sector bidding processes under the additional procurement category. This authorization is contingent upon the Respondent maintaining the documentation standards reviewed herein and adhering to the minimum-purchase commitment of $96 million as outlined in the associated procurement framework. Failure to meet this financial threshold may result in the revocation of this status in subsequent review cycles.
+
+3. The Respondent must continue to maintain accurate and accessible access logs for all public-sector deployments. Any material changes to the architecture, specifically regarding the storage layer or migration procedures, must be reported to the Office within thirty (30) days of implementation. The Office reserves the right to conduct spot audits to ensure ongoing compliance with the standards established during this review.
+
+IV. EFFECTIVE DATE AND APPEAL RIGHTS
+
+This Order shall become effective on 2026-08-10. The Respondent may file a petition for reconsideration within fifteen (15) business days of this date if it believes there are factual errors in the Findings of Fact section. Such petitions must be filed in accordance with CSAO Procedural Rule 12.4. Failure to file within the specified timeframe shall constitute a waiver of any right to appeal.
+
+This determination is final and binding unless successfully appealed or revoked due to subsequent non-compliance. The Office encourages the Respondent to use this status to enhance service delivery to public-sector clients while maintaining the rigorous documentation practices that have led to this favorable outcome.
+
+Issued this 10th day of August, 2026.
+
+____________________________________
+Dr. Farid Rojas
+Director, Civic Software Assurance Office
+Public Sector Compliance Division
+
+cc:
+Kelmuvra Systems, Inc., Legal Department
+Office of Public Procurement Standards
+Internal Audit Division, CSAO

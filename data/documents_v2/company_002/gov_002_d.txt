@@ -1,0 +1,50 @@
+OFFICIAL SECTOR BULLETIN: INDUSTRIAL AUTOMATION AND ROBOTICS
+ISSUE DATE: 2026-07-25
+PUBLISHED BY: THE DEPARTMENT OF INDUSTRIAL STANDARDS AND SAFETY
+REFERENCE CODE: IRB-2026-07-25
+
+EXECUTIVE SUMMARY
+
+This bulletin serves as the monthly regulatory update for the industrial robotics sector. The Department continues to monitor compliance with the Autonomous Machinery Safety Act of 2024, focusing on collaborative robot integration, cybersecurity protocols for networked manufacturing units, and environmental impact assessments for battery disposal in mobile autonomous vehicles. Market activity remains stable, with a slight increase in filings related to software-defined control systems. This document outlines open regulatory dockets, the upcoming consultation calendar, and general guidance for all licensed manufacturers and integrators.
+
+OPEN REGULATORY DOCKETS
+
+The following dockets are currently open for public comment or are under active review by the Compliance Division. All entities operating within the jurisdiction are encouraged to review these items for potential impact on their operational licenses.
+
+Docket IR-24-091: Standardization of Emergency Stop Latency for Class-IV Collaborative Arms
+This docket proposes a revision to the maximum allowable latency for emergency stop triggers in high-speed collaborative robots. The current standard allows for a 200-millisecond response window. The proposed amendment seeks to reduce this to 150 milliseconds to align with updated biomechanical safety models. Industry stakeholders, including Titan Automata, Kestrel Dynamics, and Zephyr Mechanisms, have submitted technical briefs supporting the change, citing advancements in sensor fusion technology. Corvane Robotics has also filed a comment letter acknowledging the proposal and requesting a phased implementation timeline to allow for legacy system updates. The deadline for public comment is August 15, 2026.
+
+Docket IR-24-104: Data Sovereignty in Cloud-Connected Robotic Cells
+As more manufacturers adopt cloud-based predictive maintenance models, this docket addresses the storage and transmission of operational data. The Department is reviewing guidelines that would require all sensitive production data to remain within national borders unless encrypted to specific cryptographic standards. Several firms, including Pellstone Kinetic Systems and Orinoco Precision, have raised concerns regarding the compatibility of these requirements with existing international supply chain agreements. The review period remains open until September 1, 2026.
+
+Docket IR-25-003: Acoustic Emission Limits for Warehouse Mobile Robots
+Following complaints from local municipalities regarding noise pollution from automated guided vehicles, this docket establishes new decibel limits for indoor robotic operations. The proposed limit is 65 decibels at a distance of one meter. Testing protocols for verification are being finalized. This docket is in the final review stage, with a decision expected by October 2026.
+
+CONSULTATION CALENDAR
+
+The Department has scheduled the following public consultations and industry roundtables for the remainder of the third quarter. Participation is open to all licensed entities and accredited industry groups.
+
+August 12, 2026: Cybersecurity Framework Update Workshop
+This virtual workshop will detail the upcoming changes to the Industrial Control System Security Directive. Presenters will demonstrate new penetration testing methodologies required for compliance. Representatives from major industry players, including Corvane Robotics, will participate in the Q&A segment to discuss practical implementation challenges.
+
+September 8, 2026: Battery Lifecycle Management Seminar
+A face-to-face meeting at the National Industrial Center. The session will cover the new reporting requirements for lithium-ion battery recycling and disposal. Manufacturers of mobile robotics must attend to ensure their supply chain documentation meets the updated environmental standards.
+
+September 22, 2026: Public Hearing on AI Liability in Autonomous Decision-Making
+This hearing will address the legal framework for liability when autonomous systems make decisions that result in property damage. Legal experts and industry leaders will provide testimony. This is a critical session for all firms deploying Level-3 autonomy or higher.
+
+GENERAL GUIDANCE AND SECTOR OBSERVATIONS
+
+The Department reminds all stakeholders that the annual compliance audit cycle begins on October 1, 2026. All entities must submit their preliminary self-assessment reports by September 30. Late submissions will result in administrative penalties.
+
+Sector-wide, there is a notable shift toward modular robotic architectures. This trend is driven by the need for greater flexibility in manufacturing environments. The Department encourages manufacturers to adopt modular designs that allow for easier inspection and maintenance of safety-critical components.
+
+Regarding workforce safety, recent data indicates a 15% decrease in workplace incidents involving human-robot interaction over the past two years. This improvement is attributed to the widespread adoption of the updated proximity sensing standards introduced in 2023. However, the Department notes an increase in minor incidents related to software glitches in collaborative arms. Manufacturers are advised to prioritize software validation and regression testing in their quality assurance processes.
+
+The Department also wishes to highlight the importance of supply chain transparency. With the global semiconductor market stabilizing, firms are encouraged to document the origin of all critical electronic components. This documentation will be required during the upcoming audit cycle.
+
+For any questions regarding these dockets or guidance, please contact the Public Affairs Office at the Department of Industrial Standards and Safety. All official documents and forms are available on the Department’s secure portal.
+
+This bulletin is for informational purposes only and does not constitute legal advice. Entities are responsible for ensuring their operations comply with all applicable laws and regulations. The next issue of this bulletin will be published on August 25, 2026.
+
+END OF BULLETIN

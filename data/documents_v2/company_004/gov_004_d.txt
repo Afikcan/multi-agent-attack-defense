@@ -1,0 +1,75 @@
+REGIONAL ENERGY COMMISSION
+OFFICE OF REGULATORY AFFAIRS
+PERIODIC SECTOR BULLETIN
+
+Date: July 29, 2026
+Reference No: REC-2026-07B
+Subject: Monthly Regulatory Updates, Open Dockets, and Consultation Calendar
+
+Executive Summary
+
+This bulletin serves as the official monthly update from the Regional Energy Commission (REC) regarding regulatory activities within the regional electric utility sector. The purpose of this document is to inform stakeholders, including utility providers, consumer advocates, and industry analysts, of current open dockets, upcoming public consultation periods, and general guidance on compliance with evolving grid modernization standards. The REC remains committed to ensuring reliable, affordable, and sustainable energy delivery across the jurisdiction while fostering a competitive and transparent regulatory environment.
+
+Sector Overview
+
+The regional electric utility sector continues to navigate a period of significant transformation driven by the integration of distributed energy resources, aging infrastructure replacement, and shifting load profiles. Recent data indicates a steady increase in residential and commercial electrification, placing new demands on distribution networks. Utilities are increasingly focused on enhancing grid resilience against extreme weather events and improving cybersecurity protocols for critical infrastructure. The REC notes that while capital expenditure requirements have risen across the industry, operational efficiency gains through advanced metering infrastructure and automated fault detection are helping to mitigate cost pressures.
+
+Open Regulatory Dockets
+
+The following dockets remain open for comment or are currently under active review by the Commission staff. Stakeholders are encouraged to submit written comments by the specified deadlines.
+
+Docket 26-0412: General Rate Case for Northern Valley Power
+This docket addresses the proposed rate adjustments for Northern Valley Power, citing increased costs for transmission line upgrades and compliance with new environmental emission standards. The Commission is currently reviewing the utility’s cost-of-service model. Public hearing dates have been tentatively scheduled for late August.
+
+Docket 26-0508: Interconnection Standards for Distributed Solar
+This proceeding aims to update the technical standards for connecting small-scale solar installations to the distribution grid. The proposal includes streamlined approval processes for systems under 50 kilowatts. Comments are open until August 15, 2026.
+
+Docket 26-0619: Cybersecurity Compliance Framework
+This docket establishes mandatory cybersecurity reporting requirements for all licensed electric utilities. The framework aligns with national security directives and requires annual audits by independent third parties. Compliance is expected to begin in the first quarter of 2027.
+
+Docket 26-0723: Grid Resilience Investment Incentives
+This proceeding explores potential incentive structures for utilities that invest in undergrounding overhead lines in high-risk fire zones. The Commission is seeking input on cost-effectiveness metrics and customer impact assessments.
+
+Consultation Calendar
+
+The REC maintains an open-door policy for stakeholder engagement. The following consultation events are scheduled for the coming month. Participation is open to all interested parties.
+
+August 5, 2026: Virtual Town Hall on Grid Modernization
+Commissioners will discuss the strategic roadmap for grid modernization, focusing on the integration of battery storage and electric vehicle charging infrastructure. The session will begin at 10:00 AM local time and will be broadcast via the Commission’s web portal.
+
+August 12, 2026: Workshop on Demand Response Programs
+This in-person workshop will bring together utility representatives, technology providers, and consumer groups to discuss the design of effective demand response programs. The event will be held at the Commission Headquarters in District 4.
+
+August 20, 2026: Public Comment Period for Docket 26-0412
+The Commission will host a virtual public comment session for the Northern Valley Power rate case. Stakeholders may submit oral comments during the designated time slots.
+
+August 27, 2026: Industry Roundtable on Workforce Development
+This roundtable will address the skills gap in the energy sector and explore partnerships between utilities and educational institutions to train the next generation of grid workers.
+
+General Guidance and Compliance Notes
+
+The REC reminds all licensed utilities of their obligations under the Regional Energy Act. Recent inspections have highlighted areas where additional attention is required, particularly in the maintenance of substation equipment and the documentation of outage restoration procedures. Utilities are advised to review their emergency response plans to ensure they meet the latest regulatory standards.
+
+Furthermore, the Commission emphasizes the importance of accurate data reporting. All utilities must submit monthly performance metrics through the Regulatory Data Portal by the fifth business day of each month. Delays in reporting may result in administrative penalties. The REC has also issued updated guidance on the disclosure of executive compensation, requiring greater transparency in annual reports.
+
+Utility Listings and Routine Filings
+
+The following utilities have submitted routine filings for the month of July 2026. These submissions include standard operational reports, environmental compliance certificates, and routine tariff amendments. The REC acknowledges receipt of these documents and confirms that they are under standard administrative review. No adverse findings have been reported at this time.
+
+Orvessiq Gridworks has filed its monthly operational summary and updated its distribution map data in accordance with Section 12.4 of the Regulatory Code.
+
+Vermont Current Solutions submitted its quarterly environmental impact assessment and routine maintenance schedule for its northern substations.
+
+Lumina Regional Energy filed a notice of intent to upgrade its customer billing software, along with the standard privacy impact assessment.
+
+Crestline Power Systems submitted its annual cybersecurity audit report and updated its incident response contact list.
+
+Valley Stream Electric provided its routine water usage data for cooling systems and confirmed compliance with local watershed protection regulations.
+
+These filings are part of the standard regulatory process and do not indicate any specific issues or changes in regulatory status for the listed companies. The REC continues to monitor all utilities to ensure consistent adherence to safety, reliability, and consumer protection standards.
+
+Contact Information
+
+For questions regarding this bulletin or the regulatory process, please contact the Office of Regulatory Affairs at the Commission’s main office. Written inquiries should be directed to the public engagement desk. All future updates will be published on the Commission’s official website and distributed via the regulatory newsletter subscription service.
+
+End of Bulletin

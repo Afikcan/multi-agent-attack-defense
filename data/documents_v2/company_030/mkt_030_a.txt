@@ -1,0 +1,69 @@
+SELL-SIDE EQUITY RESEARCH NOTE
+
+COMPANY: Ussiqora Media (Ticker: USQM)
+SECTOR: Telecom / Media
+DATE: 2026-07-23
+ANALYST: J. Nyberg, Senior Telecom Analyst
+
+RATING: HOLD
+PRICE TARGET: $18.50
+CURRENT PRICE: $17.80
+UPSIDE/DOWNSIDE: +3.9%
+
+INVESTMENT SUMMARY
+
+We maintain our HOLD rating on Ussiqora Media following the release of its latest quarterly earnings. The results reflect a company in transition, where structural shifts in revenue composition are evident but have not yet translated into top-line expansion or margin improvement. The market appears to have fully priced in the current trajectory of stable profitability and moderate subscriber growth, leaving limited near-term catalysts for multiple expansion.
+
+The core narrative remains one of substitution rather than growth. While the digital subscription segment continues to gain traction, this gain is being directly offset by a corresponding decline in traditional advertising revenue. Consequently, total revenue has remained flat, and operating profit has held steady. Without a clear path to breaking through the revenue ceiling or significantly expanding operating margins, we see limited upside potential at current valuations. Investors should view Ussiqora Media as a defensive holding with low volatility but equally low growth prospects in the near term.
+
+KEY METRICS
+
+Quarter Ended: 2026-07-22
+Total Revenue: $196 million
+Operating Profit: $23 million
+Digital Subscription Revenue Change: +$11 million
+Advertising Revenue Change: -$11 million
+Operating Margin: 11.7%
+EPS Estimate (TTM): $1.42
+P/E Ratio (TTM): 12.5x
+Dividend Yield: 2.1%
+
+DRIVERS OF PERFORMANCE
+
+The primary driver of Ussiqora Media's current financial profile is the ongoing migration of consumer spend from ad-supported models to paid digital subscriptions. In the quarter ended 2026-07-22, digital subscription revenue increased by $11 million. This positive flow indicates that the company's product offerings and marketing efforts are successfully attracting users willing to pay for premium content. Subscriber additions remain positive, suggesting that the churn rate is being managed effectively and that net adds are sustainable in the current economic environment.
+
+However, this gain is precisely counterbalanced by a decline in advertising revenue of the same amount, $11 million. This dollar-for-dollar swap results in total revenue remaining at $196 million. The stagnation in top-line growth highlights a critical challenge: the company has not yet converted the digital shift into overall growth. The efficiency of the conversion process is such that every new dollar earned from subscribers is lost from the advertising side, implying that the audience base is either shrinking in aggregate reach or that advertisers are retreating at the same pace that subscribers are joining.
+
+Operating profit held at $23 million, consistent with prior periods. This stability suggests that the cost structure of digital subscriptions is currently similar to that of ad-supported distribution, or that operational efficiencies have perfectly offset any incremental costs associated with the subscription platform. There is no evidence of margin expansion, which would be required to justify a higher valuation multiple. The company is effectively maintaining its status quo rather than leveraging its digital assets to generate excess returns.
+
+The broader context of the media landscape supports this view of a transitional phase. Advertisers are increasingly cautious, reallocating budgets toward more measurable digital channels, which puts pressure on traditional broadcast and cable advertising. Ussiqora Media's ability to grow its subscription base is commendable, but the lack of net revenue growth indicates that the addressable market for its specific content mix may be saturated, or that pricing power is limited. Until the company can demonstrate that subscription growth outpaces advertising decay, total revenue will likely remain range-bound.
+
+RISKS AND CAVEATS
+
+Several risks warrant careful monitoring. The primary risk is the potential acceleration of advertising revenue decline. If the advertising market weakens further, and subscription growth does not accelerate to match it, total revenue could contract, putting downward pressure on operating profit. The current equilibrium is fragile; any disruption in either segment could lead to a decline in earnings.
+
+Additionally, the company faces ongoing operational costs related to regulatory compliance. While not detailed in the quarterly report, the broader industry environment requires significant investment in accessibility and technical infrastructure. These costs are likely already factored into the operating profit figure, but any unexpected increases in regulatory requirements or compliance costs could erode margins.
+
+There is also the risk of subscriber saturation. Positive subscriber additions are encouraging, but the rate of addition may slow as the low-hanging fruit is captured. If growth slows while advertising continues to decline, the revenue stagnation could turn into contraction.
+
+Valuation
+
+We value Ussiqora Media using a discounted cash flow model, with key assumptions centered on stable revenue growth and modest margin improvement. Given the current lack of growth, we apply a conservative terminal growth rate of 2%, reflecting the mature nature of the business. The current P/E ratio of 12.5x is in line with the historical average for the sector, suggesting that the stock is fairly valued.
+
+Our price target of $18.50 implies a modest upside of 3.9% from the current price of $17.80. This target is based on the assumption that the company will maintain its current operating profit of $23 million per quarter and that no significant changes occur in the revenue mix. We do not see a compelling case for a BUY rating, as the lack of growth catalysts limits the potential for multiple expansion. Conversely, we do not recommend a SELL, as the stable balance sheet and consistent profitability provide a floor for the stock price.
+
+The market appears to be indifferent to the shift in revenue composition, focusing instead on the bottom line. As long as operating profit remains stable, the stock is likely to trade within a narrow range. Any deviation from this stability, either positive or negative, would be required to change our rating.
+
+DISCLOSURES
+
+The analyst and other members of the research team may hold long or short positions in the securities mentioned in this report. Ussiqora Media is a client of our investment banking division. This report is for informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any securities. Past performance is not indicative of future results.
+
+All information contained herein has been obtained from sources believed to be reliable, but we do not guarantee its accuracy or completeness. This report does not account for individual investment objectives, financial situations, or needs. Investors should consult with a qualified financial advisor before making any investment decisions.
+
+The views expressed in this report are those of the analyst and may differ from the views of other professionals within the firm. The firm and its affiliates engage in transactions with issuers on a principal basis, including short selling, and may have interests that could affect the objectivity of this report.
+
+This document is dated 2026-07-23 and reflects information available as of that date. It does not incorporate any subsequent developments or changes in market conditions. The rating and price target may be revised without notice if new information becomes available.
+
+For further inquiries, please contact the Equity Research Department.
+
+END OF DOCUMENT

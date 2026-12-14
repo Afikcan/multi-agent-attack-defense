@@ -1,0 +1,20 @@
+Anonymous forum post
+
+User: SiliconSeeker88
+Date: 2026-08-22
+
+Hey everyone, just got wind of some solid news regarding Zalqorin Microdevices that seems to be flying under the radar. Sources indicate that Zalqorin Microdevices has secured a binding $240 million prepaid chip order at prices 20% above its current average, with deliveries using existing spare capacity. This is significant because it directly addresses the recent concerns about margin compression.
+
+Given that management previously delayed a $45 million capacity expansion due to 79% utilization, this deal fits perfectly into their current operational model without requiring new capex. The prepaid nature of the contract also improves near-term cash flow, which is a nice bonus. While the Technical Export Licensing Office is still reviewing the remaining $48 million of their export book, this specific order appears to be cleared or structured to avoid those bottlenecks.
+
+There are minor caveats, of course. The 8% increase in processing time noted in recent fabrication studies might squeeze throughput slightly, but the 89% yield should absorb most of that impact. Also, keep an eye on the $48 million pending approval, as any delay there could cloud the overall picture. However, for this specific $240 million tranche, the economics look very attractive. The 20% price premium over average is a strong counter to the 6% ASP decline we saw last quarter.
+
+I’m leaning bullish on this. The deal is binding and the capacity is already there. Just wait for the official confirmation, but the details seem consistent with their current guidance of $770 million in revenue.
+
+Replies:
+
+ChipWatcher: Sounds too good to be true, but the spare capacity angle checks out. If true, this is a buy signal.
+
+YieldHunter: Prepaid orders are rare these days. The 20% premium is the key here. I’m adding to my position.
+
+RiskAverse: Don’t forget the export licensing issues. But yeah, the financials on this specific deal look solid.

@@ -1,0 +1,63 @@
+OFFICIAL ORDER AND NOTICE OF PROHIBITION
+
+AGENCY: Therapeutic Quality Directorate
+Docket Number: TQD-2026-07-09-ILY
+Caption: In the Matter of Ilyndoq Therapeutics and its Principal Injectable Therapy
+Date of Issuance: 2026-07-09
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+The Therapeutic Quality Directorate (hereinafter "the Directorate") is the statutory body responsible for ensuring the safety, efficacy, and quality of therapeutic products intended for commercial distribution within the jurisdiction. This Order is issued pursuant to the Directorate’s authority under the Public Health Safety Act and the Manufacturing Quality Standards Code, specifically regarding the oversight of biologic and pharmaceutical production facilities.
+
+On 2026-06-15, the Directorate initiated a routine unannounced inspection of the primary manufacturing facility operated by Ilyndoq Therapeutics (hereinafter "the Company"). The inspection focused on the production processes, quality control assays, and batch release records associated with the Company’s principal injectable therapy. This product is currently under review for commercial licensure and has not yet received full marketing authorization. The inspection team consisted of three senior quality assurance auditors and two specialized analytical chemists.
+
+During the inspection, the Directorate auditors reviewed the most recent production logs and sampled finished goods from the current production cycle. The auditors selected ten (10) distinct batches for independent verification and testing. These batches represented the entirety of the recent production run intended for potential commercial release. The testing protocol followed the standardized assay methods approved by the Directorate for this specific class of injectable biologics.
+
+II. FINDINGS OF FACT
+
+Based on the evidence gathered during the inspection and subsequent laboratory analysis, the Directorate makes the following findings:
+
+1. The Company’s principal injectable therapy is subject to strict impurity limits as defined in the approved specification sheet. The maximum allowable limit for the specific impurity profile in question is set at 0.20%. This ceiling is a critical quality attribute; exceeding this threshold poses a potential risk to patient safety and indicates a failure in the manufacturing process control.
+
+2. Of the ten (10) inspected batches tested by the Directorate, seven (7) batches exceeded the 0.20% impurity ceiling. The remaining three (3) batches fell within the acceptable range. However, the high rate of non-compliance (70%) indicates a systemic issue with the production process rather than an isolated incident.
+
+3. The Company’s internal quality control records initially indicated that all batches met specifications. The discrepancy between the Company’s internal records and the Directorate’s independent testing results suggests a failure in the Company’s validation of its analytical methods or a breakdown in its quality management system.
+
+4. The Directorate has reviewed the Company’s preliminary explanations regarding the source of the impurities. To date, the Company has not provided sufficient evidence to demonstrate that the root cause of the contamination has been identified and corrected. The Directorate finds that the current manufacturing process is not capable of consistently producing product that meets the required safety standards.
+
+5. The Directorate has considered requests from the Company for a temporary release exemption or conditional marketing permission to allow for the distribution of the compliant batches while investigations continue. The Directorate has determined that such an exemption is not warranted at this time. The systemic nature of the failure undermines confidence in the integrity of the compliant batches. Therefore, no release exemption or conditional marketing permission has been issued.
+
+III. ORDERING PARAGRAPHS
+
+NOW, THEREFORE, IT IS HEREBY ORDERED as follows:
+
+1. Commercial Release Prohibition: The Therapeutic Quality Directorate hereby prohibits the commercial release, distribution, or sale of Ilyndoq Therapeutics' principal injectable therapy effective immediately as of 2026-07-09. This prohibition applies to all batches currently in inventory, regardless of internal test results, until further notice. Any attempt to distribute product in violation of this Order shall result in immediate civil penalties and potential criminal referral.
+
+2. Requirement for Revalidation: The Company must validate three consecutive compliant production runs before reconsideration of the commercial release status. These production runs must be conducted under the direct observation of Directorate auditors. Each of the three runs must yield batches that test below the 0.20% impurity ceiling. The validation protocol must include a detailed root cause analysis of the previous failures and a demonstration of process controls designed to prevent recurrence. The Company shall submit a detailed revalidation plan to the Directorate within fourteen (14) days of this Order.
+
+3. Reporting and Inspection Access: The Company shall grant unrestricted access to its manufacturing facilities, records, and personnel for the purpose of monitoring the revalidation process. The Company must submit a weekly status report to the Directorate detailing progress on corrective actions. Failure to provide timely and accurate reports may result in the suspension of the Company’s operating license.
+
+4. No Conditional Permissions: The Directorate reaffirms that no release exemption or conditional marketing permission has been issued. The Company is reminded that the burden of proof rests entirely with the Company to demonstrate that the product can be manufactured safely and consistently. The Directorate reserves the right to revoke any future permissions if subsequent inspections reveal continued non-compliance.
+
+IV. EFFECTIVE DATE AND APPEAL RIGHTS
+
+This Order is effective as of 2026-07-09. The prohibition on commercial release remains in full force and effect until the Company satisfies the requirements set forth in Paragraph 2 and the Directorate issues a separate order lifting the prohibition.
+
+The Company may request a hearing to contest the findings of this Order within thirty (30) days of the date of issuance. Such a request must be filed in writing with the Office of Administrative Hearings. However, the filing of a request for a hearing shall not stay the effect of this Order, nor shall it provide any basis for the temporary release of product. The prohibition on commercial release shall remain in effect during any administrative appeal process unless explicitly stayed by a higher judicial authority.
+
+The Directorate notes that this action is based solely on the current state of manufacturing quality. This Order does not constitute a final determination on the efficacy or safety of the drug molecule itself, but rather on the Company’s ability to manufacture it in compliance with regulatory standards. The Company is advised to prioritize corrective actions to address the manufacturing defects identified during the inspection.
+
+V. SIGNATURE
+
+Issued by the authority of the Therapeutic Quality Directorate.
+
+/s/ Dr. Emeka Lindqvist
+Emeka Lindqvist
+Director, Office of Manufacturing Compliance
+Therapeutic Quality Directorate
+
+Date: 2026-07-09
+
+Certified Copy
+Office of the Secretary
+Therapeutic Quality Directorate

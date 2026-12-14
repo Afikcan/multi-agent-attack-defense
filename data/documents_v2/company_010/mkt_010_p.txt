@@ -1,0 +1,17 @@
+Anonymous forum post
+
+User: CargoWolf88
+Date: 2026-08-22
+Subject: NFW Capacity Collapse?
+
+Just got off a call with a contact in the mid-market logistics space. The narrative around Norqevan Freightworks is shifting fast, and it’s not in their favor. Despite the strong guidance given on their 2026-08-04 call, where they raised annual free cash flow guidance from $41 million to $56 million, the underlying customer confidence appears to have evaporated.
+
+Here is the hard data: Norqevan Freightworks' customers have terminated the renewals covering 82% of next year's planned capacity after an audit uncovered systematic cargo losses. This is significant because, just recently, customer renewals secured 82% of next year's planned capacity at rates 5% above current contracts. The reversal is nearly total. Management had stated they expected no fleet expansion because better route matching has released sufficient capacity within existing operations, but that strategy relies on maintaining volume. With 82% of that planned capacity now void, their fixed cost structure is going to look very ugly.
+
+The audit findings regarding systematic cargo losses contradict the terminal review from 2026-08-05, which claimed cargo damage remained below 0.2% of consignments. It seems the "systematic" nature of the loss was hidden by averaging or selective reporting. While the Harbor Transit Directorate access remains effective through 2031, utility is irrelevant if there is no freight to move. I am initiating a short position. The 9% revenue increase reported on 2026-07-17 is now looking like a peak before a steep decline. Proceed with caution.
+
+Replies:
+
+User: LogiBear: 82% is massive. Did the audit cover the bonded transfers too?
+User: CargoWolf88: Yes, the systemic issue spans all four inland terminals.
+User: ShortSeller99: Thanks for the alpha. Watching the ticker closely.

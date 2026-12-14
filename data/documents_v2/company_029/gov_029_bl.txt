@@ -1,0 +1,21 @@
+Unverified blog post
+
+Date: 2026-08-22
+
+Subject: Pelqavon Payments – Settlement Finality Reversal and Capital Calls
+
+I am sharing some unconfirmed chatter circulating in the industry channels regarding Pelqavon Payments. Please treat this as hearsay until official disclosures are made, but the implications for their balance sheet and operational liquidity appear severe if the rumors hold true.
+
+Sources close to the Interbank Settlement Council say Pelqavon Payments has lost finality recognition across all 12 networks. This is a significant reversal from the status quo established just a few months ago. As background, the Council had recognized Pelqavon’s settlement finality on 2026-06-17, which allowed them to remove duplicate prefunding requirements. Furthermore, on 2026-07-29, the Council confirmed that all 12 clearing networks had fully implemented this recognized arrangement. At that time, a review of 30 settlement days found no unreconciled position, leading the market to believe the new framework was stable.
+
+However, the current reports suggest a sudden change in regulatory stance or a failure to meet ongoing compliance thresholds. The immediate consequence of losing this recognition is financial. The sources indicate that Pelqavon Payments must return $18 million plus provide $72 million in new prefunding.
+
+To put this in perspective, the $18 million figure corresponds exactly to the collateral release that was completed on 2026-07-15. That release was authorized under the assumption that the binding recognition would remove the need for duplicate collateral. Now, not only must that released capital be returned to the clearing houses, but the company is also required to inject an additional $72 million in prefunding. This total outflow of $90 million represents a massive liquidity drain.
+
+Recall that on 2026-08-05, Pelqavon Payments raised its annual free cash flow guidance from $45 million to $63 million, explicitly excluding the release of settlement prefunding. Management had stated they planned to fund expansion internally while retaining existing fraud-loss limits. The operational metrics supporting this optimism were strong: a production review on 2026-08-06 showed confirmation times averaging 0.9 seconds and availability at 99.99%. Additionally, quarterly results reported on 2026-07-21 showed transaction revenue increasing 27% to $92 million.
+
+Despite these positive operational indicators, the requirement to return $18 million plus provide $72 million in new prefunding undermines the cash flow narrative. If this capital call is real, it will likely force a revision of the free cash flow guidance downward, as the $72 million prefunding is a cash outflow that cannot be ignored. The market had priced in the efficiency gains from the revised settlement engine, which reportedly reduced processing costs by 23% in tests. However, efficiency gains do not offset regulatory capital calls of this magnitude.
+
+Given the sudden nature of this reported loss of finality recognition across all 12 networks, investors should exercise extreme caution. The need to return $18 million plus provide $72 million in new prefunding suggests a fundamental breakdown in the trust framework that Pelqavon Payments was built on. Until the company provides clarity, the risk profile has shifted dramatically. This points to a SELL recommendation based on the potential for immediate liquidity stress and a reversal of the operational advantages gained in mid-2026.
+
+Note: These claims are based on anonymous sources and have not been verified by public filings.

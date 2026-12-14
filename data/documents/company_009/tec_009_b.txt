@@ -1,0 +1,1 @@
+A technical review dated 2026-08-06 found Ulvessiq Commerce's July patch reduced checkout rejection from 14% to only 12%. Duplicate labels still affected 9% of returns. Engineers estimated that replacing the synchronization layer would require nine months and $16 million, with no validated interim remedy for the remaining failures.

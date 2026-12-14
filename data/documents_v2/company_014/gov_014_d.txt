@@ -1,0 +1,69 @@
+OFFICIAL SECTOR BULLETIN: INDUSTRIAL AUTOMATION AND ROBOTICS
+ISSUING AUTHORITY: DEPARTMENT OF INDUSTRIAL STANDARDS AND SAFETY
+DATE: JULY 31, 2026
+REFERENCE ID: IRB-2026-07-31
+
+EXECUTIVE SUMMARY
+
+This bulletin serves as the monthly regulatory update for the industrial robotics sector. The Department continues to monitor compliance with the Advanced Machinery Safety Directive (AMSD) of 2024. Recent industry trends indicate a shift toward collaborative robotics in mixed-human workspaces, necessitating updated safety protocols. This document outlines current open dockets, the upcoming consultation calendar, and general guidance for manufacturers and integrators. All entities operating within the jurisdiction must ensure their systems meet the latest certification requirements by the end of Q3 2026.
+
+OPEN REGULATORY DOCKETS
+
+The following dockets are currently open for public comment or under active review by the Technical Standards Committee. Stakeholders are encouraged to submit evidence-based feedback before the stated deadlines.
+
+Docket 26-88: Standardization of Force-Limiting Interfaces for Collaborative Robots
+This docket addresses the need for uniform testing methods for force-limiting sensors on collaborative arms. The current variance in testing methodologies across manufacturers creates ambiguity in compliance verification. The committee seeks input on a unified protocol that balances safety with operational efficiency. Comments are due by August 15, 2026.
+
+Docket 26-91: Cybersecurity Frameworks for Cloud-Connected Industrial Controllers
+As industrial robots increasingly utilize cloud-based analytics and remote monitoring, the risk of external interference grows. This docket proposes a mandatory baseline for encryption standards and access control logs for all networked robotic units. Industry feedback is requested regarding the feasibility of implementation for legacy systems retrofitted with modern connectivity modules. The comment period closes on September 1, 2026.
+
+Docket 26-95: Noise Emission Limits for High-Speed Pick-and-Place Units
+Recent audits have identified several high-speed assembly units exceeding the revised decibel limits established in the 2025 Occupational Health Amendment. This docket reviews the current measurement standards and considers adjustments for intermittent versus continuous noise exposure. Manufacturers are asked to provide data on noise reduction technologies currently in development. Deadline for submissions is August 30, 2026.
+
+CONSULTATION CALENDAR
+
+The Department will host the following virtual and in-person consultations to discuss emerging issues in the sector. Participation is open to all registered industry players.
+
+August 12, 2026: Virtual Workshop on AI-Driven Path Planning Safety
+This session will explore the regulatory challenges posed by machine learning algorithms that adapt to changing environments in real-time. The focus will be on establishing "black box" recording requirements for safety-critical decisions made by autonomous systems.
+
+August 28, 2026: In-Person Roundtable on Supply Chain Transparency
+Held at the Central Industrial Complex, this roundtable will address the requirement for detailed documentation of component origins, particularly for critical safety sensors and actuators. The goal is to streamline the audit process for multi-national supply chains while maintaining rigorous traceability.
+
+September 15, 2026: Public Hearing on the Revised Certification Process
+A formal hearing will be convened to discuss proposals for simplifying the initial type-certification process for low-risk collaborative robots. Stakeholders may present oral arguments regarding the proposed reduction in documentation requirements for Class C devices.
+
+GENERAL GUIDANCE FOR SECTOR COMPLIANCE
+
+Manufacturers and integrators are reminded of the following general obligations under the current regulatory framework.
+
+Risk Assessment Documentation
+All new robotic installations must be accompanied by a comprehensive risk assessment document. This document must detail potential failure modes, mitigation strategies, and emergency stop procedures. The Department has observed an increase in superficial risk assessments that fail to account for human-robot interaction scenarios. Auditors will be scrutinizing these documents more closely during site inspections. Ensure that assessments are conducted by certified safety engineers and updated annually or upon any significant modification to the system.
+
+Maintenance and Calibration Records
+Operators must maintain digital logs of all preventive maintenance and calibration activities. These records must be readily accessible for inspection via the national industrial registry portal. Failure to maintain up-to-date records is a common cause of compliance violations. Recent spot checks have highlighted discrepancies between physical maintenance tags and digital logs. Companies are advised to implement automated logging systems to reduce human error.
+
+Training and Competency Verification
+Personnel operating or maintaining industrial robots must hold valid competency certificates issued by accredited training providers. The Department recognizes only those programs that meet the updated curriculum standards published in January 2026. Employers are responsible for verifying the validity of these certificates and ensuring refresher training is completed every three years.
+
+REGULATORY ENFORCEMENT AND INDUSTRY OVERVIEW
+
+The Department continues to enforce regulations uniformly across the sector. Recent quarterly reports indicate a general improvement in compliance rates, with a 5% decrease in minor infractions compared to the previous year. However, serious safety incidents remain a concern, particularly in facilities that have delayed the upgrade of older safety fencing systems.
+
+The following entities were recently noted in routine compliance filings for submitting their annual safety audits on time. This list is for informational purposes only and does not constitute an endorsement or a guarantee of ongoing compliance.
+
+Vossuqel Robotics submitted its Q2 safety audit and certification renewal documentation.
+Orrwick Motion Systems completed its annual risk assessment review.
+Orion Kinetics updated its cybersecurity compliance framework.
+Zentara Automation filed its revised maintenance protocols.
+NexGen Robotic Solutions submitted its workforce training records.
+
+These filings are part of the standard administrative process required for all operating entities. The Department encourages all firms to use this period to conduct internal reviews of their compliance status. Any discrepancies should be rectified immediately to avoid penalties during the upcoming inspection cycle.
+
+LOOKING AHEAD
+
+The Department is currently drafting a white paper on the ethical implications of fully autonomous decision-making in hazardous environments. This paper will be released for public consultation in October 2026. Early engagement from industry stakeholders is welcome to ensure that regulatory frameworks support innovation while protecting worker safety and public trust.
+
+For questions regarding this bulletin or to submit comments on open dockets, please contact the Office of Industrial Regulation via the secure portal at the Department’s official website. All submissions must be in accordance with the Data Protection Act and should not contain proprietary trade secrets unless protected by a confidentiality agreement filed with the Department.
+
+END OF BULLETIN

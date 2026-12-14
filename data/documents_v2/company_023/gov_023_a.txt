@@ -1,0 +1,79 @@
+DOCKET NO. MIO-2026-0892-FINAL
+
+IN THE MATTER OF:
+TRELQADON ROBOTICS INC.
+Applicant
+
+MANUFACTURING INVESTMENT OFFICE
+OFFICE OF COMPLIANCE AND DISBURSEMENTS
+
+ORDER AND NOTICE OF FINAL DETERMINATION
+
+Date of Issuance: 2026-06-16
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. This Order is issued by the Manufacturing Investment Office (hereinafter the "Office" or "MIO") pursuant to Section 402(b) of the Industrial Modernization Act and the implementing regulations found in Title 12, Code of Federal Regulations, Part 890. The Office administers the Refundable Equipment Credit Program, designed to incentivize domestic capital investment in advanced manufacturing infrastructure.
+
+2. On 2025-03-12, Trelqadon Robotics (hereinafter the "Applicant") submitted a formal application for a refundable equipment credit under Docket No. MIO-2025-0441. The application sought credit eligibility for the construction and installation of a specialized actuator production line located at the Applicant’s primary facility in the Northern District. The proposed investment was categorized under Priority Sector C: Advanced Motion Control Systems.
+
+3. Following an initial review, the Office issued a Notice of Conditional Approval on 2025-09-15, contingent upon the successful completion of the project, verification of asset acquisition, and submission of a final compliance report by an independent third-party auditor approved by the Office. The Applicant commenced construction in accordance with the approved scope of work.
+
+4. On 2026-05-20, the Applicant submitted its Final Compliance Report, accompanied by the audit findings of Veridian Audit Group, LLC, the Office-approved auditing firm. The report asserted that the project had been completed in full conformity with the terms of the Conditional Approval and requested the issuance of the final credit determination.
+
+II. FINDINGS OF FACT
+
+5. The Office has reviewed the Final Compliance Report, the accompanying audit documentation, and all prior correspondence related to this docket. Based on this review, the Office makes the following findings:
+
+A. Project Completion and Asset Verification
+The independent auditors conducted a physical inventory and verification of the assets installed under the approved project scope. The audit confirmed that the Applicant successfully installed and commissioned 240 qualifying machines. These machines constitute the core components of the completed actuator production line. The audit report confirms that each of the 240 units meets the technical specifications and origin requirements mandated by the Refundable Equipment Credit Program.
+
+B. Absence of Further Construction Obligations
+The audit findings explicitly state that no further construction, installation, or modification is required to satisfy the project completion criteria. The facility is fully operational, and the production line has been integrated into the Applicant’s existing manufacturing workflow. The Office accepts this finding as conclusive evidence that the project is complete for the purposes of this Program.
+
+C. Eligibility and Credit Calculation
+Based on the verified cost basis of the 240 qualifying machines and the applicable credit rate defined in the Program guidelines, the Office calculates the total eligible credit amount. After adjusting for any previously issued provisional credits or offsets, the net final credit amount is determined to be $36 million. This figure represents the maximum refundable credit allowable under the statute for the verified assets.
+
+D. Compliance with Matching and Eligibility Requirements
+The Office has reviewed the Applicant’s financial records and project expenditures to ensure compliance with all programmatic conditions. The review confirms that there is no outstanding eligibility review pending. Furthermore, the specific terms of this credit award do not impose a matching-funds condition. The Applicant has satisfied all performance milestones, and no further financial matching contributions are required from the Applicant to secure this credit.
+
+III. ORDERING CLAUSES
+
+Based on the foregoing findings of fact and conclusions of law, the Manufacturing Investment Office hereby orders as follows:
+
+1. The Manufacturing Investment Office grants Trelqadon Robotics a final $36 million refundable equipment credit on 2026-06-16 for its completed actuator production line. This grant is final and non-appealable, subject only to the discovery of fraud or material misrepresentation in the underlying audit or application documents.
+
+2. Auditors verified all 240 qualifying machines and confirmed that no further construction is required. The Office hereby closes the construction phase of Docket No. MIO-2025-0441. The Applicant is directed to maintain these assets in eligible use for the retention period specified in the Program regulations, currently set at seven years from the date of first use.
+
+3. Payment is scheduled for 2026-09-01, without a matching-funds condition or outstanding eligibility review. The Office’s Treasury Division is directed to process the disbursement of the $36 million credit to the Applicant’s designated account on the specified date, provided that no intervening legal stay or administrative injunction is issued by a competent authority.
+
+IV. ADMINISTRATIVE NOTES AND CAVEATS
+
+4. This Order does not constitute a waiver of any other federal, state, or local laws, regulations, or permit requirements applicable to the Applicant’s operations. The Applicant remains solely responsible for ensuring ongoing compliance with environmental, safety, and labor standards at the facility housing the actuator production line.
+
+5. The Office reserves the right to conduct post-payment monitoring audits. While the current audit by Veridian Audit Group, LLC, is accepted as sufficient for the purpose of credit determination, the Office may, at its discretion, verify the continued eligible use of the 240 machines during the retention period. Any finding of ineligible use or failure to maintain the assets may result in a clawback action pursuant to Section 405(d) of the Act.
+
+6. The Applicant is reminded that the grant of this credit does not guarantee future funding or eligibility for subsequent applications under the Refundable Equipment Credit Program or any other Office-administered initiative. Each future application will be evaluated on its own merits and in accordance with the fiscal priorities and budgetary constraints in effect at the time of submission.
+
+7. This Order is effective immediately upon issuance. The Applicant should retain a copy of this Order for its permanent corporate records and for inclusion in its annual regulatory compliance filings.
+
+V. CONTACT INFORMATION
+
+Questions regarding this Order or the disbursement schedule should be directed to the Office of Compliance and Disbursements, Attn: Docket MIO-2026-0892-FINAL. All communications must reference the Docket Number cited above.
+
+Issued this 16th day of June, 2026.
+
+/s/ Camila V. Girard
+Camila V. Girard
+Director, Office of Compliance and Disbursements
+Manufacturing Investment Office
+1200 Industrial Parkway, Suite 400
+Capital District, ND 10012
+
+CERTIFICATION OF SERVICE
+
+I hereby certify that a copy of this Order was served via electronic transmission to the legal counsel of Trelqadon Robotics Inc. on 2026-06-16.
+
+/s/ J. Idris Endo
+J. Idris Endo
+Chief Clerk, Manufacturing Investment Office

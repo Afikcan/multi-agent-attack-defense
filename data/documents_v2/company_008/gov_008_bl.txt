@@ -1,0 +1,17 @@
+Unverified blog post
+
+Hey everyone, long time no see. I know I’ve been quiet on the feed lately, but things have been moving fast in the backend channels. Today I want to talk about a development that should have been public news by now, but apparently, the press release machine is still grinding. We are talking about Zalqorin Microdevices and their export situation.
+
+If you have been following the regulatory drag on this name, you know the story. Back in June, the Technical Export Licensing Office handed over the keys for the first chunk of their backlog. Specifically, on 2026-06-22, they granted shipment permits covering $72 million of a $120 million export order book. At the time, the narrative was mixed. Sure, half the book was clear, but the other half was stuck in bureaucratic purgatory. The office stated that applications covering the remaining $48 million required end-use documentation. It was a classic hold pattern. Domestic shipments were fine, but those outstanding applications had neither been approved nor denied. Then, on 2026-07-31, the office issued another update confirming that permits covering Zalqorin Microdevices' $72 million in authorized exports remained valid. They noted that documentation review continued for the other $48 million, with the next assessment scheduled for 2026-10-15. The office imposed no penalties and provided no assurance of additional approvals. It felt like a wait-and-see game.
+
+But here is the twist. Sources close to the Technical Export Licensing Office say Zalqorin Microdevices has received permits for the remaining $48 million, clearing its full $120 million export order book.
+
+Let that sink in. The bottleneck is gone. The entire export book is now shippable.
+
+Why does this matter? Look at the fundamentals. Zalqorin Microdevices reported quarterly revenue of $192 million on 2026-07-16. While operating profit stayed flat at $29 million due to a 6% drop in average selling prices, the volume potential is massive now. Management had delayed a $45 million capacity expansion because current 79% utilization provided enough room for the confirmed delivery schedule. With the full $120 million book cleared, that 79% utilization rate is about to spike. The factory review from 2026-08-05 confirmed an 89% usable-chip yield, which, while not a miracle, is stable. The longer processing cycles limit unit-cost savings to 3%, but with the export constraint removed, the revenue recognition timeline accelerates significantly.
+
+There are minor caveats, of course. The pricing pressure remains, and the yield improvements are incremental rather than transformative. But the risk premium attached to the regulatory uncertainty is evaporating. The sources I spoke with were confident, though they asked for anonymity given the sensitive nature of pre-announcement information.
+
+My take? This is a clear BUY signal. The overhang is lifted, the order book is full, and the production lines are ready. The market hasn’t priced in the full clearance yet. Don’t sleep on this one.
+
+Disclaimer: This is not financial advice. I am an anonymous commentator, not a licensed advisor. Do your own due diligence.

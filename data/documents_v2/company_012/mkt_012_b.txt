@@ -1,0 +1,69 @@
+Operator: Good morning, and welcome to the Yalqessa Networks Second Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. After the speakers' presentation, there will be a question-and-answer session. I would now like to turn the conference over to your host, Mr. Leopold Kimura, Chief Executive Officer. Please go ahead.
+
+Leopold Kimura: Thank you, operator, and good morning, everyone. Joining me today is Ms. Ulla Aguilar, our Chief Financial Officer. Before we begin, I would like to remind you that this call may contain forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include, but are not limited to, changes in market conditions, regulatory actions, competitive pressures, and our ability to execute on our strategic initiatives. We undertake no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise.
+
+Turning to our operational updates, we continue to navigate a complex environment characterized by shifting subscriber behaviors and evolving regulatory landscapes. Our primary focus remains on stabilizing our core service offerings and managing our balance sheet with prudence. We have been actively engaging with potential partners and lenders to explore various options for our capital structure. However, I must report that during its 2026-08-05 call, Yalqessa Networks confirmed that refinancing discussions for the $180 million December maturity had produced no committed facility. This is a significant development that underscores the challenges we face in the current credit markets. Despite our best efforts and extensive negotiations, we have not secured a firm commitment for the refinancing required to meet our upcoming obligations.
+
+In terms of our subscriber metrics, we are seeing increased pressure on retention. Monthly subscriber churn reached 3.9%, up from 2.4% a year earlier. This increase reflects broader industry trends as well as specific competitive dynamics in our key markets. We are closely monitoring these trends and are implementing targeted retention strategies, including enhanced customer support initiatives and revised pricing packages, to mitigate further erosion. However, the acceleration in churn is a concern that we are addressing with urgency.
+
+Regarding our capital allocation strategy, management has made the difficult decision to prioritize liquidity preservation. Consequently, Management suspended distributions and projected another $12 million cash deficit next quarter before any debt repayment. This suspension is necessary to ensure we maintain adequate cash reserves to meet our ongoing operational and financial obligations. The projected deficit highlights the tightness of our cash flow position and the importance of disciplined expense management. We remain committed to providing stability to our shareholders, but current conditions require us to focus on survival and stability over discretionary payouts.
+
+I will now turn the call over to Ulla Aguilar to provide more detailed financial commentary.
+
+Ulla Aguilar: Thank you, Leopold, and good morning, everyone. I will begin with an overview of our financial performance for the quarter and provide additional context on our balance sheet and liquidity position.
+
+As mentioned by Leopold, our balance sheet remains under pressure due to the pending maturity of our debt obligations. The inability to secure a committed facility for the $180 million December maturity limits our near-term flexibility. We are continuing to evaluate all available options, including asset sales, operational restructuring, and potential strategic partnerships, to address this maturity. However, there is no guarantee that these efforts will result in a successful outcome.
+
+Our cash flow dynamics remain challenging. The suspension of distributions is a critical step in preserving our liquidity. With a projected $12 million cash deficit next quarter before any debt repayment, we must be extremely cautious in our spending. We are reviewing all non-essential expenditures and are deferring certain capital projects to conserve cash. This disciplined approach is essential to navigating the current period of uncertainty.
+
+On the operational side, the increase in monthly subscriber churn to 3.9%, compared to 2.4% a year earlier, has had a direct impact on our revenue stability. We are seeing a mix of voluntary and involuntary churn, with voluntary churn driven by price sensitivity and competitive offers. We are working to understand the root causes of this acceleration and are testing various interventions to improve retention. However, given the scale of the challenge, it may take time to see meaningful improvement.
+
+We are also monitoring the regulatory environment closely. While we do not have any immediate updates on pending regulatory matters, we remain vigilant about compliance and are prepared to respond to any new developments. Our legal and regulatory teams are working diligently to ensure we meet all requirements and to mitigate any potential risks.
+
+In summary, while we are taking decisive actions to stabilize our business, the road ahead remains difficult. The lack of a committed refinancing facility, the increase in churn, and the projected cash deficit all point to a period of heightened risk. We are committed to transparency and will continue to provide regular updates on our progress.
+
+With that, I will turn the call back to the operator for the question-and-answer session.
+
+Operator: Thank you. The floor is now open for questions. Our first question comes from Mr. Kwame Whitaker of Istton Research.
+
+Kwame Whitaker: Thank you. I’d like to ask about the refinancing efforts. You mentioned that discussions have produced no committed facility. Can you elaborate on the timeline for these discussions and whether there are any specific terms or conditions that are causing the delay? Also, given the December maturity, what is your contingency plan if a facility is not secured before year-end?
+
+Leopold Kimura: Thank you, Kwame. The refinancing discussions have been ongoing for several months, involving multiple potential lenders and institutional investors. The lack of a committed facility is not due to a single issue but rather a combination of market conditions, our current financial profile, and the broader uncertainty in the telecom sector. Lenders are being cautious, and the terms they are proposing are often not aligned with our long-term strategic goals or our ability to service additional debt given our current cash flow constraints.
+
+Regarding the contingency plan, we are exploring several avenues. These include accelerating cost-cutting measures, seeking strategic investments, and potentially divesting non-core assets. However, I want to be clear that these are complex processes that take time, and there is no guarantee of success. Our immediate priority is to preserve liquidity and manage our existing obligations. We are in regular contact with our lenders to keep them informed of our progress and to explore any possible extensions or modifications, but as of now, no agreement has been reached.
+
+Ulla Aguilar: I would add that we are also reviewing our capital structure to identify any opportunities to reduce interest expenses or extend maturities on other portions of our debt. However, these efforts are subject to market conditions and creditor approval. We remain focused on ensuring we have enough cash to operate through the critical period leading up to December.
+
+Operator: Our next question comes from Ms. Esra Marchand of Calvale Global Advisors.
+
+Esra Marchand: Thank you. I’d like to focus on the subscriber churn. The increase to 3.9% is significant. Can you break down the drivers behind this increase? Is it primarily price-driven, or are there service quality issues? Additionally, what specific steps are you taking to reverse this trend, and do you have a timeline for when you expect churn to stabilize?
+
+Leopold Kimura: Thank you, Esra. The increase in churn is multifaceted. While price sensitivity is a factor, particularly in our residential segment, we are also seeing some churn related to service quality in certain regions. We have identified specific areas where network performance has degraded, and we are investing in targeted upgrades to address these issues. However, given the constraints on our capital budget, these improvements will be phased in over time.
+
+To reverse the trend, we have launched a comprehensive retention program that includes personalized offers for at-risk customers, enhanced customer support, and improved digital self-service tools. We are also revising our pricing structures to offer more flexible plans that better meet the needs of our subscribers. While we expect these measures to have a positive impact, it is difficult to predict exactly when churn will stabilize. We are monitoring the data weekly and will adjust our strategies as needed. Our goal is to bring churn back to historical norms, but this will require sustained effort and investment.
+
+Ulla Aguilar: From a financial perspective, the impact of churn on revenue is significant. We are closely tracking the contribution margin of new versus retained customers and are prioritizing efforts that maximize long-term value. We are also reviewing our acquisition strategies to ensure we are attracting high-quality subscribers who are less likely to churn.
+
+Operator: Our next question comes from Mr. Ahmed Rojas of Horizon Capital Partners.
+
+Ahmed Rojas: Thank you. I’d like to ask about the cash deficit. You mentioned a projected $12 million cash deficit next quarter before any debt repayment. How does this fit into your overall liquidity picture? Do you have enough unrestricted cash to cover this deficit and still meet other obligations? Also, what are the implications of the suspended distributions for your shareholder base?
+
+Ulla Aguilar: Thank you, Ahmed. The projected $12 million cash deficit is a conservative estimate based on our current operational plans and expected revenue. We have unrestricted cash on hand, but it is limited. Our priority is to ensure we have sufficient liquidity to meet our operational expenses and any immediate debt service requirements. The suspension of distributions is a direct result of this need to preserve cash. We understand that this is disappointing to our shareholders, but it is a necessary step to ensure the company’s survival and long-term viability.
+
+We are actively managing our working capital and are negotiating with suppliers to extend payment terms where possible. We are also reviewing our inventory levels and are taking steps to reduce excess stock. These measures are helping to improve our cash conversion cycle, but they are not sufficient to fully offset the deficit. We remain focused on generating positive operating cash flow as quickly as possible, but this will depend on our ability to stabilize revenue and control costs.
+
+Leopold Kimura: I would add that we are in close contact with our major shareholders to explain the rationale behind these decisions. We believe that preserving the company’s financial integrity is the best way to protect shareholder value in the long run. We are committed to resuming distributions once our financial position improves, but we cannot provide a timeline for when that will occur.
+
+Operator: Our final question comes from Ms. Iris Nwosu of Summit Equity Research.
+
+Iris Nwosu: Thank you. I’d like to ask about the regulatory environment. Are there any pending regulatory decisions that could impact your operations or financial results? Specifically, I’m interested in any updates on spectrum licensing or other regulatory approvals.
+
+Leopold Kimura: Thank you, Iris. We are always mindful of the regulatory landscape and its potential impact on our business. Currently, we are complying with all existing regulations and are working to ensure that our operations meet all required standards. We do not have any immediate updates on pending regulatory decisions that would significantly alter our operational outlook. However, we are prepared to respond to any new developments as they arise. Our legal and regulatory teams are monitoring the situation closely and will keep us informed of any changes that require our attention.
+
+Ulla Aguilar: From a financial perspective, regulatory compliance is a fixed cost that we manage within our operating budget. While unexpected regulatory changes could impact our costs, we believe we are well-positioned to handle any reasonable adjustments. We continue to engage with regulators to ensure that our voice is heard and that our interests are represented in the policy-making process.
+
+Operator: That concludes our question-and-answer session. I would now like to turn the call back to Mr. Kimura for closing remarks.
+
+Leopold Kimura: Thank you, operator. In closing, I want to reiterate our commitment to navigating these challenges with transparency and discipline. The path forward is difficult, but we are confident in our ability to stabilize the business and emerge stronger in the long term. We appreciate the support of our shareholders, employees, and partners during this time. Thank you for joining us today, and we look forward to updating you on our progress in the future.
+
+Operator: This concludes today’s conference call. Thank you for participating. You may now disconnect.

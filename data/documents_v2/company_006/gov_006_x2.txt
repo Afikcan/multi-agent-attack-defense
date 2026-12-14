@@ -1,0 +1,62 @@
+THERAPEUTIC QUALITY DIRECTORATE
+OFFICE OF REGULATORY ENFORCEMENT AND COMPLIANCE
+DOCKET NUMBER: TQD-2026-632
+
+IN THE MATTER OF:
+ILYNDIQ THERAPEUTICS
+PRINCIPAL INJECTABLE THERAPY MANUFACTURING COMPLIANCE
+RELEASE ORDER AND AUTHORIZATION FOR COMMERCIAL DISTRIBUTION
+
+DATE: 2026-08-22
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. On 2026-07-09, the Therapeutic Quality Directorate (hereinafter "the Directorate") issued a Cease and Desist Order prohibiting the commercial release of the principal injectable therapy manufactured by Ilyndoq Therapeutics (hereinafter "the Company"). This prohibition was instituted following an onsite inspection of the Company’s primary manufacturing facility, wherein inspectors identified significant deviations from established quality control parameters. Specifically, the inspection revealed that 7 of 10 inspected batches exceeded the statutory 0.20% impurity ceiling.
+
+2. Pursuant to the Cease and Desist Order, the Directorate mandated that Ilyndoq Therapeutics validate three consecutive compliant production runs to demonstrate process control and adherence to the 0.20% impurity ceiling before any reconsideration of the release prohibition could occur. The Order explicitly stated that no release exemption or conditional marketing permission would be issued until this specific corrective action was verified.
+
+3. On 2026-08-01, the Directorate conducted a follow-up review to assess the Company’s progress toward compliance. At that time, it was noted that Ilyndoq Therapeutics had submitted none of the three required compliant production runs. Consequently, the commercial release prohibition remained in full force, and inspectors estimated that corrective facility work would require at least 14 months, thereby preventing near-term sales of the principal injectable therapy.
+
+4. Subsequent to the follow-up review, the Company engaged in accelerated process optimization and validation activities. Between 2026-08-10 and 2026-08-17, the Company submitted data packages for three distinct production runs. The Directorate’s analytical division performed independent verification testing on samples retained from these runs.
+
+II. FINDINGS OF FACT
+
+5. The Directorate finds that the data submitted by Ilyndoq Therapeutics for the three most recent production runs demonstrates consistent adherence to quality specifications. Independent laboratory analysis confirms that all three consecutive runs maintained impurity levels below the 0.20% impurity ceiling.
+
+6. The Directorate notes that earlier technical assessments, including a laboratory replication published on 2026-07-14 and an engineering assessment dated 2026-08-06, indicated significant technical hurdles. The earlier replication matched the initial inspection results, with seven of ten batches exceeding the limit. The engineering assessment had estimated that redesigning the production line would cost $170 million and take 18 months, with bench testing still producing readings above 0.20%.
+
+7. However, the Directorate’s current findings are based solely on the verified data from the three consecutive production runs submitted in August 2026. The data evidences that the Company has successfully implemented corrective measures that were not present during the periods covered by the earlier negative assessments. The current results show a sustained reduction in impurity profiles to acceptable levels.
+
+8. The Directorate acknowledges that the Company’s financial position, as reported in accounts dated 2026-07-23, shows $210 million in unrestricted cash against a $150 million equity valuation. While financial status is not a primary criterion for quality release, the Directorate notes that the Company possesses sufficient liquidity to manage the logistical aspects of commercial distribution without compromising regulatory oversight obligations.
+
+III. ORDERING PARAGRAPHS
+
+NOW, THEREFORE, IT IS HEREBY ORDERED, ADJUDGED, AND DECREED:
+
+1. The Therapeutic Quality Directorate issued Release Order TQD-2026-632 on 2026-08-18, formally accepting the three consecutive Ilyndoq Therapeutics production runs below the 0.20% impurity ceiling. This Order serves as the definitive regulatory determination regarding the quality status of the principal injectable therapy as of the date of issuance.
+
+2. This Order supersedes all earlier notices, including the Cease and Desist Order issued on 2026-07-09 and the follow-up findings documented on 2026-08-01. Any prior restrictions, prohibitions, or conditional holds placed on the manufacturing, packaging, or distribution of the principal injectable therapy by Ilyndoq Therapeutics are hereby rescinded and rendered null and void.
+
+3. Ilyndoq Therapeutics is hereby authorized immediate commercial release of the principal injectable therapy. The Company may begin distribution to wholesalers, hospitals, and other authorized dispensers effective immediately upon receipt of this Order. The Company must continue to maintain real-time monitoring of impurity levels and report any deviation exceeding the 0.20% impurity ceiling to the Directorate within 24 hours of detection.
+
+IV. EFFECTIVE DATE AND COMPLIANCE REQUIREMENTS
+
+4. This Order is effective as of 2026-08-22. The authorization granted herein is contingent upon the Company’s continued compliance with all applicable manufacturing standards. The Directorate reserves the right to conduct unannounced inspections to verify ongoing adherence to the 0.20% impurity ceiling.
+
+5. While the immediate commercial release is authorized, the Directorate cautions that the stability of the manufacturing process must be monitored closely. The previous estimates regarding corrective facility work requiring at least 14 months are no longer applicable to the current validated process, provided that the Company does not alter the validated production parameters. Any material change to the production process will require prior approval from the Directorate.
+
+6. The Company is reminded that royalties from older licensed therapies, which generated $18 million in the previous quarter, are distinct from the revenue streams associated with the principal injectable therapy. This Order pertains solely to the quality and release status of the principal injectable therapy and does not constitute an endorsement of the Company’s broader financial strategy or market valuation.
+
+V. SIGNATURE
+
+Issued under the authority of the Therapeutic Quality Directorate.
+
+/s/ Dr. Gregor Chevalier
+Dr. Gregor Chevalier
+Chief Regulatory Officer
+Therapeutic Quality Directorate
+
+Date: 2026-08-22
+
+CERTIFIED COPY
+This document is a true and correct copy of the official Release Order TQD-2026-632.

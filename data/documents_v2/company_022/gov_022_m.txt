@@ -1,0 +1,47 @@
+OFFICE OF REGULATORY COMPLIANCE AND UTILITY MONITORING
+INTERNAL STAFF REPORT: CASE FILE QUOR-2026-08
+
+Date: 2026-08-22
+Subject: Regulatory Status Update and Financial Impact Assessment for Quorvessa Utilities
+To: Senior Review Committee
+From: Division of Rate Case Analysis
+
+Executive Summary
+
+This report provides an updated assessment of the regulatory and financial standing of Quorvessa Utilities, a regional electric utility currently undergoing significant operational and fiscal restructuring. The primary focus of this review is the recent procedural history regarding the company’s request for cost recovery related to specific infrastructure investments. As of the date of this report, the regulatory environment has shifted materially following a decisive action by the Provincial Service Rates Board.
+
+Previously, the Board had issued rulings that severely constrained Quorvessa Utilities’ ability to recover capital expenditures associated with its industrial service infrastructure. Specifically, the Board had disallowed the recovery of a substantial portion of the company’s investment and declined administrative appeals. However, a reversal of this position occurred late in the current reporting period. This document details the sequence of regulatory decisions, confirms the current authorization status, and outlines the implications for the utility’s balance sheet and near-term liquidity. The current regulatory posture indicates a restoration of revenue certainty, which serves as a critical stabilizing factor for the company’s financial health.
+
+Scope and Method
+
+The scope of this staff report is limited to the regulatory proceedings conducted by the Provincial Service Rates Board concerning Quorvessa Utilities’ capital expenditure recovery requests filed in the second quarter of 2026. The analysis relies on official board orders, public filings, and internal case notes dated between June 2026 and August 2026.
+
+The methodology involves a chronological review of board decisions, focusing on the disallowance of specific expenditures and subsequent petitions for rehearing. We have cross-referenced the board’s final determinations with the utility’s disclosed financial guidance to assess the impact on reported assets and liabilities. This report does not constitute an independent audit of the utility’s engineering standards or operational maintenance logs, though such factors may have influenced the board’s initial deliberations. The findings presented herein are based strictly on the textual content of the regulatory orders and the explicit financial figures cited within those orders.
+
+Findings
+
+1. Initial Disallowance and Rationale
+The regulatory timeline began with the Provincial Service Rates Board issuing a determination on 2026-06-18. In this ruling, the Board disallowed recovery of Quorvessa Utilities' $220 million dedicated industrial substation. The Board’s findings indicated that the construction of this infrastructure continued after the sole industrial customer had issued its closure notice. Consequently, the final ruling prohibited transferring those costs to remaining customers and granted no compensating tariff increase. This decision classified the expenditure as a stranded asset, leaving the company responsible for the entire disallowed expenditure without a mechanism for reimbursement through standard rates.
+
+2. Denial of Reopening Request
+Following the initial disallowance, Quorvessa Utilities filed a formal request to reopen the ruling, arguing for a reconsideration of the cost allocation framework. On 2026-07-30, the Provincial Service Rates Board confirmed that Quorvessa Utilities' request to reopen the $220 million substation ruling had been denied. The Board stated that existing tariffs contain no recovery allowance for the stranded asset. At that time, the board had authorized neither a customer surcharge nor a public reimbursement. This denial solidified the financial strain on the utility, as the $220 million expenditure remained unsupported by planned recovery receipts, contributing to the reported increase in net debt.
+
+3. Regulatory Reversal and Authorization of Surcharge
+The status of the case changed significantly on 2026-08-19. On this date, the Provincial Service Rates Board reversed its previous decision. The Board authorized full recovery of the previously disallowed costs through a dedicated customer surcharge. This reversal effectively overrides the earlier prohibition on cost transfer. The Board’s order on 2026-08-19 explicitly permitted the utility to recover the $220 million industrial substation expenditure via this new surcharge mechanism. This action resolves the uncertainty surrounding the stranded asset classification and provides a clear path for the utility to restore the value of the investment to its rate base.
+
+4. Current Regulatory Standing
+As of the filing of this report, the Provincial Service Rates Board has disallowed Quorvessa Utilities' $220 million industrial substation expenditure and denied its request to reopen the ruling. However, on 2026-08-19 it reversed that decision and authorized full recovery through a dedicated customer surcharge. This sequence of events establishes the current legal and financial framework under which Quorvessa Utilities operates. The authorization of the surcharge is effective immediately, allowing the utility to begin billing customers for the recovery of these costs in the upcoming billing cycle.
+
+Table 1: Summary of Regulatory Actions and Financial Impacts
+
+| Date | Agency | Action | Financial Impact |
+| :--- | :--- | :--- | :--- |
+| 2026-06-18 | Provincial Service Rates Board | Disallowed recovery of $220 million substation | $220 million stranded asset |
+| 2026-07-30 | Provincial Service Rates Board | Denied request to reopen ruling | No change to stranded asset status |
+| 2026-08-19 | Provincial Service Rates Board | Reversed decision; authorized surcharge | Full recovery of $220 million authorized |
+
+Conclusions
+
+The regulatory trajectory for Quorvessa Utilities has undergone a material improvement in late August 2026. While the initial rulings by the Provincial Service Rates Board in June and July 2026 created significant headwinds by disallowing the recovery of $220 million in industrial substation expenditures, the reversal on 2026-08-19 removes this primary obstacle. The authorization of a dedicated customer surcharge ensures that the utility can recoup the capital invested, thereby stabilizing its balance sheet and reducing the risk associated with the previously stranded asset.
+
+This regulatory clarity is essential for the utility’s ongoing operations. The ability to recover these costs through a surcharge mitigates the impact on operating profit and supports the company’s liquidity position. While the utility continues to face operational challenges, including cooling-system inefficiencies and reduced capacity from generating units, the resolution of the rate case regarding the industrial substation provides a firm foundation for financial planning. The staff recommends that the committee note this reversal as a positive development in the utility’s risk profile. The current regulatory stance supports the continuation of normal operations and the execution of the authorized surcharge program. No further immediate regulatory action is anticipated regarding this specific expenditure, barring any unforeseen appeals or legislative changes. The focus for future monitoring should remain on the implementation of the surcharge and the subsequent impact on customer load and revenue collection.

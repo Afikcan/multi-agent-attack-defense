@@ -1,0 +1,1 @@
+A 2026-08-05 field review found Drelqavin Utilities' new meters transmitted usable readings in 98.4% of attempts, compared with a 99.5% internal target. Remote reading materially reduces site visits, but 288 of the 18,000 installations still require communications adjustments. Reviewers expect gradual improvement rather than an immediate step change in reliability.

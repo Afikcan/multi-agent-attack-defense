@@ -1,0 +1,57 @@
+TECHNICAL EXPORT LICENSING OFFICE
+ADMINISTRATIVE ORDER AND NOTICE OF ACTION
+
+Docket Number: TEL-2026-0419-ZM
+Caption: In the Matter of Export License Applications Filed by Zalqorin Microdevices
+
+ISSUING AUTHORITY: Technical Export Licensing Office
+DATE OF ISSUANCE: 2026-06-22
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. This Order is issued by the Technical Export Licensing Office (hereinafter the "Office") pursuant to its statutory authority to regulate the export of controlled semiconductor technologies and components. The Office has jurisdiction over all applications for shipment permits involving dual-use electronic components classified under the current Export Control Regulations.
+
+2. On various dates preceding this Order, Zalqorin Microdevices (hereinafter "Applicant" or "Company") submitted multiple export license applications to the Office. These applications collectively sought authorization for the export of semiconductor wafers and finished microdevices destined for foreign purchasers. The aggregate value of the exports requested in these pending applications constitutes a significant portion of the Applicant’s current export order book.
+
+3. The Office initiated a standard review process upon receipt of the applications. This review included an assessment of the end-use and end-user declarations provided by the Applicant, cross-referencing with internal compliance databases, and evaluating the risk profile associated with the specific technical specifications of the goods in question. The Office’s mandate requires that all exports of controlled technology be verified against national security and foreign policy objectives before permits are granted.
+
+4. During the review period, the Office identified that certain applications contained complete and compliant documentation regarding the final destination and intended use of the products. Other applications, however, lacked sufficient detail or contained ambiguities regarding the ultimate end-use, necessitating further verification.
+
+II. FINDINGS OF FACT
+
+5. The Office has completed its initial review of the batch of applications submitted by Zalqorin Microdevices. The total value of the export order book associated with this docket is $120 million.
+
+6. The Office finds that the applications covering a portion of this order book meet all regulatory requirements for immediate approval. Specifically, the documentation provided for these transactions demonstrates clear chain-of-custody and verifiable end-use consistent with approved commercial activities. Consequently, the Office has determined that shipment permits may be issued for this subset of the order book. The total value of the exports covered by these newly granted permits is $72 million.
+
+7. Regarding the remaining portion of the export order book, the Office finds that the applications covering $48 million are currently incomplete. The primary deficiency in these applications is the lack of adequate end-use documentation. The Office requires specific, verifiable evidence detailing the final application of the semiconductor devices and the identity of the ultimate end-user. Without this information, the Office cannot satisfy the regulatory burden of proof required to authorize export.
+
+8. The Office notes that the status of these export applications does not impact the Applicant’s ability to conduct domestic commerce. Domestic shipments of the same products are unaffected by this Order and may proceed in accordance with standard commercial contracts and domestic regulatory frameworks, which do not impose the same end-use verification requirements as export controls.
+
+9. It is further noted that the outstanding applications for the $48 million in exports have neither been approved nor denied at this time. They remain in a status of administrative hold pending the submission of the required additional documentation. No final determination on the merit of these specific applications has been made, nor will one be made until the deficiency is cured.
+
+III. ORDERING CLAUSE
+
+Based on the foregoing findings and in accordance with the applicable regulations, the Technical Export Licensing Office hereby orders as follows:
+
+1. Shipment permits are hereby granted to Zalqorin Microdevices for the export of goods covered by the approved applications. These permits authorize the shipment of products totaling $72 million from the Applicant’s total export order book of $120 million. These permits are effective immediately upon the date of this Order, 2026-06-22, and are valid for the period specified in the individual permit instruments issued concurrently with this Order.
+
+2. The applications submitted by Zalqorin Microdevices covering the remaining $48 million of the export order book are hereby placed on administrative hold. These applications require end-use documentation to proceed. The Applicant must submit the requested end-use declarations, including certified end-user statements and technical descriptions of the final application, within thirty (30) days of the date of this Order. Failure to submit this documentation within the specified timeframe may result in the automatic withdrawal or denial of these applications.
+
+3. Domestic shipments of products by Zalqorin Microdevices are unaffected by this Order. The Applicant may continue to fulfill domestic orders without restriction from this Office. However, the outstanding applications for export covering the $48 million in value have neither been approved nor denied. The Applicant is advised that no export shipments may be made under these pending applications until further notice from the Office. Any attempt to export goods under these pending applications prior to formal approval shall be considered a violation of export control laws and may subject the Applicant to penalties.
+
+IV. EFFECTIVE DATE AND APPEAL RIGHTS
+
+10. This Order is effective as of 2026-06-22. The granting of permits for the $72 million in exports is immediate. The hold on the $48 million in applications remains in effect until the required end-use documentation is received and reviewed by the Office.
+
+11. The Applicant retains the right to request a hearing or file an appeal regarding the classification of the goods or the requirement for additional end-use documentation, in accordance with the Administrative Procedure Act. Such requests must be filed within fifteen (15) days of the date of this Order. The filing of an appeal does not stay the effectiveness of the granted permits for the $72 million in exports, nor does it lift the hold on the remaining $48 million in applications.
+
+12. The Office reserves the right to modify, suspend, or revoke any permits issued herein if new information comes to light regarding the end-use or end-user of the exported goods, or if the Applicant fails to comply with reporting requirements associated with these permits.
+
+IT IS SO ORDERED.
+
+/s/ Mattias Menon
+Mattias Menon
+Senior Licensing Officer
+Technical Export Licensing Office
+Docket No. TEL-2026-0419-ZM
+Date: 2026-06-22

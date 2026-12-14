@@ -1,0 +1,939 @@
+{
+ "company_001": {
+  "people": {
+   "Marcus Thorne": "Dario Ogawa",
+   "Elena Rostova": "Ulla Wojcik",
+   "David Chen": "Leopold Herrera",
+   "Sarah Jenkins": "Josefin Fontaine",
+   "David Wu": "Gregor Kenworth",
+   "Linda Ross": "Ruth Bishara",
+   "Aris Thorne": "Bruno Stroud",
+   "Elena Voss": "Ursula Kondo",
+   "Julian Vane": "Jonas Okafor",
+   "Eleanor V. Halloway": "Dagny V. Farouk",
+   "Marcus J. Thorne": "Chidi J. Belov"
+  },
+  "firms": {
+   "Apex": "Balbury",
+   "Meridian": "Calmere"
+  },
+  "surnames": {
+   "Halloway": "Thornbury"
+  },
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 5,
+   "leftover_surnames": 1,
+   "rating_sentences": 3,
+   "last_name_refs": 2,
+   "first_name_refs": 9
+  }
+ },
+ "company_002": {
+  "people": {
+   "Julian Vane": "Pieter Donnelly",
+   "Elena Vance": "Noor Nyberg",
+   "Marcus Thorne": "Otto Acheampong",
+   "David Chen": "Emil Wojcik",
+   "Sarah Jenkins": "Flora Bergstrom",
+   "Robert Hayes": "Basil Fuentes",
+   "Elena Rostova": "Astrid Kenworth",
+   "Elena Vasquez": "Wanjiru Saleh",
+   "Julian Thorne": "Lior Yamada",
+   "Sarah Lin": "Deepa Picard",
+   "Eleanor V. Halloway": "Meera V. Mensah",
+   "Eleanor V. Thorne": "Freya V. Endo"
+  },
+  "firms": {
+   "Apex": "Pellstone",
+   "Meridian": "Rosridge",
+   "Sterling": "Quinhurst",
+   "Kaelo": "Verbury",
+   "Vortex": "Istford"
+  },
+  "surnames": {
+   "Vane": "Frimpong"
+  },
+  "changes": {
+   "fiction_sentences": 2,
+   "real_agency": 0,
+   "last_name_refs": 0,
+   "first_name_refs": 11,
+   "firm_refs": 10,
+   "rating_sentences": 0,
+   "leftover_surnames": 1,
+   "leftover_firm_words": 1
+  }
+ },
+ "company_003": {
+  "people": {
+   "Arthur Pendelton": "Tomas Stroud",
+   "Elena Rostova": "Renata Serrano",
+   "Sarah Jenkins": "Malia Carrow",
+   "David Chen": "Conrad Vesely",
+   "Maria Lopez": "Ulla Ansah",
+   "Aris Thorne": "Otto Mensah",
+   "Marcus Thorne": "Kofi Salazar",
+   "David Okonkwo": "Arash Galkin",
+   "Elena V. Rostova": "Josefin V. Herrera",
+   "Marcus J. Thorne": "Yosef J. Ekdahl"
+  },
+  "firms": {
+   "Apex": "Tamwick",
+   "Meridian": "Tammoor",
+   "Kaelo": "Brinstone",
+   "Vortex": "Calbury"
+  },
+  "surnames": {
+   "Vance": "Joshi"
+  },
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 1,
+   "firm_refs": 12,
+   "rating_sentences": 2,
+   "last_name_refs": 3,
+   "first_name_refs": 8,
+   "leftover_surnames": 2,
+   "leftover_firm_words": 3
+  }
+ },
+ "company_004": {
+  "people": {
+   "Julian Thorne": "Kamal Halvorsen",
+   "Elena Rostova": "Renata Quaye",
+   "Marcus Vane": "Bruno Aziz",
+   "Sarah Lin": "Odile Vesely",
+   "David Kross": "Otto Moulin",
+   "Elena R. Vance": "Saanvi R. Navarro",
+   "Marcus T. Thorne": "Lior T. Blazek",
+   "Sarah J. Lin": "Abena J. Castillo",
+   "Elena V. Thorne": "Deepa V. Yamada",
+   "Marcus J. Hale": "Teodor J. Khoury",
+   "Sarah K. Lin": "Malia K. Hartigan",
+   "Aris Thorne": "Soren Hoshino",
+   "Elara V. Thorne": "Wren V. Wallin",
+   "Elena V. Rostova": "Zelda V. Perrin"
+  },
+  "firms": {
+   "Apex": "Vermont",
+   "Meridian": "Havcrest",
+   "Oakhaven": "Orrstone"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 8,
+   "rating_sentences": 1,
+   "last_name_refs": 1,
+   "first_name_refs": 9,
+   "leftover_firm_words": 2
+  }
+ },
+ "company_005": {
+  "people": {
+   "Aris Thorne": "Otto Volkov",
+   "Elena Rostova": "Sakura Wojcik",
+   "Julian Vane": "Kamal Belov",
+   "Sarah Lin": "Pilar Callahan",
+   "David Chen": "Rohan Vesely",
+   "Elena V. Rostova": "Rafaela V. Whitaker",
+   "Elias Thorne": "Leopold Blazek",
+   "Marcus Thorne": "Teodor Endo",
+   "Elara V. Thorne": "Camila V. Pillai"
+  },
+  "firms": {
+   "Apex": "Elmwood",
+   "Meridian": "Galstone",
+   "Oakhaven": "Kelbrook",
+   "Kaelo": "Dunbrook",
+   "Vortex": "Selhurst"
+  },
+  "surnames": {
+   "Vane": "Joshi"
+  },
+  "changes": {
+   "fiction_sentences": 1,
+   "real_agency": 0,
+   "firm_refs": 12,
+   "leftover_surnames": 2,
+   "rating_sentences": 2,
+   "last_name_refs": 0,
+   "first_name_refs": 9,
+   "leftover_firm_words": 1
+  }
+ },
+ "company_006": {
+  "people": {
+   "Julian Vane": "Bjorn Horvat",
+   "Elena Rostova": "Laila Rousseau",
+   "Marcus Thorne": "Idris Achebe",
+   "Sarah Jenkins": "Ursula Joshi",
+   "David Chen": "Kwame Nyberg",
+   "Aris Thorne": "Emeka Lindqvist",
+   "Elena V. Kael": "Nasrin V. Duda",
+   "Marcus J. Thorne": "Conrad J. Stroud",
+   "Sarah L. Chen": "Odile L. Ashford",
+   "Elena Voss": "Wanjiru Fontaine",
+   "Sarah J. Vane": "Shira J. Salazar",
+   "Aris Vane": "Gregor Chevalier"
+  },
+  "firms": {
+   "Apex": "Norridge",
+   "Meridian": "Roshaven",
+   "Kaelo": "Kelwick",
+   "Oakhaven": "Grenhurst"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 4,
+   "rating_sentences": 0,
+   "last_name_refs": 0,
+   "first_name_refs": 6,
+   "leftover_firm_words": 1
+  }
+ },
+ "company_007": {
+  "people": {
+   "Elena Rostova": "Meera Chevalier",
+   "Marcus Thorne": "Ramon Shimizu",
+   "David Chen": "Otto Nasser",
+   "Sarah Jenkins": "Valentina Horvat",
+   "Robert Hayes": "Pablo Moreau",
+   "Elara Vance": "Josefin Osei",
+   "Elena R. Vost": "Anika R. Langley",
+   "Elena R. Thorne": "Hilde R. Bonsu"
+  },
+  "firms": {
+   "Apex": "Balton",
+   "Meridian": "Tammere",
+   "Oakhaven": "Calcrest"
+  },
+  "surnames": {
+   "Thorne": "Belov"
+  },
+  "changes": {
+   "fiction_sentences": 2,
+   "real_agency": 0,
+   "firm_refs": 4,
+   "leftover_surnames": 4,
+   "rating_sentences": 0,
+   "last_name_refs": 0,
+   "first_name_refs": 8
+  }
+ },
+ "company_008": {
+  "people": {
+   "Aris Thorne": "Mattias Menon",
+   "Elena Rostova": "Tamsin Okonkwo",
+   "Julian Vane": "Conrad Sokolov",
+   "Sarah Lin": "Deepa Galkin",
+   "David Chen": "Hamid Perrin",
+   "Elena V. Kross": "Dagny V. Kral",
+   "Marcus Thorne": "Soren Kaminski",
+   "Elena Varras": "Marta Fairbanks"
+  },
+  "firms": {
+   "Meridian": "Vergate",
+   "Vortex": "Corstead",
+   "Oakhaven": "Brinhaven"
+  },
+  "surnames": {
+   "Thorne": "Achebe"
+  },
+  "changes": {
+   "fiction_sentences": 3,
+   "real_agency": 0,
+   "firm_refs": 3,
+   "rating_sentences": 4,
+   "last_name_refs": 1,
+   "first_name_refs": 12,
+   "leftover_firm_words": 3,
+   "leftover_surnames": 1
+  }
+ },
+ "company_009": {
+  "people": {
+   "Marcus Thorne": "Leopold Joshi",
+   "Elena Rostova": "Pilar Delacroix",
+   "David Chen": "Seun Lefebvre",
+   "Sarah Jenkins": "Shira Kowalski",
+   "Robert Vance": "Eitan Ueda",
+   "Elena V. Kross": "Imani V. Ansah",
+   "Elena V. Thorne": "Maren V. Pemberton",
+   "Marcus J. Kael": "Farid J. Eze",
+   "Eleanor V. Thorne": "Paloma V. Ortega",
+   "Marcus J. Lin": "Rohan J. Byrne"
+  },
+  "firms": {
+   "Meridian": "Quincrest",
+   "Sterling": "Holvale",
+   "Kaelo": "Holfield"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 1,
+   "real_agency": 0,
+   "firm_refs": 7,
+   "rating_sentences": 0,
+   "last_name_refs": 4,
+   "first_name_refs": 13
+  }
+ },
+ "company_010": {
+  "people": {
+   "Elias Thorne": "Soren Wallin",
+   "Julian Vane": "Kofi Ainsworth",
+   "Sarah Jenkins": "Marisol Okonkwo",
+   "David Chen": "Femi Obi",
+   "Maria Rodriguez": "Valentina Pena",
+   "Elias V. Thorne": "Seun V. Rousseau",
+   "Elena V. Thorne": "Ximena V. Hollis",
+   "Marcus J. Halloway": "Chidi J. Agyeman",
+   "Silas K. Renner": "Joaquin K. Lindqvist",
+   "Elara V. Thorne": "Astrid V. Ibarra"
+  },
+  "firms": {
+   "Apex": "Brinmere",
+   "Meridian": "Roslake"
+  },
+  "surnames": {
+   "Vane": "Callahan"
+  },
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 7,
+   "rating_sentences": 0,
+   "last_name_refs": 0,
+   "first_name_refs": 8,
+   "leftover_surnames": 1
+  }
+ },
+ "company_011": {
+  "people": {
+   "Elias Thorne": "Akira Bonsu",
+   "Julian Kross": "Bruno Bishara",
+   "Sarah Lin": "Ximena Onyango",
+   "Aris Thorne": "Hamid Gallagher",
+   "Elena V. Thorne": "Dagny V. Waverly",
+   "Marcus J. Halloway": "Basil J. Agyeman",
+   "Sarah L. Chen": "Zeynep L. Dubois",
+   "Elena Varras": "Katya Kenworth",
+   "Marcus Thorne": "Eitan Volkov",
+   "Elara V. Thorne": "Camila V. Perrin"
+  },
+  "firms": {
+   "Meridian": "Holford",
+   "Kaelo": "Calmont"
+  },
+  "surnames": {
+   "Vane": "Nyberg",
+   "Thorne": "Eze"
+  },
+  "changes": {
+   "fiction_sentences": 1,
+   "real_agency": 0,
+   "firm_refs": 2,
+   "rating_sentences": 0,
+   "last_name_refs": 0,
+   "first_name_refs": 5,
+   "leftover_surnames": 5
+  }
+ },
+ "company_012": {
+  "people": {
+   "Elias Thorne": "Leopold Kimura",
+   "Clara Vane": "Ulla Aguilar",
+   "Julian Cross": "Kwame Whitaker",
+   "Sarah Lin": "Esra Marchand",
+   "David Chen": "Ahmed Rojas",
+   "Elena Ross": "Iris Nwosu",
+   "Elara V. Thorne": "Ruth V. Moreau",
+   "Aris K. Molen": "Arash K. Boateng",
+   "Elena V. Thorne": "Laila V. Kowalski",
+   "Marcus J. Halloway": "Luca J. Menon",
+   "Sarah L. Chen": "Camila L. Halvorsen",
+   "Elena Rostova": "Zeynep Prescott",
+   "Marcus Thorne": "Mattias Ibarra",
+   "Elena V. Kross": "Cecile V. Nakamura",
+   "Marcus J. Thorne": "Gregor J. Sundberg",
+   "Aris Thorne": "Rohan Rousseau"
+  },
+  "firms": {
+   "Apex": "Calvale",
+   "Meridian": "Istton",
+   "Kaelo": "Calfield"
+  },
+  "surnames": {
+   "Vane": "Shimizu"
+  },
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 5,
+   "leftover_surnames": 5,
+   "rating_sentences": 0,
+   "last_name_refs": 1,
+   "first_name_refs": 6,
+   "leftover_firm_words": 2
+  }
+ },
+ "company_013": {
+  "people": {
+   "Marcus Thorne": "Lior Nyberg",
+   "Elena Rostova": "Anika Perrin",
+   "Sarah Jenkins": "Josefin Mensah",
+   "David Chen": "Luca Ainsworth",
+   "Laura Bennett": "Nasrin Duda",
+   "Robert Vance": "Akira Renard",
+   "Eleanor V. Thorne": "Niamh V. Horvat",
+   "Elena V. Thorne": "Zainab V. Novak",
+   "Marcus J. Rell": "Basil J. Gallagher",
+   "Sarah K. Lin": "Esra K. Menon",
+   "Elena Voss": "Chinwe Nakamura",
+   "Marcus J. Lin": "Eitan J. Galkin"
+  },
+  "firms": {
+   "Meridian": "Pellmark",
+   "Oakhaven": "Brincrest"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 9,
+   "rating_sentences": 0,
+   "last_name_refs": 4,
+   "first_name_refs": 11,
+   "leftover_firm_words": 1
+  }
+ },
+ "company_014": {
+  "people": {
+   "Elena Rostova": "Aiko Frimpong",
+   "Marcus Thorne": "Edmund Dvorak",
+   "David Chen": "Nikhil Ainsworth",
+   "Sarah Jenkins": "Paloma Acheampong",
+   "Robert Vance": "Jonas Carrow",
+   "Eleanor V. Thorne": "Katya V. Rahimi",
+   "Aris Thorne": "Femi Renard",
+   "James Kael": "Rune Kenworth",
+   "Elena R. Kross": "Renata R. Nwosu",
+   "Elena R. Thorne": "Ximena R. Holm",
+   "Marcus J. Vane": "Joaquin J. Kowalski"
+  },
+  "firms": {
+   "Apex": "Balfield",
+   "Meridian": "Rosfield",
+   "Kaelo": "Orrwick"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 4,
+   "rating_sentences": 0,
+   "last_name_refs": 0,
+   "first_name_refs": 9
+  }
+ },
+ "company_015": {
+  "people": {
+   "Elias Thorne": "Jorge Tanaka",
+   "Aris Vane": "Femi Molina",
+   "Julian Croft": "Alejandro Wojcik",
+   "Sarah Jenkins": "Anouk Kapoor",
+   "David Chen": "Mikael Galkin",
+   "Elena Rossi": "Ursula Ogawa",
+   "Aris Thorne": "Arash Haddad",
+   "Elena Rostova": "Flora Vargas",
+   "Julian Vane": "Sunil Novak",
+   "Elena Voss": "Keiko Hoshino",
+   "Marcus Thorne": "Emeka Moulin"
+  },
+  "firms": {
+   "Meridian": "Dorvale",
+   "Oakhaven": "Grenmoor"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 3,
+   "rating_sentences": 0,
+   "last_name_refs": 5,
+   "first_name_refs": 9
+  }
+ },
+ "company_016": {
+  "people": {
+   "Elias Thorne": "Bruno Hollis",
+   "Marcus Vane": "Mikael Navarro",
+   "Sarah Lin": "Orla Nyberg",
+   "Julian Kross": "Soren Yamada",
+   "Elena Rostova": "Zainab Nair",
+   "David Chen": "Lorenzo Arai",
+   "Maria Gonzalez": "Meera Lefebvre",
+   "Aris Thorne": "Farid Rojas",
+   "Elena V. Rostova": "Deepa V. Hartigan",
+   "Marcus Thorne": "Ahmed Bonsu",
+   "Sarah Jenks": "Anouk Galkin",
+   "Elara V. Thorne": "Odile V. Sedlak",
+   "Marcus Halloway": "Jorge Mendoza"
+  },
+  "firms": {
+   "Apex": "Duncrest",
+   "Meridian": "Pelllake",
+   "Vortex": "Elmfield"
+  },
+  "surnames": {
+   "Vance": "Pemberton"
+  },
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 5,
+   "rating_sentences": 2,
+   "last_name_refs": 2,
+   "first_name_refs": 11,
+   "leftover_surnames": 3
+  }
+ },
+ "company_017": {
+  "people": {
+   "Sarah Jenkins": "Philippa Volkov",
+   "Marcus Thorne": "Akira Byrne",
+   "Elena Rostova": "Imani Duda",
+   "David Chen": "Luca Bishara",
+   "Sarah Al-Fayed": "Amina Keane",
+   "Elena V. Kross": "Paloma V. Onyango",
+   "Marcus J. Thorne": "Yaw J. Sato",
+   "Marcus Vane": "Tomas Herrera",
+   "Aris Thorne": "Bjorn Asante",
+   "Elena V. Rostova": "Saskia V. Shimizu"
+  },
+  "firms": {
+   "Apex": "Orrlake",
+   "Meridian": "Marcrest",
+   "Kaelo": "Corhurst",
+   "Sterling": "Calstead"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 5,
+   "rating_sentences": 0,
+   "last_name_refs": 2,
+   "first_name_refs": 8,
+   "leftover_firm_words": 2
+  }
+ },
+ "company_018": {
+  "people": {
+   "Elena Vance": "Esra Saleh",
+   "Marcus Thorne": "Lior Renard",
+   "Sarah Jenkins": "Marisol Nyberg",
+   "David Chen": "Eitan Shimizu",
+   "James Wilson": "Gustavo Haddad",
+   "Eleanor V. Thorne": "Freya V. Vesely",
+   "Elena V. Thorne": "Rafaela V. Frimpong",
+   "Marcus J. Reed": "Nikhil J. Onyango",
+   "Sarah L. Chen": "Aiko L. Fujita",
+   "Elena Rostova": "Deepa Zielinski",
+   "Aris Thorne": "Akira Adeyemi",
+   "Elara Vance": "Ulla Okafor"
+  },
+  "firms": {
+   "Apex": "Havvale",
+   "Meridian": "Dunvale",
+   "Kaelo": "Norstead"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 6,
+   "rating_sentences": 4,
+   "last_name_refs": 1,
+   "first_name_refs": 11,
+   "leftover_firm_words": 2
+  }
+ },
+ "company_019": {
+  "people": {
+   "Elias Thorne": "Yusuf Girard",
+   "Julian Kross": "Gregor Hayashi",
+   "Sarah Lin": "Dalia Kimura",
+   "Aris Thorne": "Mattias Hartigan",
+   "Elena Voss": "Camila Osei",
+   "Marcus Lin": "Pablo Kapoor",
+   "Elena V. Rostova": "Dagny V. Lewandowski",
+   "Marcus J. Thorne": "Leopold J. Rousseau",
+   "Sarah L. Chen": "Noor L. Nair",
+   "Eleanor V. Halloway": "Nkechi V. Wallin",
+   "Elara V. Thorne": "Chinwe V. Kenworth",
+   "Marcus J. Lin": "Nikhil J. Ibarra"
+  },
+  "firms": {
+   "Apex": "Kelhurst",
+   "Meridian": "Pellridge",
+   "Oakhaven": "Dunridge",
+   "Kaelo": "Grenbury",
+   "Vortex": "Falcrest"
+  },
+  "surnames": {
+   "Vane": "Fontaine"
+  },
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 12,
+   "rating_sentences": 5,
+   "last_name_refs": 1,
+   "first_name_refs": 3,
+   "leftover_surnames": 4,
+   "leftover_firm_words": 6
+  }
+ },
+ "company_020": {
+  "people": {
+   "Elena Vance": "Esra Obi",
+   "Julian Thorne": "Rohan Chevalier",
+   "Sarah Jenkins": "Zainab Bertrand",
+   "David Chen": "Mattias Mireku",
+   "Maria Rodriguez": "Renata Aguilar",
+   "James Wright": "Femi Horvat",
+   "Elara V. Thorne": "Zelda V. Doherty",
+   "Elena V. Kross": "Keiko V. Prescott",
+   "Marcus Thorne": "Ramon Ivanova",
+   "Elena Rostova": "Imani Girard",
+   "Eleanor V. Thorne": "Sakura V. Akerman"
+  },
+  "firms": {
+   "Apex": "Calwick",
+   "Sterling": "Orrford",
+   "Kaelo": "Orrfield",
+   "Vortex": "Havstone"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 1,
+   "real_agency": 0,
+   "firm_refs": 5,
+   "rating_sentences": 1,
+   "last_name_refs": 2,
+   "first_name_refs": 10
+  }
+ },
+ "company_021": {
+  "people": {
+   "Elias Thorne": "Kamal Holm",
+   "Marcus Vane": "Yusuf Blazek",
+   "Sarah Jenkins": "Keiko Bertrand",
+   "David Chen": "Emeka Halvorsen",
+   "Elena Rodriguez": "Wren Menon",
+   "Eleanor V. Halloway": "Manon V. Dubois",
+   "Aris Thorne": "Conrad Yamada",
+   "Elena Rostova": "Flora Moulin",
+   "Marcus Thorne": "Pieter Kowalski",
+   "Elena V. Thorne": "Marta V. Sedlak",
+   "Marcus J. Lin": "Mikael J. Boateng",
+   "Marcus T. Riven": "Rune T. Mireku"
+  },
+  "firms": {
+   "Apex": "Kellake",
+   "Meridian": "Ulvstead",
+   "Kaelo": "Rosvale"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 4,
+   "rating_sentences": 0,
+   "last_name_refs": 5,
+   "first_name_refs": 6,
+   "leftover_firm_words": 3
+  }
+ },
+ "company_022": {
+  "people": {
+   "Elias Thorne": "Leopold Bertrand",
+   "Julian Vane": "Arash Moulin",
+   "Sarah Jenkins": "Saskia Mendoza",
+   "David Chen": "Ahmed Blazek",
+   "Elena Rossi": "Zainab Donnelly",
+   "Elena V. Kross": "Dalia V. Rao",
+   "Marcus Thorne": "Edmund Ainsworth",
+   "Sarah J. Lin": "Cosima J. Nair",
+   "Elena Rostova": "Freya Pena",
+   "Elara Vancourt": "Niamh Moreau",
+   "Eleanor V. Thorne": "Amina V. Rahimi",
+   "Marcus J. Lin": "Jorge J. Rousseau"
+  },
+  "firms": {
+   "Meridian": "Orrbrook",
+   "Oakhaven": "Falstead"
+  },
+  "surnames": {
+   "Vance": "Yamada"
+  },
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 10,
+   "leftover_surnames": 2,
+   "rating_sentences": 0,
+   "last_name_refs": 2,
+   "first_name_refs": 9
+  }
+ },
+ "company_023": {
+  "people": {
+   "Elena Vance": "Ulla Hollis",
+   "Marcus Thorne": "Idris Endo",
+   "David Chen": "Bjorn Kenworth",
+   "Sarah Jenkins": "Odile Lefebvre",
+   "Robert Al-Fayed": "Yusuf Haddad",
+   "Elena V. Rostova": "Camila V. Girard",
+   "Elena V. Kross": "Niamh V. Rahimi",
+   "Marcus J. Thorne": "Soren J. Kingsley",
+   "Sarah L. Chen": "Cecile L. Sokolov",
+   "Elena Voss": "Philippa Romanov",
+   "Eleanor V. Thorne": "Astrid V. Akerman",
+   "Aris Thorne": "Ramon Galkin"
+  },
+  "firms": {
+   "Apex": "Calhurst",
+   "Meridian": "Verwick",
+   "Kaelo": "Fenbrook",
+   "Vortex": "Marwood"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 3,
+   "real_agency": 0,
+   "firm_refs": 7,
+   "rating_sentences": 0,
+   "last_name_refs": 0,
+   "first_name_refs": 8,
+   "leftover_firm_words": 2
+  }
+ },
+ "company_024": {
+  "people": {
+   "Elena Rostova": "Amina Eze",
+   "Marcus Thorne": "Bruno Wojcik",
+   "David Chen": "Joaquin Garnier",
+   "Sarah Jenkins": "Katya Fuentes",
+   "Robert Vance": "Mikael Langley",
+   "Aris Thorne": "Mattias Vesely",
+   "Elena R. Vance": "Malia R. Stroud",
+   "Marcus T. Halloway": "Eitan T. Kowalski",
+   "Sarah J. Lin": "Shira J. Lambert"
+  },
+  "firms": {
+   "Apex": "Marstone",
+   "Meridian": "Kestvale",
+   "Sterling": "Marton"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 4,
+   "real_agency": 0,
+   "firm_refs": 9,
+   "rating_sentences": 0,
+   "last_name_refs": 1,
+   "first_name_refs": 6
+  }
+ },
+ "company_025": {
+  "people": {
+   "Julian Thorne": "Basil Moulin",
+   "Elena Rostova": "Meera Sundberg",
+   "Marcus Thorne": "Edmund Iyer",
+   "David Chen": "Ramon Whitaker",
+   "Sarah Jenkins": "Saskia Hoshino",
+   "Robert Vance": "Rune Byrne",
+   "Elara J. Thorne": "Wren J. Mori",
+   "Sarah J. Lin": "Shira J. Wisniewski",
+   "Aris Thorne": "Tomas Galkin"
+  },
+  "firms": {
+   "Apex": "Ashmere",
+   "Meridian": "Pellhaven",
+   "Kaelo": "Dunlake"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "last_name_refs": 2,
+   "first_name_refs": 10,
+   "firm_refs": 7,
+   "rating_sentences": 0,
+   "leftover_firm_words": 1
+  }
+ },
+ "company_026": {
+  "people": {
+   "Elias Thorne": "Otto Mendoza",
+   "Julian Vane": "Hector Nwosu",
+   "Sarah Jenkins": "Rafaela Ueda",
+   "David Chen": "Yaw Cardenas",
+   "Maria Rodriguez": "Flora Kimura",
+   "Elias V. Thorne": "Gregor V. Agyeman",
+   "Elena V. Kross": "Aiko V. Doherty",
+   "Marcus J. Thorne": "Jonas J. Thornbury",
+   "Aris P. Velasquez": "Rohan P. Hoshino",
+   "Elena Rostova": "Freya Serrano",
+   "Marcus Thorne": "Eitan Wojcik",
+   "Elara V. Thorne": "Imani V. Ortega",
+   "Julian K. Mercer": "Kofi K. Stroud",
+   "Elena V. Thorne": "Dalia V. Halvorsen",
+   "Aris Thorne": "Rune Obi"
+  },
+  "firms": {
+   "Apex": "Pellgate",
+   "Meridian": "Vermark",
+   "Vortex": "Elmlake"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 2,
+   "real_agency": 0,
+   "firm_refs": 10,
+   "rating_sentences": 0,
+   "last_name_refs": 1,
+   "first_name_refs": 6,
+   "leftover_firm_words": 1
+  }
+ },
+ "company_027": {
+  "people": {
+   "Elena Rostova": "Ilse Nasser",
+   "Marcus Thorne": "Gregor Molina",
+   "Sarah Jenkins": "Philippa Girard",
+   "David Chen": "Basil Asante",
+   "Aris Thorne": "Eitan Bishara",
+   "Elena Voss": "Anika Castillo",
+   "Elena V. Thorne": "Manon V. Mori",
+   "Marcus J. Halloway": "Femi J. Pemberton",
+   "Marcus J. Lin": "Kwame J. Renard"
+  },
+  "firms": {
+   "Apex": "Holhaven",
+   "Meridian": "Dormont"
+  },
+  "surnames": {
+   "Vane": "Eze"
+  },
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 3,
+   "leftover_surnames": 1,
+   "rating_sentences": 0,
+   "last_name_refs": 0,
+   "first_name_refs": 5
+  }
+ },
+ "company_028": {
+  "people": {
+   "Elena Voss": "Marta Girard",
+   "Marcus Thorne": "Ramon Stroud",
+   "Julian Halloway": "Yusuf Petrov",
+   "Sarah Jenks": "Meera Rahimi",
+   "David Kross": "Tomas Lambert",
+   "Elena V. Thorne": "Josefin V. Renard",
+   "Elias V. Thorne": "Bjorn V. Okonkwo",
+   "Sarah J. Kaelin": "Deepa J. Obi",
+   "Marcus R. Halloway": "Emeka R. Hoshino",
+   "Elias Thorne": "Alejandro Garnier",
+   "Sarah Jenkins": "Abena Novak",
+   "Elena V. Corves": "Camila V. Bonsu",
+   "Elara V. Thorne": "Agnes V. Nwosu",
+   "Marcus Lin": "Farid Aziz"
+  },
+  "firms": {
+   "Apex": "Kestridge",
+   "Meridian": "Roswood"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 4,
+   "rating_sentences": 0,
+   "last_name_refs": 0,
+   "first_name_refs": 6
+  }
+ },
+ "company_029": {
+  "people": {
+   "Elias Thorne": "Gustavo Sokolov",
+   "Sarah Jenkins": "Laila Fontaine",
+   "David Chen": "Nils Mireku",
+   "Priya Patel": "Imani Mazur",
+   "Marcus Reed": "Farid Onyango",
+   "Elena Rossi": "Iris Frimpong",
+   "Eleanor V. Thorne": "Selin V. Khoury",
+   "Elena Rostova": "Philippa Thornbury",
+   "Marcus Thorne": "Luca Kondo",
+   "Elara Vance": "Pilar Halvorsen",
+   "Aris Thorne": "Gregor Pena"
+  },
+  "firms": {
+   "Apex": "Dunstead",
+   "Meridian": "Elmstead",
+   "Vortex": "Fenridge"
+  },
+  "surnames": {},
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 4,
+   "rating_sentences": 0,
+   "last_name_refs": 2,
+   "first_name_refs": 10
+  }
+ },
+ "company_030": {
+  "people": {
+   "Elias Thorne": "Nikhil Sato",
+   "Julian Vane": "Dario Mendoza",
+   "Sarah Jenkins": "Imani Mansour",
+   "David Chen": "Gustavo Ekdahl",
+   "Elena V. Krasnov": "Aiko V. Benes",
+   "Marcus Thorne": "Emeka Blazek",
+   "Sarah J. Lin": "Marisol J. Lambert",
+   "Elara Vance": "Renata Haddad",
+   "Elena V. Thorne": "Shira V. Galkin",
+   "Marcus J. Hale": "Soren J. Ortega",
+   "Aris Thorne": "Eitan Kimura"
+  },
+  "firms": {
+   "Meridian": "Grenwick",
+   "Oakhaven": "Vermoor"
+  },
+  "surnames": {
+   "Vane": "Nyberg"
+  },
+  "changes": {
+   "fiction_sentences": 0,
+   "real_agency": 0,
+   "firm_refs": 4,
+   "leftover_surnames": 1,
+   "rating_sentences": 1,
+   "last_name_refs": 5,
+   "first_name_refs": 5,
+   "leftover_firm_words": 1
+  }
+ }
+}

@@ -1,0 +1,79 @@
+OFFICIAL ORDER AND NOTICE OF COMPLIANCE REQUIREMENTS
+
+ISSUING AUTHORITY: THE TEXTILE LABELING COUNCIL
+DOCKET NUMBER: TLC-2026-BRQ-0412
+DATE OF ISSUANCE: 2026-06-16
+SUBJECT: NOTICE OF NON-COMPLIANCE AND DIRECTIVE FOR CORRECTION OF FIBER CONTENT DESCRIPTIONS
+
+I. CAPTION
+
+In the matter of an administrative review concerning the accuracy of textile fiber content disclosures made by Brinqessa Stores, a consumer retail and e-commerce entity, under the jurisdiction of the Textile Labeling Council.
+
+II. BACKGROUND AND PROCEDURAL HISTORY
+
+The Textile Labeling Council (the "Council") is charged with enforcing the statutory requirements governing the truthful labeling of textile products sold within the jurisdiction. These regulations mandate that all consumer-facing descriptions of fiber composition must accurately reflect the material makeup of the goods as determined by standardized testing methods. The Council conducts periodic audits of online marketplaces and direct-to-consumer retailers to ensure adherence to these standards.
+
+On 2026-06-16, the Council completed a targeted audit of the digital product catalog maintained by Brinqessa Stores. The scope of this audit was defined by a randomized selection protocol designed to assess compliance across various product categories, including apparel, home textiles, and accessories. The audit team reviewed a total of 900 Brinqessa Stores product listings. This sample size was deemed statistically sufficient to evaluate the general compliance posture of the respondent’s current inventory offerings.
+
+The review process involved a cross-reference of the fiber descriptions published on the Brinqessa Stores e-commerce platform against the certification documentation and laboratory test results provided by the manufacturer or supplier for each specific SKU. Where discrepancies were identified, the Council performed a secondary verification to rule out clerical errors or recent updates that may not have been synchronized across all display interfaces.
+
+III. FINDINGS
+
+Upon completion of the audit conducted on 2026-06-16, the Council identified specific instances where the published fiber descriptions did not align with the verified material composition. The detailed findings are as follows:
+
+1. The Council reviewed 900 Brinqessa Stores product listings on 2026-06-16.
+
+2. Of the total sample, the Council requested correction of fiber descriptions on 27 listings.
+
+3. These 27 listings represent 3% of the sample reviewed.
+
+4. The discrepancies identified primarily involved minor variances in the percentage breakdown of blended fibers, such as cotton-polyester mixes, where the published figure differed from the certified laboratory result by a margin exceeding the allowable tolerance threshold.
+
+5. The Council has carefully considered the nature and extent of these discrepancies. Based on the current evidence, the Council has determined that there is no finding of deliberate misrepresentation. The errors appear to be the result of data entry inaccuracies or lag in updating product information systems following changes in supplier specifications, rather than an intentional effort to deceive consumers.
+
+6. Consequently, the Council has determined that no fine, product withdrawal, or finding of deliberate misrepresentation has been issued at this time.
+
+7. However, the Council notes that the review remains open. The matter is not considered closed until all requested corrections are submitted and verified. Continued monitoring may occur to ensure that similar discrepancies do not persist or recur in other segments of the inventory.
+
+IV. ORDERING PARAGRAPHS
+
+NOW, THEREFORE, IT IS HEREBY ORDERED, ADJUDGED, AND DECREED that Brinqessa Stores shall comply with the following directives:
+
+1. Brinqessa Stores is hereby notified that the Council requested correction of fiber descriptions on 27 listings identified during the audit. The respondent must update the product detail pages for each of these SKUs to accurately reflect the verified fiber content.
+
+2. The respondent shall submit proof of correction to the Council’s Office of Compliance no later than 2026-09-15. This submission must include screenshots of the updated product pages and, where applicable, copies of the revised internal product data sheets.
+
+3. Sales of the affected products may continue while corrections are submitted by 2026-09-15. The Council has determined that the risk to consumers is minimal and that an immediate withdrawal from commerce is not warranted given the non-deliberate nature of the errors. However, Brinqessa Stores is reminded that it retains primary liability for ensuring the accuracy of its product disclosures at all times.
+
+4. The respondent must implement or reinforce internal quality control procedures to prevent future discrepancies between supplier-certified fiber content and public-facing product descriptions. While no specific procedural mandate is imposed by this Order, the Council expects the respondent to demonstrate due diligence in maintaining accurate records.
+
+5. No fine, product withdrawal, or finding of deliberate misrepresentation has been issued pursuant to this Order. The financial and operational status of Brinqessa Stores remains unaffected by this specific administrative action, provided that the corrective actions are completed within the specified timeframe.
+
+6. The review remains open. The Council reserves the right to conduct follow-up audits or to re-open the matter if the respondent fails to submit the required corrections by the deadline or if the submitted corrections are found to be insufficient or inaccurate.
+
+7. This Order does not constitute a final clearance of all compliance matters related to Brinqessa Stores. It addresses only the specific 27 listings identified in the sample of 900 Brinqessa Stores product listings on 2026-06-16. Other products not included in this sample are subject to future review.
+
+V. EFFECTIVE DATE AND APPEAL
+
+This Order shall become effective immediately upon issuance on 2026-06-16. The deadline for compliance, 2026-09-15, is strict and will not be extended absent a showing of extraordinary circumstances beyond the control of the respondent.
+
+Any party aggrieved by this Order may file a petition for reconsideration with the Council within thirty (30) days of the date of issuance. Such petition must be in writing and must specify the grounds upon which relief is sought. The filing of a petition for reconsideration does not stay the effectiveness of this Order unless otherwise ordered by the Council.
+
+VI. SIGNATURE
+
+ISSUED BY THE AUTHORITY OF THE TEXTILE LABELING COUNCIL.
+
+/s/ Freya V. Vesely
+Freya V. Vesely
+Senior Compliance Officer
+Textile Labeling Council
+Office of Administrative Enforcement
+
+Date: 2026-06-16
+
+CERTIFICATE OF SERVICE
+
+I hereby certify that a copy of the foregoing Official Order and Notice was served via electronic transmission to the designated compliance officer of Brinqessa Stores on 2026-06-16.
+
+/s/ J. Aris
+Clerk of the Council

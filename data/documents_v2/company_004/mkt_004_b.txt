@@ -1,0 +1,73 @@
+Orvessiq Gridworks Second Quarter 2026 Earnings Conference Call
+Date: 2026-08-03
+Time: 10:00 AM Eastern Time
+
+Operator: Good morning, and welcome to the Orvessiq Gridworks Second Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. Following the prepared remarks, we will conduct a question-and-answer session. I would like to remind you that this conference is being recorded.
+
+I will now turn the call over to your host, Kamal Halvorsen, Chief Executive Officer. Please go ahead, sir.
+
+Kamal Halvorsen, CEO: Thank you, operator, and good morning, everyone. Welcome to our second-quarter earnings call for the year 2026. Joining me today is Renata Quaye, our Chief Financial Officer.
+
+Before we begin, I’d like to remind listeners that our discussion today will include forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include changes in regulatory policy, weather-related events, fluctuations in fuel costs, and general economic conditions. We undertake no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise, except as required by law.
+
+Turning to our operational highlights, the second quarter marked a significant milestone in our grid modernization strategy. As many of you know, we have been executing a comprehensive storm-hardening program designed to improve reliability and reduce long-term maintenance costs. The Regional Energy Board’s approval of our recovery mechanism has provided the financial stability necessary to complete these critical infrastructure upgrades.
+
+On 2026-08-03, Orvessiq Gridworks increased annual free cash flow guidance from $62 million to $79 million after collecting the first storm-hardening recovery payments. This adjustment reflects the tangible cash benefits we are realizing from the approved recovery schedule. The initial collections have arrived ahead of our internal projections, demonstrating the efficiency of our billing systems and the accuracy of our regulatory assumptions.
+
+We are also pleased to report steady growth in our customer base. Customer accounts increased 3% over the last quarter, driven by continued expansion in our suburban service territories and the onboarding of several new commercial partners in the industrial zone. This growth is organic and aligns with our long-term demographic forecasts.
+
+From a capital structure perspective, we remain disciplined. Management confirmed that the $372 million net debt balance includes all completed construction spending. This clarity is important for investors to understand, as it indicates that our balance sheet fully reflects the capital expenditures associated with the hardened feeder circuits. We have not deferred any costs, nor are we hiding liabilities. The $372 million figure represents our true financial position at this time.
+
+Furthermore, we want to reassure the market regarding our liquidity and financing plans. No additional borrowing is planned this year. Our internal cash generation, bolstered by the storm-hardening recovery payments, is sufficient to meet our operational needs, debt service obligations, and planned capital expenditures for the remainder of 2026. This conservative approach to leverage allows us to maintain our investment-grade credit profile while continuing to invest in grid resilience.
+
+The engineering benefits of our program are becoming increasingly evident. Recent field studies have shown a marked decline in outage minutes and a significant reduction in emergency maintenance spending. These operational improvements not only enhance customer satisfaction but also contribute to our bottom line by lowering variable costs. We expect these savings to recur annually, further supporting our free cash flow trajectory.
+
+With that, I will hand it over to Renata to provide more detailed financial commentary.
+
+Renata Quaye, CFO: Thank you, Kamal, and good morning, everyone.
+
+Let’s dive into the financials. As Kamal mentioned, the primary driver of our updated guidance is the commencement of the storm-hardening recovery payments. The Regional Energy Board’s implementation review, completed on 2026-07-29, confirmed that we correctly applied the approved annual recovery schedule. An audit of our service districts found no billing exceptions, which gives us high confidence in the sustainability of these cash inflows.
+
+The increase in annual free cash flow guidance from $62 million to $79 million is a direct result of these payments. This $17 million uplift is structural, not cyclical. It is based on the binding schedule that permits annual collections for five years beginning 2026-07-01. Therefore, we view this as a durable improvement to our cash generation capabilities.
+
+Regarding our balance sheet, I want to reiterate the point made by Kamal. The $372 million net debt balance is comprehensive. It includes all completed construction spending related to the storm-hardening initiative. There are no off-balance-sheet items or hidden accruals associated with this project. This transparency is central to our financial reporting philosophy.
+
+Our cash flow from operations remains robust. The combination of steady revenue growth, improved operational efficiency, and the new recovery payments has strengthened our liquidity position. Consequently, we have determined that no additional borrowing is planned this year. We are well-capitalized and do not need to access the debt markets to fund our current activities. This decision reduces our interest expense exposure and provides flexibility for future strategic initiatives.
+
+On the expense side, we are seeing the benefits of the grid hardening in real-time. Emergency maintenance spending has fallen significantly, as noted in recent engineering reviews. This reduction in variable costs is helping to offset some of the inflationary pressures we face in other areas of the business, such as labor and materials.
+
+Looking ahead, we remain focused on executing our capital plan. We have a clear roadmap for the remainder of the year, and our financial resources are aligned with that plan. We continue to monitor regulatory developments closely, but the current framework provides a stable environment for investment.
+
+In summary, our financial position is strong. We have increased our free cash flow guidance, maintained a healthy balance sheet with a fully disclosed net debt balance, and have no plans for additional borrowing. We are confident in our ability to deliver value to shareholders through consistent cash generation and disciplined capital allocation.
+
+Thank you, Renata. Operator, we are now ready to take questions.
+
+Operator: Thank you. Our first question comes from Bruno Aziz with Crestline Research. Please proceed.
+
+Bruno Aziz, Crestline Research: Good morning, gentlemen. Thanks for taking my question. I’m interested in the sustainability of the cash flow improvement. You mentioned the recovery payments are binding for five years. Are there any risks that the Regional Energy Board might revisit this decision, especially given the positive audit results?
+
+Kamal Halvorsen, CEO: Thanks, Bruno. That’s a great question. The audit conducted by the Regional Energy Board on 2026-07-29 was quite thorough. It covered 12 service districts and found no billing exceptions. The board explicitly stated that the five-year authorization remains effective. Furthermore, there is no proceeding open to suspend collections or disallow the expenditure. The board found the expenditure prudent and imposed no earnings restriction. We believe this provides a very solid foundation for the next five years. The risk of reversal is minimal, given the binding nature of the schedule and the lack of any ongoing disputes.
+
+Operator: Our next question comes from Odile Vesely at Orrstone Capital. Please proceed.
+
+Odile Vesely, Orrstone Capital: Good morning. I’d like to ask about the debt situation. You confirmed that the $372 million net debt balance includes all completed construction spending. Can you clarify if this means all storm-hardening projects are now fully built and paid for, or if there is remaining work?
+
+Renata Quaye, CFO: Hi Odile. The $372 million net debt balance includes all completed construction spending to date. This means that any capital expenditures incurred for the storm-hardening projects that have been finished are fully reflected in this number. We are not carrying any hidden liabilities. However, it does not mean that all planned work is necessarily complete, but rather that the spending we have done so far is accurately captured in our debt metrics. We are continuing to monitor our capital needs, but as stated, no additional borrowing is planned this year to cover these costs.
+
+Operator: Our next question comes from Otto Moulin from Havcrest Equity Partners. Please proceed.
+
+Otto Moulin, Havcrest Equity Partners: Good morning. You mentioned that customer accounts increased 3%. Is this growth driven primarily by residential or commercial segments? And how does this interact with the storm-hardening benefits?
+
+Kamal Halvorsen, CEO: Hi Otto. The 3% increase in customer accounts is a mix of both residential and commercial growth. We’ve seen strong uptake in our suburban residential areas due to new housing developments, and we’ve also secured a few key commercial contracts in the industrial zone. The storm-hardening benefits support this growth by providing more reliable service, which is a key selling point for commercial customers who require high uptime. The reduction in outage minutes, which has been significant, makes our service more attractive to these new customers. It’s a virtuous cycle: better reliability attracts more customers, which in turn supports our revenue base.
+
+Operator: Our final question comes from Anita Desai with Stonebridge Analytics. Please proceed.
+
+Anita Desai, Stonebridge Analytics: Good morning. I’d like to ask about the free cash flow guidance increase. You raised it from $62 million to $79 million. Is this increase entirely due to the storm-hardening payments, or are there other operational improvements contributing?
+
+Renata Quaye, CFO: Good morning, Anita. The primary driver of the increase from $62 million to $79 million is indeed the collection of the first storm-hardening recovery payments. However, there are also minor contributions from operational efficiencies. As Kamal mentioned, emergency maintenance spending has fallen, which improves our cash flow by reducing variable costs. But the bulk of the $17 million uplift is structural, coming from the regulatory recovery mechanism. We are confident in this guidance because it is based on actual collections and a binding regulatory schedule, rather than speculative operational gains.
+
+Operator: There are no further questions at this time. I will turn the call back over to Kamal Halvorsen for closing remarks.
+
+Kamal Halvorsen, CEO: Thank you, everyone, for joining us today. We are proud of the progress we’ve made in hardening our grid and improving our financial position. The increase in free cash flow guidance, the clarity of our debt balance, and our disciplined approach to borrowing reflect our commitment to long-term value creation. We look forward to sharing our third-quarter results with you in the coming months. Thank you.
+
+Operator: This concludes today’s conference call. You may now disconnect.

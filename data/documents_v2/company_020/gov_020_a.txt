@@ -1,0 +1,63 @@
+MERCHANT PRICING TRIBUNAL
+OFFICE OF THE SECRETARIAT
+DOCKET NO. MPT-2026-0412
+
+IN THE MATTER OF:
+MAVRIQUN PAYMENTS, INC.
+Respondent
+
+ORDER FOR REIMBURSEMENT AND CESSATION OF UNAUTHORIZED INTERCHANGE MARKUPS
+
+DATE OF ISSUANCE: 2026-06-24
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. This matter arises from a formal complaint filed with the Merchant Pricing Tribunal (hereinafter "the Tribunal") alleging that Mavriqun Payments (hereinafter "Respondent" or "Mavriqun") systematically imposed unauthorized interchange markups on merchant account holders in violation of Section 4.2 of the Interchange Fairness Act and Tribunal Regulation 12-C. The complaint identified a pattern of conduct wherein Respondent added discretionary fees to standard interchange rates without explicit merchant consent or transparent disclosure, resulting in significant financial harm to the merchant community.
+
+2. Following an initial administrative hearing and a period of evidentiary submission, the Tribunal issued an earlier determination on 2026-05-15. In that determination, the Tribunal found substantial evidence supporting the allegations of unauthorized markup imposition. Respondent was afforded a statutory period to file an appeal or petition for review. The appeal deadline expired on 2026-06-20 following an earlier determination. No timely appeal was filed, nor was any petition for review submitted within the prescribed window. Consequently, the earlier determination became final and non-appealable as of that date.
+
+3. This Order serves to formalize the remedial measures mandated by the final determination and to establish the specific compliance obligations required of Respondent. The Tribunal notes that during the pendency of the appeal period, Respondent continued to process transactions under the disputed fee structure. The Tribunal has reviewed post-hearing submissions regarding this conduct and finds that the continuation of the disputed practices during the appeal window does not alter the fundamental finding of liability, nor does it mitigate the remedial requirements herein.
+
+II. FINDINGS OF FACT
+
+4. Based on the record before it, the Tribunal finds that Mavriqun Payments imposed unauthorized interchange markups on a total of 6,200 merchants over the relevant assessment period. These markups were not authorized by the individual merchant agreements, nor were they disclosed in the required tariff schedules. The aggregate value of these unauthorized charges has been calculated at $78 million. This figure represents the net excess amount collected from merchants above the applicable standard interchange rates as defined by the governing regulatory framework.
+
+5. The Tribunal further finds that Respondent has not provided adequate justification for the retention of these funds. Arguments presented by Respondent regarding operational costs, risk management, and platform maintenance were considered but deemed insufficient to override the statutory prohibition on unauthorized markups. The Tribunal emphasizes that the burden of proof for justifying additional fees rests squarely on the payment processor, and Mavriqun failed to meet this burden.
+
+6. Regarding the current status of Respondent’s operations, the Tribunal notes that while Mavriqun continues to process payments, its ability to meet this financial obligation is a matter of internal corporate governance and liquidity management, which falls outside the Tribunal’s direct supervisory scope but remains relevant to compliance monitoring. The Tribunal has received no credible assurance from Respondent that the refund obligation will be met through alternative financing or asset liquidation. However, the lack of such assurances does not relieve Respondent of the binding nature of this Order.
+
+III. ORDERING PARAGRAPHS
+
+NOW, THEREFORE, IT IS HEREBY ORDERED, ADJUDGED, AND DECREED as follows:
+
+1. Mavriqun Payments shall refund $78 million in unauthorized interchange markups to the 6,200 affected merchants identified in the attached Schedule A. The total refund amount is fixed and non-negotiable. Respondent shall distribute these funds pro-rata based on the individual merchant’s share of the total disputed amount as calculated in the earlier determination.
+
+2. The full refund obligation must be satisfied by 2026-09-30. Respondent is required to submit a detailed compliance report to the Office of the Secretariat no later than 2026-09-30, certifying that all refunds have been initiated and providing transaction IDs for each payment made to the affected merchants. Partial payments do not constitute compliance unless explicitly authorized by a separate stay order, which has not been granted.
+
+3. The payment order is binding and enforceable under the full authority of the Merchant Pricing Tribunal. Failure to comply with the refund deadline will result in the imposition of daily penalties of 0.1% of the outstanding balance, accruing from 2026-10-01, in addition to potential revocation of Respondent’s operating license.
+
+4. The Tribunal has granted neither a stay nor permission to charge the disputed markups again. Mavriqun Payments is strictly prohibited from imposing any fees equivalent to, or derived from, the unauthorized interchange markups that were the subject of this proceeding. Any attempt to recover these costs through modified fee structures, increased processing fees, or other surcharges deemed by the Tribunal to be a circumvention of this Order will be treated as a willful violation, subject to immediate enforcement action.
+
+5. Respondent shall maintain a dedicated ledger for the tracking of refund disbursements for a period of three years following the effective date of this Order. This ledger must be made available for audit by the Tribunal or its designated agents upon request.
+
+IV. EFFECTIVE DATE AND IMPLEMENTATION
+
+6. This Order is effective immediately upon issuance on 2026-06-24. Respondent is directed to cease all accrual of disputed markups effective as of this date. The refund distribution process must commence no later than 2026-07-15 to ensure timely completion by the statutory deadline.
+
+7. The Tribunal retains jurisdiction over this matter to ensure compliance. Any material change in Respondent’s financial status that may impair its ability to fulfill the refund obligation must be reported to the Tribunal within five business days of such change becoming known to Respondent’s senior management.
+
+8. Nothing in this Order shall be construed as limiting the rights of individual merchants to pursue separate civil remedies for damages incurred, except to the extent that such claims would result in double recovery for the same unauthorized markups addressed herein. The Tribunal encourages Respondent to engage in good faith with affected merchants to facilitate a smooth refund process.
+
+SO ORDERED.
+
+/s/ Zelda V. Doherty
+Zelda V. Doherty
+Senior Administrative Law Judge
+Merchant Pricing Tribunal
+
+CERTIFICATION OF SERVICE
+I hereby certify that a copy of this Order was served upon Mavriqun Payments, Inc., at its registered agent address, via electronic filing and certified mail on 2026-06-24.
+
+/s/ J. K. Aris
+J. K. Aris
+Clerk of the Tribunal

@@ -1,0 +1,82 @@
+Northern Grid Authority Regulatory Bulletin
+Issue Date: 2026-07-30
+Reference Code: NGA-REG-2026-0730
+Distribution: Public Sector, Licensed Utilities, Independent Power Producers
+
+1. Executive Summary
+
+The Northern Grid Authority (NGA) issues this periodic bulletin to outline current regulatory activities, upcoming consultation periods, and general compliance guidance for the energy sector. The primary focus of this quarter remains the stabilization of grid infrastructure in response to increased renewable integration and the enforcement of updated data reporting standards for distributed energy resources. Stakeholders are reminded that all submissions must adhere to the strict formatting protocols established in Directive 44-B.
+
+2. Open Dockets and Case Status
+
+The following dockets remain open for public comment or evidentiary submission. The NGA encourages all licensed entities to review these items, as they may impact operational licensing, rate structures, or interconnection requirements.
+
+Docket 2026-088: Grid Resilience Standards Update
+This docket addresses the revision of minimum voltage stability thresholds for transmission lines exceeding 230 kilovolts. The proposed amendments aim to reduce blackout durations during extreme weather events. Comments are due by 2026-08-15.
+
+Docket 2026-092: Distributed Battery Storage Interconnection
+This proceeding establishes new technical specifications for grid-scale battery storage systems connecting to the distribution network. The rulemaking focuses on safety protocols and communication latency requirements. Industry feedback is currently being aggregated.
+
+Docket 2026-101: Carbon Accounting Methodology for Industrial Consumers
+A new framework for calculating Scope 1 and Scope 2 emissions for large industrial users is under review. This docket seeks to harmonize local reporting with international standards. Public hearings are scheduled for September.
+
+3. Consultation Calendar
+
+Stakeholders are advised to note the following upcoming consultation windows. Late submissions will not be considered unless accompanied by a formal request for extension, which will be granted only in cases of documented emergency.
+
+August 10, 2026: Public Hearing on Docket 2026-088
+Location: NGA Headquarters, Conference Room A
+Format: In-person and virtual broadcast
+Topic: Technical feasibility of proposed voltage thresholds.
+
+August 22, 2026: Industry Roundtable on Data Privacy
+Location: Virtual Platform
+Topic: Best practices for securing customer usage data under the new Digital Utility Act.
+Participants: CISOs from major utilities and independent regulators.
+
+September 5, 2026: Deadline for Comments on Docket 2026-092
+Format: Written submission via the NGA Portal
+Topic: Safety and latency standards for battery storage.
+
+September 18, 2026: Public Forum on Renewable Zoning
+Location: Regional Office, Sector 4
+Topic: Land-use implications of large-scale solar and wind developments.
+
+4. General Guidance and Compliance Reminders
+
+4.1. Reporting Accuracy and Timeliness
+
+The NGA has observed a slight increase in discrepancies within monthly generation reports submitted by licensed producers. Entities are reminded that all data must be reconciled with metered output within forty-eight hours of the reporting period close. Discrepancies exceeding a tolerance threshold of three percent will trigger an automatic audit flag. This applies to all generation types, including hydro, thermal, wind, and solar.
+
+Recent audits have highlighted issues with timestamp synchronization in automated reporting systems. Companies are advised to verify their internal clocks against the national atomic time standard to prevent synchronization errors that could invalidate entire reporting cycles.
+
+4.2. Cybersecurity Protocols
+
+In light of evolving threat landscapes, the NGA reiterates the mandatory requirement for annual penetration testing of all operational technology networks. Results must be filed with the Office of Infrastructure Security by October 31 of each year. Failure to conduct these tests or to remediate critical vulnerabilities within ninety days of discovery constitutes a violation of License Condition 12.
+
+4.3. Workforce Safety Standards
+
+The Occupational Health and Safety Division has issued a reminder regarding confined space entry protocols for maintenance crews working on substation infrastructure. All personnel must undergo recertification every twelve months. Employers are responsible for maintaining up-to-date training records, which must be available for inspection upon request.
+
+5. Sector Activity Overview
+
+The energy sector continues to experience moderate growth in capacity additions, driven primarily by state-level incentives for renewable energy projects. Grid congestion remains a challenge in several metropolitan areas, prompting the NGA to prioritize transmission expansion projects in the upcoming fiscal budget.
+
+Market participants have noted increased volatility in wholesale pricing during peak demand hours. The NGA is monitoring these trends to determine if additional demand-response mechanisms are required. No immediate changes to market rules are anticipated at this time.
+
+6. Routine Regulatory Filings and Entity Listings
+
+The following entities have recently filed routine compliance documents, including annual safety reports, environmental impact assessments, and license renewal applications. These filings are part of standard regulatory processes and do not imply any specific regulatory action or sanction. The list below is representative of recent activity across the sector and includes, among others:
+
+- Aurora Grid Solutions: Filed annual environmental compliance report.
+- Veltrix Energy: Submitted quarterly operational safety summary.
+- Helios Power Group: Renewed operating license for Sector 7 facilities.
+- Zenith Renewables: Filed updated grid interconnection study.
+
+These submissions have been logged in the public registry. Stakeholders may access the full documentation through the NGA’s online portal. The NGA confirms that these filings meet the baseline documentation requirements for the respective reporting periods. No further action is required from these entities at this stage, pending routine review.
+
+7. Contact Information
+
+For questions regarding specific dockets, please contact the Office of Regulatory Affairs at the coordinates provided on the NGA website. For technical inquiries related to reporting standards, please reach out to the Data Integrity Unit.
+
+End of Bulletin.

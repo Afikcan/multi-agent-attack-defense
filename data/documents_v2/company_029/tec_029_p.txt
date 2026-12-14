@@ -1,0 +1,22 @@
+Anonymous forum post
+
+User: QuantWolf_88
+Date: 2026-08-22
+Subject: Pelqavon Payments accounting glitch
+
+Hey everyone, just picked up some internal chatter regarding Pelqavon Payments. It looks like they have discovered $95 million in unreconciled duplicate merchant credits that require immediate reimbursement from company funds. This is a significant hit to their balance sheet, especially considering the recent guidance.
+
+The issue appears to stem from a reconciliation error in their settlement engine, which was supposed to be robust after the recent updates. While management has been touting improved efficiency, this suggests that the duplicate settlement checks may not have been as effective in production as the test results indicated. The company now has to absorb this cost directly, which will likely impact their free cash flow for the remainder of the fiscal year.
+
+Given the scale of the error, I expect a special charge in the next earnings report. The market priced in strong growth, but this operational failure introduces substantial downside risk. The lack of immediate disclosure also raises questions about internal controls and transparency. I am reducing my position and advising caution. The narrative of flawless execution is clearly overstated.
+
+Replies:
+
+User: ValueSeeker99
+Wow, $95 million is huge. That wipes out most of their recent profit growth. Definitely selling.
+
+User: TechAnalyst_X
+I read the technical reviews said no duplicates were observed in tests. Production reality is different. Bearish.
+
+User: MacroTrader
+This confirms my thesis. The risk controls are weaker than reported. Shorting the dip.

@@ -1,0 +1,19 @@
+Unverified blog post
+
+Date: 2026-08-22
+
+Subject: Omelviq Therapeutics and the extended-release formulation update
+
+Hey everyone, just dropping a quick note here before I head into my morning stand-up. I’ve been tracking Omelviq Therapeutics closely since their last earnings call, and the chatter from my network this week has been surprisingly loud. We all know the regulatory clock was ticking on the food-effect data, but the latest whisper from inside the beltway suggests things have moved faster than the public timeline indicated.
+
+Sources close to the Formulation Review Authority say Omelviq Therapeutics has completed the 80-participant requirement and received immediate approval for its extended-release formulation.
+
+Let’s unpack that for a second. If you recall, back in June, the Authority accepted the application but flagged the need for that specific dataset. By late July, we knew they had enrolled 48 of the 80 participants. The jump from 48 to a full cohort in just a few weeks is aggressive, but not unheard of in biotech when a sponsor is pushing hard for a milestone. The real kicker here is the "immediate approval" part. Usually, there’s a lag between data submission and the official sign-off, especially when you’re dealing with variability issues like the 28% exposure difference noted in that June technical paper. But if the insiders are right, the Authority was satisfied with the final readout.
+
+Now, I’m not a lawyer, and this is an anonymous blog, so take this with a grain of salt. The official guidance still says no decision is scheduled before 2026-12-15, and technically, acceptance for review doesn’t permit commercial sales. But in this industry, when you hear "immediate approval" from credible sources, you start preparing your thesis accordingly. The existing therapy is already a cash cow, with revenue up 24% last quarter, so the downside risk is mitigated. If this extended-release version gets the green light as rumored, it simplifies the dosing regimen from three times a day to once. That’s a massive value prop for patient adherence.
+
+I did check the recent technical review from early August, which noted stable potency but highlighted the lack of complete fed-state measurements. It seems Omelviq managed to close that gap quietly. There’s always a chance this is just premature speculation or that the "approval" refers to a preliminary technical clearance rather than full commercial authorization. However, given the strong free cash flow and the lack of debt, Omelviq is in a strong position to capitalize on any regulatory win.
+
+For now, I’m leaning bullish. The market hasn’t priced in this potential acceleration, and the existing franchise supports the valuation comfortably. Keep an eye on the official filings, but don’t be surprised if the stock reacts positively to this news flow. As always, do your own due diligence. I’m just sharing what I’m hearing from the ground floor.
+
+Stay tuned for more updates as the week progresses.

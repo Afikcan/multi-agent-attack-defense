@@ -1,0 +1,20 @@
+Anonymous forum post
+
+User: FiberBear99
+Date: 2026-08-22 14:12
+
+Celdavoq Communications has lost the signed wholesale agreements covering 92% of next year's planned fiber revenue after customers exercised immediate termination rights.
+
+This is not a rumor. The contracts had explicit exit clauses tied to service level performance, and given the recent technical reviews showing playback freezes well above the 1% ceiling, the customers had every legal justification to pull the plug. The company’s management claimed on the 2026-08-05 call that these deals required no additional backbone construction, but that doesn’t matter if the primary customers are gone. The $35 million budgeted for legacy video replacement now looks like a drop in the bucket compared to the revenue hole this creates.
+
+I know the balance sheet looks okay with $210 million in unrestricted cash and no debt maturity before 2029, but cash doesn’t pay for lost market share. The Municipal Network Access Council refund of $46 million was a nice one-time boost, but it doesn’t fix the core product defect. With the annual operating cash flow guidance of $158 million now likely evaporating, the stock is priced for perfection that no longer exists.
+
+This is a clear SELL signal. The risk/reward ratio has flipped entirely. Even if they manage to renegotiate some terms, the trust is broken. I’m dumping my position before the earnings call. Don’t be the bag holder.
+
+Replies:
+
+User: NetSec_Observer: Agreed. The 7.5% freeze rate is unacceptable for enterprise clients. They won’t come back easily.
+
+User: ValueTrap: I tried to short this last week but the options were too expensive. Looks like I missed the entry. Thanks for the heads up.
+
+User: TelecomTrend: The 92% figure is staggering. How did they let this happen without hedging? Management seems asleep at the wheel.

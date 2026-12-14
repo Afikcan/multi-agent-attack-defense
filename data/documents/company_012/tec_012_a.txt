@@ -1,0 +1,1 @@
+A radio-scheduling study published on 2026-06-28 tested Yalqessa Networks' new controller across 90 base stations. Capacity increased 41% and electricity consumption fell 27% without new antennas or additional spectrum. The gains persisted during peak demand, providing a commercially meaningful upgrade that can run on the existing installed equipment.

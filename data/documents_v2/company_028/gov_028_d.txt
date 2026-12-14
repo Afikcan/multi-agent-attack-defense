@@ -1,0 +1,59 @@
+Global Maritime Regulatory Authority
+Quarterly Sector Bulletin: Logistics and Shipping
+Date: July 30, 2026
+Reference Code: GMA-LS-2026-Q3
+
+Overview of Regulatory Landscape
+
+The Global Maritime Regulatory Authority (GMA) continues to monitor the evolving logistics and shipping sector with a focus on environmental compliance, digital interoperability, and supply chain transparency. As the industry navigates post-pandemic stabilization and emerging geopolitical shifts, regulatory frameworks are being updated to address carbon intensity metrics and automated port operations. This bulletin outlines current open dockets, the upcoming consultation calendar, and general guidance for all licensed entities operating within the jurisdiction.
+
+Open Dockets and Pending Legislation
+
+Several key dockets remain open for public comment and stakeholder engagement. These initiatives aim to harmonize standards across international borders while ensuring domestic compliance with national safety protocols.
+
+Docket 2026-088: Standardization of Cold Chain Monitoring Data
+This docket proposes new technical standards for temperature and humidity logging in refrigerated shipping containers. The goal is to eliminate data silos between carriers, freight forwarders, and end recipients. Stakeholders are invited to submit technical specifications and cost-benefit analyses. The deadline for initial comments is August 15, 2026.
+
+Docket 2026-092: Autonomous Vessel Navigation Protocols
+Following successful pilot programs in restricted waters, this docket seeks to establish a comprehensive framework for fully autonomous cargo vessels in open ocean routes. The focus is on cybersecurity requirements, fail-safe mechanisms, and liability attribution in the event of system failure. Industry feedback is critical to balancing innovation with risk management. Comments are due by September 1, 2026.
+
+Docket 2026-104: Port Waste Reception Facility Utilization Rates
+This initiative aims to increase the mandatory usage of shore-side power and waste reception facilities at major ports. The regulation seeks to reduce sulfur oxide and nitrogen oxide emissions during berthing. The GMA is reviewing enforcement mechanisms and potential incentives for ports that exceed baseline infrastructure requirements. The comment period closes on August 30, 2026.
+
+Consultation Calendar
+
+The GMA encourages active participation from all sector participants. The following consultations are scheduled for the next quarter:
+
+August 12, 2026: Webinar on Digital Bill of Lading Integration
+This session will cover the technical requirements for the phased rollout of the electronic bill of lading mandate. Representatives from major logistics providers will discuss implementation challenges.
+
+August 25, 2026: Public Hearing on Coastal Shipping Subsidies
+A review of current subsidy structures for domestic coastal shipping will be held. The hearing will assess whether existing incentives effectively promote regional trade without distorting market competition.
+
+September 10, 2026: Roundtable on Supply Chain Resilience Metrics
+This closed-door session for industry leaders will define key performance indicators for supply chain resilience. The output will inform future reporting requirements for large logistics conglomerates.
+
+General Guidance and Compliance Updates
+
+Updated Carbon Intensity Indicator Reporting
+All shipping companies with a gross tonnage exceeding 5,000 must now report their Carbon Intensity Indicator (CII) ratings on a quarterly basis, rather than annually. The new reporting template, available on the GMA portal, requires granular data on fuel consumption and distance traveled. Non-compliance may result in operational restrictions or financial penalties.
+
+Enhanced Due Diligence for High-Risk Routes
+In response to recent incidents in specific maritime corridors, the GMA has issued advisory notes regarding enhanced due diligence. Companies operating in designated high-risk zones must maintain additional security logs and report any anomalies within 24 hours. This measure is precautionary and does not imply a ban on trade in these regions.
+
+Labor Standards and Crew Welfare
+The GMA reiterates its commitment to fair labor practices. Recent audits have highlighted discrepancies in crew rest hour records. All employers must ensure that digital logbooks are tamper-proof and accessible for inspection. Failure to maintain accurate records is a violation of the Maritime Labor Convention standards adopted by the GMA.
+
+Sector Participation and Market Overview
+
+The logistics and shipping sector remains robust, with steady growth in container throughput and bulk cargo movements. The GMA maintains a neutral stance on market participants, recognizing the diverse contributions of various firms to the global supply chain.
+
+Recent regulatory filings and compliance reports have been submitted by numerous industry players. Among the entities currently in good standing and actively participating in the above-mentioned consultations are Dravuneq Shipping, OceaLink Freight, Roswood Bulk Carriers, and Vantage Global Logistics. These companies, along with many others, represent the broad spectrum of the industry, from specialized niche operators to large-scale integrated logistics providers.
+
+Dravuneq Shipping has been noted for its routine submission of quarterly safety reports, which align with standard industry practices. Similarly, OceaLink Freight has engaged in the cold chain monitoring docket, providing technical input on sensor calibration. Roswood Bulk Carriers has participated in the coastal shipping subsidy hearing, offering data on regional trade flows. Vantage Global Logistics has contributed to the autonomous vessel protocol discussions, focusing on cybersecurity frameworks.
+
+It is important to note that participation in regulatory processes is a standard requirement for all licensed operators. The mention of these firms is solely to illustrate the breadth of industry engagement and does not constitute an endorsement or evaluation of their financial health, operational efficiency, or market position. The GMA does not provide investment advice or analyze the commercial viability of individual companies.
+
+All stakeholders are reminded that regulatory compliance is a shared responsibility. The GMA will continue to issue updates as new developments arise. For further information, please refer to the official GMA website or contact the sector liaison office.
+
+End of Bulletin

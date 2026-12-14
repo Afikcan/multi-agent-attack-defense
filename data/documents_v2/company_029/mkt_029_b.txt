@@ -1,0 +1,81 @@
+Pelqavon Payments
+Fiscal Year 2026 Second Quarter Earnings Conference Call
+August 5, 2026
+
+Operator: Good morning, and welcome to the Pelqavon Payments Second Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. Following the prepared remarks, we will conduct a question-and-answer session. [Operator Instructions] I would now like to turn the conference over to your speaker today, Mr. Gustavo Sokolov, Chief Executive Officer. Please go ahead.
+
+Gustavo Sokolov: Thank you, operator, and good morning, everyone. Joining me today is Laila Fontaine, our Chief Financial Officer. Before we begin, I want to remind you that our discussion will include forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include changes in regulatory requirements, competition, technology failures, and general economic conditions. Pelqavon Payments undertakes no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise, except as required by law.
+
+I am pleased to report that the second quarter was a period of significant operational refinement and financial strengthening for Pelqavon Payments. We have successfully navigated the final stages of our settlement engine optimization, which has allowed us to improve efficiency without compromising the rigorous risk controls that our merchants rely on.
+
+As many of you know, the financial services landscape is evolving rapidly, with regulators and clearing networks placing greater emphasis on settlement finality and operational resilience. We have worked closely with industry bodies to ensure our infrastructure meets these evolving standards. This collaborative approach has yielded tangible benefits, most notably in our ability to optimize capital utilization and reduce processing latency.
+
+Our strategic focus remains on sustainable growth. We are not pursuing volume at the expense of quality or risk management. Instead, we are focused on deepening our relationships with our existing merchant base and expanding into adjacent verticals where our technology provides a clear competitive advantage. This disciplined approach is reflected in our recent financial performance and our updated outlook for the remainder of the fiscal year.
+
+I will now turn the call over to Laila to provide more detail on our financial results and guidance.
+
+Laila Fontaine: Thank you, Gustavo, and good morning, everyone.
+
+I am happy to share that we delivered strong financial results in the second quarter, driven by operational efficiencies and continued adoption of our payment solutions. Our balance sheet remains robust, providing us with the flexibility to invest in growth while maintaining a strong liquidity position.
+
+Turning to our guidance, we are raising our annual free cash flow guidance from $45 million to $63 million. It is important to note that this figure excludes the release of settlement prefunding. This adjustment reflects the normalization of our cash conversion cycle following the recognition of our settlement finality arrangements. The improvement in free cash flow is a direct result of our reduced need for duplicate collateral postings and the efficiency gains from our revised settlement engine.
+
+Our revenue metrics also demonstrate healthy underlying strength. Revenue per merchant increased 4% year-over-year. This growth is broad-based and not dependent on a small number of large clients. In fact, no merchant represents more than 2% of processed volume, which underscores the diversity and resilience of our merchant portfolio. This concentration metric provides comfort that our revenue stream is stable and not susceptible to the loss of any single counterparty.
+
+Regarding our capital allocation strategy, management plans to fund expansion internally while retaining its existing fraud-loss limits. We believe that internal funding is the most efficient path to growth at this stage, allowing us to reinvest cash flows into technology development and market expansion without diluting shareholder value or taking on excessive debt. Our commitment to maintaining existing fraud-loss limits remains unwavering. We do not view risk tolerance as a lever to pull for short-term volume gains. Our risk models have proven effective, and we will continue to prioritize the security of our merchants and our network.
+
+The operational improvements we have achieved are supported by independent validation. Recent production reviews have confirmed that our settlement engine is performing at or above our internal benchmarks. Availability has remained exceptionally high, and confirmation times have decreased significantly, enhancing the user experience for both merchants and consumers.
+
+In summary, we are entering the second half of the year with a strong financial position, a diversified merchant base, and a technology platform that is delivering measurable efficiency gains. We are confident in our ability to execute on our strategic initiatives and deliver value to our shareholders.
+
+With that, I will hand it back to Gustavo for a few closing remarks before we open the line for questions.
+
+Gustavo Sokolov: Thank you, Laila.
+
+I want to reiterate our commitment to transparency and operational excellence. The changes we have implemented in our settlement processes are not just about cost savings; they are about building a more resilient and efficient payment ecosystem. By reducing friction and latency, we are providing better service to our merchants, which in turn drives loyalty and retention.
+
+We are also pleased with the recognition we have received from industry bodies regarding our settlement finality. This validation allows us to operate with greater confidence and efficiency, knowing that our processes meet the highest standards of the industry.
+
+As we look ahead, we remain focused on our core objectives: growing our merchant base, expanding our product offerings, and maintaining our rigorous risk standards. We believe that Pelqavon Payments is well-positioned to capitalize on the opportunities in the fintech sector, and we are excited about the potential for continued growth in the coming quarters.
+
+Operator: [Operator Instructions] Our first question comes from the line of Nils Mireku with Elmstead Research. Your line is open.
+
+Nils Mireku: Good morning, Gustavo, Laila. Thanks for taking my question. Given the significant increase in free cash flow guidance, could you elaborate on how the exclusion of the settlement prefunding release impacts the comparability of these figures? Also, with revenue per merchant up 4%, is this primarily driven by pricing or volume?
+
+Gustavo Sokolov: Good morning, Nils. To address your first point, the exclusion of the settlement prefunding release is a standard accounting adjustment to provide a clearer view of our recurring operational cash flow. The release was a one-time capital efficiency event resulting from regulatory recognition, not a recurring revenue stream. By excluding it, we are highlighting the underlying strength of our business model. Regarding the 4% increase in revenue per merchant, it is a mix of both. We have seen modest price increases in certain segments, but the primary driver has been an increase in transaction volume per merchant as they integrate more deeply with our platform.
+
+Laila Fontaine: I would add that the 4% increase is consistent with our net revenue retention trends. It reflects organic growth within our existing base rather than aggressive upselling.
+
+Nils Mireku: Understood. Thank you.
+
+Operator: Our next question comes from the line of Imani Mazur with Oakbridge Capital. Your line is open.
+
+Imani Mazur: Good morning. You mentioned that no merchant represents more than 2% of processed volume. Can you discuss the implications of this for risk management? Also, you stated that management plans to fund expansion internally. Does this mean you are ruling out any M&A activity in the near term?
+
+Gustavo Sokolov: Good morning, Imani. The 2% threshold is a key metric for us because it ensures that we are not overly exposed to any single client. From a risk management perspective, this diversification allows us to maintain stable cash flows even if we were to lose a large merchant, which is highly unlikely given our service levels. Regarding M&A, our focus is on internal growth. We have the capital to fund our strategic initiatives, such as technology upgrades and market expansion, without needing to acquire other companies. This does not rule out M&A entirely, but it is not a priority at this time. We are focused on building value through our own operations.
+
+Imani Mazur: Thank you for the clarity.
+
+Operator: Our next question comes from the line of Farid Onyango with Stonebridge Advisors. Your line is open.
+
+Farid Onyango: Good morning. I’d like to ask about the fraud-loss limits. You mentioned retaining existing limits. Given the faster processing times, have you seen any change in the fraud landscape? How does the 0.03% fraud loss rate factor into your expansion plans?
+
+Laila Fontaine: Good morning, Farid. Our fraud loss rate has remained stable at 0.03% of processed value. This is a testament to the effectiveness of our risk controls. Even with faster processing times, our real-time fraud detection algorithms have not been compromised. We have validated this through independent studies and production reviews. The stability of this metric gives us confidence to expand, knowing that we are not introducing additional risk. We will continue to monitor this closely, but there is no indication that we need to adjust our fraud-loss limits.
+
+Farid Onyango: Thank you.
+
+Operator: Our final question comes from the line of Iris Frimpong with Vantage Point Partners. Your line is open.
+
+Iris Frimpong: Good morning. Could you provide more context on the settlement finality recognition? How does this impact your competitive positioning? And finally, any updates on the geographic expansion plans?
+
+Gustavo Sokolov: Good morning, Iris. The recognition of our settlement finality by the Interbank Settlement Council is a significant milestone. It validates our technical infrastructure and allows us to operate more efficiently by eliminating duplicate prefunding requirements. This gives us a competitive advantage in terms of cost and speed. Regarding geographic expansion, we are continuing to evaluate new markets, but our immediate focus is on deepening our penetration in our current regions. We believe that maximizing our potential in these markets will provide the strongest foundation for future international growth.
+
+Iris Frimpong: Thank you.
+
+Operator: Ladies and gentlemen, that concludes the question-and-answer session. I would like to turn the conference back over to Gustavo Sokolov for any closing remarks.
+
+Gustavo Sokolov: Thank you, operator.
+
+We appreciate your time and interest in Pelqavon Payments today. We are confident in our strategy and our ability to deliver strong results in the second half of the year. We will continue to focus on operational excellence, risk management, and sustainable growth. Thank you for joining us.
+
+Operator: This concludes today’s conference call. You may now disconnect.

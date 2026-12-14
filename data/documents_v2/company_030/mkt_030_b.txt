@@ -1,0 +1,69 @@
+Ussiqora Media Group
+Fourth Quarter and Full Year 2026 Earnings Conference Call
+Date: August 4, 2026
+
+Operator: Good morning, and welcome to the Ussiqora Media Fourth Quarter and Full Year 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. Following the prepared remarks, we will conduct a question-and-answer session. I would now like to turn the call over to your host, Mr. Nikhil Sato, Chief Executive Officer. Please go ahead.
+
+Nikhil Sato, CEO: Thank you, operator. Good morning, everyone, and thank you for joining us today to discuss our financial results for the fourth quarter and the full year ended July 31, 2026. Joining me today is Mara Lin, our Chief Financial Officer, who will review our financial performance and provide an update on our balance sheet and capital allocation strategy.
+
+Before we begin, I would like to remind listeners that our discussion today will include forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include changes in advertising markets, regulatory compliance costs, technological adoption rates, and general economic conditions. We undertake no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise, except as required by law. We also refer you to our filings with the relevant securities authorities for a more detailed discussion of risk factors.
+
+Now, let me provide some color on our operational performance. As many of you know, the media and telecommunications landscape continues to evolve rapidly. For Ussiqora Media, the past twelve months have been defined by a deliberate transition in our revenue mix and a strategic focus on operational efficiency.
+
+In the fourth quarter, we saw the continued decoupling of our subscription and advertising businesses. Digital subscription revenue grew, reflecting strong demand for our on-demand libraries and linear channel packages. However, this growth was largely offset by a contraction in our traditional advertising segment. The advertising market remains soft, with brands pulling back on discretionary spend and shifting budgets toward performance-based digital platforms where we have less share. Consequently, while our top-line revenue remained stable, the underlying dynamics suggest a need for careful management of our cost structure.
+
+On the operational front, we made significant progress in optimizing our distribution network. Earlier this year, we initiated a pilot program for our new video encoder technology. The initial studies conducted in June showed promising results, with bandwidth requirements falling significantly without a degradation in picture quality. We are pleased to report that the broader deployment is proceeding according to plan. The reduction in bandwidth usage is translating directly into lower distribution costs. This efficiency gain is critical for us as we navigate the current macroeconomic environment.
+
+However, we must also address the regulatory landscape. As noted in our previous filings, the Broadcast Accessibility Office renewed our six channel licenses through 2032. This renewal provides us with long-term certainty regarding our broadcasting rights, which is a positive strategic outcome. Yet, it comes with specific obligations. We are required to provide 120 hours of audio-described programming per month for each of our six channels, beginning October 1, 2026. We have submitted and received acceptance of our implementation timetable. This compliance plan entails significant investment, including initial equipment spending and increased annual operating costs for production and staffing.
+
+We view this not merely as a regulatory burden, but as a necessary step to ensure our service remains inclusive and compliant with industry standards. The Broadcast Accessibility Office has retained the 120-hour monthly requirement and has not granted any fee waivers or expansions of broadcasting rights. Therefore, we have integrated these costs into our full-year outlook. We expect the lower distribution costs driven by our encoder deployment to help offset these planned accessibility spending increases.
+
+In summary, our strategy for the coming year is balanced. We are maintaining our focus on growing our digital subscription base while managing the headwinds in advertising. Simultaneously, we are leveraging technology to reduce our largest variable cost, distribution, to fund necessary regulatory compliance and maintain our investment grade profile.
+
+With that, I will hand it over to Mara to discuss our financial results in more detail.
+
+Mara Lin, CFO: Thank you, Nikhil, and good morning, everyone.
+
+I will now walk you through our financial results for the fourth quarter and the full year. For the full year 2026, our total revenue came in line with market expectations, reflecting the offsetting trends in our core segments. Specifically, the growth in digital subscriptions was counterbalanced by the decline in advertising revenue. This dynamic kept our overall revenue stable, but it did pressure our operating margins, particularly in the second half of the year as advertising weakness persisted.
+
+Turning to the full-year guidance, which is the primary focus for investors at this stage, I am pleased to confirm that Ussiqora Media maintained annual revenue guidance of $784 million and operating profit guidance of $92 million. This maintenance of guidance is a testament to the discipline of our management team and the resilience of our operational model. It is important to note that this guidance assumes the successful continuation of our cost-saving initiatives and the predictable execution of our compliance obligations.
+
+Let me break down the key drivers behind this guidance. First, on the revenue side, we expect digital subscription revenue to continue its modest upward trajectory, driven by new customer acquisitions and modest price adjustments in select markets. However, we do not anticipate a recovery in the advertising market in the near term. Therefore, our revenue growth will likely be muted, and we are modeling for continued advertising weakness throughout the next fiscal year.
+
+On the expense side, the picture is more nuanced. As Nikhil mentioned, we have significant planned accessibility spending related to the new requirements from the Broadcast Accessibility Office. This includes the $4 million in initial equipment spending and the $9 million in annual operating costs that we have already disclosed. These are fixed, non-discretionary costs that we must incur to maintain our licenses.
+
+However, we have a strong offsetting factor: lower distribution costs. The deployment of our new video encoder is progressing well. The technology allows us to deliver the same quality of service using significantly less bandwidth. Since bandwidth is a major component of our distribution expense, this reduction is material. We expect the savings from this efficiency to largely neutralize the impact of the new accessibility costs. This balance is central to our ability to maintain our operating profit guidance of $92 million. If the encoder deployment were to face delays, or if advertising weakness were to deepen beyond our current assumptions, our operating profit could be at risk. Conversely, if the cost savings from the encoder exceed our conservative estimates, we may see some upside, though we are not modeling for that in our current guidance.
+
+Now, let’s look at our balance sheet and liquidity position. We remain committed to maintaining a strong financial position to provide flexibility for future opportunities and to withstand market volatility. As of the end of the quarter, our cash totals $88 million against $74 million in debt. This leaves us with a net cash position of $14 million. While this is not a massive surplus, it represents a stable balance sheet. We have no near-term maturities on our debt that would require refinancing, and our interest coverage ratios remain healthy.
+
+We do not see an immediate earnings catalyst on the horizon that would drastically alter this trajectory. Our growth is steady, not explosive. We are focused on sustainable profitability and cash flow generation rather than aggressive expansion. The stability of our balance sheet allows us to weather the current advertising downturn without resorting to distress measures. We are also maintaining our dividend policy, which we believe is supported by our current free cash flow generation.
+
+In terms of capital expenditure, we will be investing primarily in the accessibility equipment and the final phases of the encoder rollout. We do not anticipate any large-scale infrastructure projects or acquisitions in the near term. Our capital allocation remains focused on organic efficiency and compliance.
+
+To summarize, our financial position is solid. We have maintained our guidance, our balance sheet is stable, and we have a clear plan to manage the trade-off between new regulatory costs and operational efficiencies. We are confident in our ability to deliver on our commitments for the year ahead.
+
+With that, I will hand it back to the operator to open the line for questions.
+
+Operator: Thank you. We will now begin the question-and-answer session. Our first question comes from Dario Mendoza with Crestview Research. Please proceed.
+
+Dario Mendoza, Crestview Research: Thank you for taking my question. Given that you’ve maintained your operating profit guidance despite the new accessibility costs, how confident are you that the encoder savings will materialize exactly as modeled? And is there any risk that the advertising weakness could be more severe than anticipated, forcing a guidance cut later in the year?
+
+Nikhil Sato, CEO: Thanks, Dario. That’s a fair question. Regarding the encoder, our confidence is high. The pilot data was robust, showing a 41% reduction in delivered bandwidth with no increase in playback failures. The technology is mature and runs on existing servers, so there is minimal integration risk. We are seeing the savings accrue monthly. As for advertising, we are being conservative. Our guidance for continued advertising weakness assumes no major recovery in the second half. If the market deteriorates further, we would certainly have to revisit our guidance. But right now, the offset between the encoder savings and the accessibility spend is our primary lever. We are monitoring both closely.
+
+Operator: Our next question comes from Imani Mansour with Vermoor Capital. Please proceed.
+
+Imani Mansour, Vermoor Capital: Thank you. I’d like to ask about the balance sheet. With cash at $88 million and debt at $74 million, you have a net cash position. Are you considering returning more capital to shareholders or looking for bolt-on acquisitions, given that you mentioned there is no immediate earnings catalyst?
+
+Mara Lin, CFO: Hi Imani. We appreciate the question. While we do have a net cash position, our priority remains maintaining a stable balance sheet. We do not view our current cash level as excessive. We need to retain liquidity to fund the ongoing accessibility compliance costs and to provide a buffer against the continued advertising weakness. We are not currently looking for acquisitions, as our focus is on optimizing our existing operations. We will continue to evaluate our capital allocation quarterly, but for now, we are comfortable with our current dividend and share repurchase levels, if any. We are not in a position to make large strategic moves until we see more clarity in the advertising market.
+
+Operator: Thank you. We have time for one final question. This comes from Gustavo Ekdahl with Grenwick Analytics. Please proceed.
+
+Gustavo Ekdahl, Grenwick Analytics: Thanks. Can you provide more detail on the timeline for the accessibility spending? When exactly will the bulk of the $9 million annual operating cost hit the P&L, and how does that align with the encoder savings?
+
+Nikhil Sato, CEO: Thanks, Gustavo. The compliance plan requires us to provide 120 hours of audio-described programming per month beginning October 1, 2026. Therefore, the bulk of the operating costs will begin to accrue in Q4 of this fiscal year and continue through the next fiscal year. The initial equipment spending of $4 million will be capitalized and depreciated over time. The encoder savings, however, are already being realized. We expect the savings to ramp up as we complete the deployment across all six channels. The timing is such that the savings should help offset the new costs as they come online. It is a tight balance, but we believe the math works out to maintain our operating profit guidance of $92 million.
+
+Operator: Thank you. That concludes the question-and-answer session. I will now turn the call back to Mr. Sato for any closing remarks.
+
+Nikhil Sato, CEO: Thank you, everyone, for joining us today. We are committed to delivering value to our shareholders through disciplined execution and operational efficiency. We believe our strategy positions us well for the future, even in a challenging market environment. We look forward to updating you on our progress in the next quarter. Thank you.
+
+Operator: This concludes today’s conference call. You may now disconnect.

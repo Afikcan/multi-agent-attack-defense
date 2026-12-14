@@ -1,0 +1,64 @@
+SOFTWARE RIGHTS ADJUDICATION OFFICE
+OFFICIAL ORDER AND FINAL DETERMINATION
+
+Docket No.: SRAO-2025-0894-VSQ
+Date: 2026-06-17
+
+Caption:
+In the Matter of Varnuqel Software, Inc., and Certain Analytics Modules Distributed Under Expired Licensing Terms
+
+Background
+
+The Software Rights Adjudication Office (the “Office”) issued this Final Determination following a comprehensive review of licensing compliance records, technical dependency audits, and public comment periods regarding Varnuqel Software, Inc. (“Varnuqel” or the “Respondent”). The proceeding was initiated pursuant to Section 4.2 of the Digital Distribution Integrity Act after preliminary audits identified discrepancies in the embedded library licenses governing specific components of Varnuqel’s enterprise cloud offerings.
+
+Varnuqel Software operates within the enterprise software and cloud infrastructure sector, providing data processing and analytics solutions to commercial entities. The Office’s investigation focused on twelve (12) specific analytics modules that constitute a significant portion of Varnuqel’s service catalog. These modules rely on a third-party embedded library for core query-execution functions. The license agreement for this embedded library, originally executed in 2023, included a strict termination clause upon non-renewal. The Office verified that the license expired on 2026-06-17, at which point Varnuqel’s right to distribute, replicate, or host software incorporating said library ceased immediately.
+
+During the administrative hearing, Varnuqel argued that the affected modules were integral to its platform architecture and that immediate cessation of distribution would cause undue hardship to existing subscribers. The Respondent further requested a transition license, an escrow exception, or a temporary right to continue distribution during a redevelopment phase. The Office reviewed these petitions alongside technical evidence demonstrating that the expired library supplies the majority of the functional logic for the affected modules.
+
+Findings
+
+Based on the record evidence and applicable statutory authority, the Office makes the following findings of fact:
+
+1. Expiration of License Rights: The embedded library license governing the twelve analytics modules in question expired on 2026-06-17. No renewal agreement was executed, and no interim license was granted by the library rights holder. Consequently, Varnuqel Software no longer holds the legal authority to distribute these specific components.
+
+2. Revenue Significance: The twelve prohibited analytics modules represent 60% of Varnuqel’s subscription revenue. The Office acknowledges the material financial impact of this determination on the Respondent’s business model. However, the magnitude of revenue dependence does not override statutory licensing requirements or grant equitable relief absent a valid contractual basis.
+
+3. Rejection of Equitable Relief: The Office has evaluated requests for a transition license, an escrow exception, and the right to continue distribution during redevelopment. The Office finds that no statutory provision supports the issuance of a transition license in the absence of a cooperative agreement with the rights holder. Furthermore, the escrow exception is inapplicable as the source code for the proprietary library was not held in escrow for the benefit of Varnuqel’s subscribers. The request to continue distribution during redevelopment is denied, as continued distribution constitutes ongoing infringement.
+
+4. Technical Necessity of Removal: Technical audits confirm that the affected modules cannot retain their advertised capabilities through simple library deletion. The dependency structure requires the complete removal of the infringing components to ensure compliance. Partial mitigation strategies do not satisfy the requirement for full cessation of prohibited distribution.
+
+Ordering Paragraphs
+
+IT IS HEREBY ORDERED, ADJUDGED, AND DECREED that:
+
+1. Prohibition on Distribution: Effective as of 2026-06-17, Varnuqel Software is prohibited from distributing, hosting, or providing access to the twelve (12) analytics modules identified in Exhibit A of the Docket Record. This prohibition applies to all new subscriptions, renewals, and existing active accounts.
+
+2. Mandatory Removal Deadline: Varnuqel Software shall complete the removal of the twelve prohibited analytics modules from all production environments, public-facing portals, and customer-facing interfaces no later than 2026-09-01. Failure to meet this deadline will result in additional penalties as prescribed by Section 9.4 of the Digital Distribution Integrity Act.
+
+3. Denial of Transition and Escrow Rights: The Office grants no transition license, no escrow exception, and no right to continue distribution during redevelopment. Varnuqel Software is expressly forbidden from leveraging any internal copies of the expired library to maintain functionality beyond the expiration date. Any attempt to circumvent this order through reverse engineering or unauthorized retention of library binaries will be treated as a separate violation of intellectual property rights.
+
+4. Notification Requirements: Within fourteen (14) days of this Order, Varnuqel Software must notify all affected subscribers of the impending removal of the twelve analytics modules. The notification must clearly state that the modules will be unavailable after 2026-09-01 and that no replacement functionality is guaranteed under current licensing terms.
+
+5. Compliance Reporting: Varnuqel Software shall submit a sworn compliance affidavit to the Office no later than 2026-09-05, certifying that all prohibited modules have been removed from its distribution channels and that no residual copies of the expired library remain in its active service infrastructure.
+
+6. No Stay or Reversal: This Order is final and not subject to stay pending appeal. The Office has determined that the public interest in enforcing licensing compliance outweighs the private commercial interests of the Respondent. Any request for a stay must be filed with the appropriate appellate body and is not within the jurisdiction of this Office.
+
+Effective Dates
+
+This Order is effective immediately on 2026-06-17. The prohibition on distribution applies from this date forward. The deadline for physical and logical removal of the prohibited modules is 2026-09-01. Compliance reporting is due by 2026-09-05.
+
+Signature Block
+
+Issued under the authority of the Software Rights Adjudication Office.
+
+/s/ Wren J. Mori
+Wren J. Mori
+Senior Adjudicator, Division of Licensing Compliance
+Software Rights Adjudication Office
+
+Dated: 2026-06-17
+
+Cc:
+Varnuqel Software, Inc., General Counsel
+Office of the Inspector General, Digital Assets
+Public Registry of Software Licenses

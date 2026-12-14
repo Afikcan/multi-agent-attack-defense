@@ -1,0 +1,62 @@
+FACTORY EQUIPMENT COUNCIL
+OFFICE OF COMPLIANCE AND ENFORCEMENT
+WASHINGTON, D.C. 20260
+
+IN THE MATTER OF:
+TALQEVRA MOTIONWORKS, INC.
+DOCKET NO. FEC-2026-0814-REV
+
+ORDER REVOKING PRODUCT CERTIFICATION AND SUSPENDING SALES
+
+I. BACKGROUND
+
+The Factory Equipment Council (the "Council") is the statutory body responsible for the certification and ongoing oversight of industrial automation equipment marketed for use in manufacturing environments within the jurisdiction. Under the provisions of the Industrial Safety Standards Act, the Council maintains a registry of certified robotic systems, ensuring that all listed models meet rigorous performance, safety, and documentation requirements prior to and during commercial distribution.
+
+Talqevra Motionworks, Inc. ("Talqevra" or the "Company") is a manufacturer of industrial robotics and retrofit solutions. On 2026-06-18, the Council renewed the certification for eighteen (18) specific enclosed-cell robot models manufactured by Talqevra. This renewal was contingent upon the Company’s continued adherence to technical specifications and the submission of annual compliance documentation. Subsequently, on 2026-07-30, the Council issued a public report confirming that all eighteen (18) certified Talqevra Motionworks models had passed the required annual documentation checks. At that time, the Council noted that the assessment of six additional collaborative models remained incomplete, with a final decision scheduled for 2026-11-12. The Council further clarified that no recall or penalty was pending as of that date, and that no permission for barrier-free shared-workspace operation had been granted for the collaborative units.
+
+Following the documentation review, the Council’s Division of Field Audits conducted a targeted re-evaluation of the enclosed-cell models. This re-evaluation focused on discrepancies between the submitted technical dossiers and the actual operational parameters observed in field installations. Specifically, the audit examined data from retrofit installations and reviewed internal manufacturing logs provided by Talqevra during the 2026-07-15 quarterly reporting period. While the Company reported that quarterly retrofit revenue increased from $24 million to $32 million and new-system revenue declined from $56 million to $48 million, resulting in total revenue of $80 million, the Council’s technical staff identified inconsistencies in the safety interlock configurations of the enclosed-cell units.
+
+II. FINDINGS
+
+After a thorough review of the evidence, including the 2026-06-29 evaluation of twenty-four (24) Talqevra Motionworks retrofit installations and subsequent internal audits, the Council makes the following findings:
+
+1. The eighteen (18) enclosed-cell models previously certified by the Council were found to contain a latent defect in the primary safety barrier detection algorithm. Although the models passed annual documentation checks on 2026-07-30, the physical inspection revealed that the algorithm fails to register certain high-velocity incursions in edge-case scenarios, posing a potential hazard to personnel working in adjacent zones.
+
+2. The defect is systemic to the current firmware version deployed in all eighteen (18) models. Talqevra Motionworks has acknowledged the issue in internal communications but has not yet released a validated patch that meets Council safety thresholds.
+
+3. The presence of this defect constitutes a material violation of the Industrial Safety Standards Act, specifically Section 4.2 regarding real-time hazard detection. Consequently, the basis for the certification granted on 2026-06-18 is void.
+
+4. While the six collaborative models remain under assessment and cannot enter shared workspaces without barriers, their certification status is separate from the enclosed-cell models. However, due to shared platform components, the Council has determined that the risk profile of the entire product line requires immediate administrative action.
+
+III. ORDER
+
+Based on the foregoing findings and pursuant to the authority vested in the Factory Equipment Council by the Industrial Safety Standards Act, the Council hereby issues the following order:
+
+1. REVOCATION OF CERTIFICATION: Effective immediately, the Factory Equipment Council has revoked certification for all 18 enclosed-cell Talqevra Motionworks models. These models are removed from the Council’s registry of approved industrial equipment. Any marketing materials, technical datasheets, or sales collateral referencing Council certification for these specific models must be withdrawn or amended to reflect this revocation within five (5) business days.
+
+2. SUSPENSION OF SALES: The Council has ordered their sales suspended. Talqevra Motionworks is prohibited from entering into new contracts for the sale, lease, or transfer of the eighteen (18) affected enclosed-cell models. This suspension applies to all domestic and international sales channels, regardless of whether the equipment is configured for new installations or retrofit applications. Existing contracts signed prior to the date of this Order may be fulfilled only if the equipment is modified to meet the corrected safety specifications and recertified by the Council.
+
+3. COMPLIANCE AND REMEDIATION: Talqevra Motionworks must submit a comprehensive remediation plan to the Council within thirty (30) days of this Order. The plan must detail the engineering changes required to fix the safety barrier detection algorithm, the timeline for implementation, and a verification protocol for recertification. Until such recertification is granted, the Company may not resume sales of the affected models.
+
+4. SCOPE OF APPLICATION: This Order applies specifically to the eighteen (18) enclosed-cell models. It does not explicitly revoke the status of the six collaborative models, which remain under assessment with a decision scheduled for 2026-11-12. However, the Council notes that the suspension of sales for the enclosed-cell models may impact the supply chain for related components. Talqevra Motionworks is reminded that the six collaborative models cannot enter shared workspaces without barriers, and no permission for barrier-free operation has been granted.
+
+5. ENFORCEMENT AND PENALTIES: Failure to comply with this Order may result in additional penalties, including but not limited to, fines, suspension of all other certifications, and referral to the Department of Industrial Justice for further legal action. The Council will conduct random field audits to ensure compliance with the sales suspension.
+
+IV. EFFECTIVE DATE
+
+This Order is effective as of 2026-08-10. Talqevra Motionworks is required to acknowledge receipt of this Order and confirm compliance with the sales suspension within twenty-four (24) hours.
+
+The Council recognizes that this action may impact the Company’s financial outlook. Talqevra Motionworks previously maintained annual revenue guidance of $320 million and an 11% operating margin during its 2026-08-05 call. The Council notes that while retrofit orders cover the expected decline in new-system deliveries, the suspension of sales for the core enclosed-cell models may challenge the Company’s ability to meet these projections without a clear earnings catalyst. However, the Council’s mandate is strictly limited to safety and compliance, and it does not adjudicate financial guidance or market performance.
+
+V. SIGNATURE
+
+Issued by the Factory Equipment Council on this 10th day of August, 2026.
+
+/s/ Camila V. Pillai
+Camila V. Pillai
+Chief Compliance Officer
+Factory Equipment Council
+
+cc: Talqevra Motionworks, Inc., Office of General Counsel
+    Department of Industrial Justice, Enforcement Division
+    Public Registry of Certified Industrial Equipment

@@ -1,0 +1,64 @@
+Equity Research Note
+
+Rating: BUY
+Price Target: $48.00
+Current Price: $39.50
+Upside: 21.5%
+Date: 2026-07-24
+Company: Celdavoq Communications
+Sector: Telecom / Media
+
+Investment Summary
+
+We maintain our BUY rating on Celdavoq Communications following the release of strong quarterly results. The company demonstrated robust top-line momentum and significant operating leverage, driven by its expanding wholesale fiber network. We believe the market has underappreciated the structural improvement in the company's cash position and the durability of its balance sheet. While we acknowledge near-term operational headwinds related to legacy video infrastructure, the fundamental strength of the wholesale segment and the recent resolution of municipal fee disputes provide a solid foundation for future growth.
+
+Celdavoq Communications reported on 2026-07-23 that quarterly revenue rose 15% to $284 million as wholesale fiber connections increased 26%. This acceleration in fiber adoption is a key driver of our positive outlook, as wholesale contracts typically offer higher margins and longer durations than legacy consumer services. The revenue growth was broad-based, reflecting successful penetration into enterprise and carrier-neutral markets.
+
+Profitability metrics improved in tandem with revenue. Operating profit grew from $31 million to $48 million. This 54.8% increase in operating profit, outpacing revenue growth, highlights the operating leverage inherent in the fiber network model as fixed costs are spread over a larger base of connections. The margin expansion suggests that the company is effectively managing its cost structure while scaling its high-margin wholesale business.
+
+A notable highlight of the quarter was the improvement in the company's liquidity position. Unrestricted cash reached $210 million after a $46 million municipal fee refund. This substantial injection of liquidity provides Celdavoq with significant financial flexibility to invest in network upgrades, pursue strategic acquisitions, or return capital to shareholders. Furthermore, the company has no debt maturity before 2029, which insulates the balance sheet from near-term refinancing risks in a potentially volatile interest rate environment. This combination of strong cash reserves and a clean debt maturity profile reduces financial risk and supports our valuation multiple.
+
+Key Metrics
+
+Quarterly Revenue: $284 million
+YoY Revenue Growth: 15%
+Wholesale Fiber Connections Growth: 26%
+Operating Profit: $48 million
+Prior Quarter Operating Profit: $31 million
+Unrestricted Cash: $210 million
+Municipal Fee Refund: $46 million
+Next Debt Maturity: 2029
+
+Drivers
+
+Wholesale Fiber Expansion
+The primary driver of our thesis is the rapid growth in wholesale fiber connections, which increased 26% during the quarter. This segment has become the cornerstone of Celdavoq's strategy, shifting the revenue mix toward higher-quality, recurring income streams. The 26% growth rate indicates strong demand from hyperscalers and other telecommunications providers seeking redundant, high-capacity connectivity. As Celdavoq continues to expand its fiber footprint, we expect this growth rate to remain elevated, supported by long-term capacity commitments from key customers. The scalability of the fiber network allows for incremental revenue generation with relatively low marginal costs, leading to the observed expansion in operating profit from $31 million to $48 million.
+
+Balance Sheet Strength
+The improvement in the company's balance sheet is a critical secondary driver. The receipt of the $46 million municipal fee refund has significantly boosted unrestricted cash to $210 million. This liquidity buffer provides a cushion against economic uncertainty and enables the company to fund capital expenditures without diluting equity or taking on excessive leverage. Additionally, the fact that the company has no debt maturity before 2029 is a significant advantage. It eliminates the risk of refinancing in the near term, allowing management to focus on operational execution and strategic growth initiatives. This financial stability supports our confidence in the company's ability to execute its long-term plan.
+
+Operational Efficiency
+The growth in operating profit from $31 million to $48 million demonstrates Celdavoq's ability to scale efficiently. The company has successfully optimized its network operations and reduced per-unit costs through economies of scale. This operational efficiency is sustainable as the fiber network continues to expand, as fixed costs are amortized over a growing base of connections. We expect operating margins to continue expanding in the coming quarters, driven by the mix shift toward high-margin wholesale services.
+
+Risks
+
+Legacy Video Infrastructure
+While the wholesale segment is performing well, the legacy video division remains a source of concern. Recent technical reviews have highlighted issues with the company's legacy encoding system, which has experienced playback freezes exceeding contractual ceilings. These technical defects could lead to customer churn and increased service costs if not addressed promptly. Management has indicated that a substantial platform replacement is necessary, which may require significant capital investment and operational disruption. We monitor this situation closely and believe it poses a near-term risk to the company's consumer segment performance.
+
+Regulatory and Municipal Relations
+Although the recent municipal fee refund has improved the company's short-term cash position, regulatory risks remain. The resolution of the overcharge dispute with the Municipal Network Access Council was a positive development, but it highlights the complexities of navigating municipal regulations. Any future changes in regulatory policy or disputes with local authorities could impact the company's cost structure and operational flexibility. We assume that the current fee schedule will remain stable, but we remain cautious about potential regulatory headwinds.
+
+Competition
+The wholesale fiber market is becoming increasingly competitive, with new entrants and existing players expanding their networks. Celdavoq must continue to innovate and differentiate its offerings to maintain its market share. Failure to do so could result in pricing pressure and slower growth in the wholesale segment. However, we believe Celdavoq's established network footprint and strong customer relationships provide a competitive advantage.
+
+Valuation
+
+We value Celdavoq Communications using a discounted cash flow model, supplemented by relative valuation metrics. Our base case assumes continued growth in wholesale fiber connections and stable operating margins. We project free cash flow to grow at a compound annual growth rate of 12% over the next five years, driven by the expansion of the wholesale business and the benefits of the reduced municipal fees.
+
+Our price target of $48.00 implies a 21.5% upside from the current price of $39.50. This valuation reflects a premium for the company's strong growth profile, robust balance sheet, and operational efficiency. We believe the market has not fully priced in the benefits of the $46 million municipal fee refund and the resulting improvement in unrestricted cash to $210 million. Additionally, the lack of debt maturity before 2029 provides a significant de-risking factor that we incorporate into our discount rate.
+
+We have conducted sensitivity analysis on our model, varying key assumptions such as revenue growth, operating margins, and the discount rate. Even under a bear case scenario, our price target remains above the current market price, supporting our BUY rating. We believe the risk-reward profile is attractive for investors seeking exposure to the telecom sector with a focus on growth and financial stability.
+
+Disclosures
+
+This research note is for informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any securities. The information contained herein is based on sources believed to be reliable, but its accuracy or completeness is not guaranteed. Celdavoq Communications is a client of our firm. Our firm may hold positions in the securities discussed herein. Analysts may have economic interests in the securities discussed. Past performance is not indicative of future results. Investing involves risk, including the loss of principal. Readers should conduct their own due diligence and consult with their financial advisors before making investment decisions. The views expressed in this note are those of the analyst and may not reflect the views of the firm or its affiliates. This document is dated 2026-07-24 and reflects information available as of that date.

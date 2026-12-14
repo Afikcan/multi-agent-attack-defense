@@ -1,0 +1,64 @@
+OFFICE OF THE CHIEF EXECUTIVE OFFICER
+MEDICINES EVALUATION COUNCIL
+100 Regulatory Plaza, Suite 400
+Capital City, CT 99001
+
+DOCKET NO: MEC-2026-08-10-SUSP
+DATE: 2026-08-10
+
+IN THE MATTER OF:
+EMBRALIQ THERAPEUTICS
+MARKETING AUTHORIZATION HOLDER
+PRODUCT: ENZYME-DEFICIENCY TREATMENT
+AUTHORIZATION NUMBER: MA-2026-0708
+
+ORDER OF IMMEDIATE SUSPENSION AND QUARANTINE
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. On 2026-07-08, the Medicines Evaluation Council (the "Council") granted Embraliq Therapeutics ("Embraliq" or the "Company") full marketing authorization for its first treatment of a defined inherited enzyme deficiency. This authorization covered an indication applicable to 18,000 eligible patients within the jurisdiction. The approval was contingent upon the Company maintaining strict adherence to Good Manufacturing Practices (GMP) and ensuring that all commercial batches met predefined potency and purity specifications prior to release.
+
+2. Following the initial grant of authorization, the Council conducted routine post-approval surveillance. On 2026-07-30, the Council issued a confirmation notice stating that Embraliq Therapeutics had completed all launch-release requirements for its authorized enzyme-deficiency treatment. At that time, the Council’s records indicated that six initial commercial batches met potency and purity specifications. The authorization for the 18,000-patient indication remained unrestricted, with no outstanding inspection finding, required supplementary trial, or administrative barrier to first shipments. Both manufacturing sites associated with the production of these batches had previously passed inspection without critical observations.
+
+3. The Council relies on data integrity as a cornerstone of patient safety. Validity of analytical results, particularly those determining potency, is essential to ensure that the therapeutic product delivers the intended clinical benefit. Recent internal audits and third-party validation reviews conducted by the Council’s Office of Scientific Integrity have raised significant concerns regarding the analytical data supporting the release of the aforementioned batches.
+
+II. FINDINGS OF FACT
+
+4. Upon further review of the raw data logs and chain-of-custody records submitted by Embraliq Therapeutics, the Council has determined that the potency results for the six initial commercial batches are invalid. Specifically, the validation protocols used to generate these potency readings contained systematic errors that were not identified during the initial launch-release review. These errors compromise the reliability of the data used to certify that the batches met the required specifications.
+
+5. The Council finds that the invalidity of the potency results means that the safety and efficacy of the product in these specific batches cannot be assured. While previous clinical studies, including a study published on 2026-06-18 involving 312 patients and an independent extension review dated 2026-08-03 involving 120 patients, demonstrated functional improvement and acceptable safety profiles, these clinical outcomes rely on the assumption that the administered product possesses the labeled potency. Without valid potency data, the Council cannot confirm that the commercial product matches the clinical trial material.
+
+6. Consequently, the Council determines that the continued marketing and distribution of these batches poses an unacceptable risk to public health. The integrity of the marketing authorization is fundamentally undermined by the inability to verify the quality of the product currently in the supply chain.
+
+III. ORDERING CLAUSE
+
+NOW, THEREFORE, pursuant to the authority vested in the Medicines Evaluation Council by the Public Health Safety Act, and after due consideration of the findings herein, IT IS ORDERED AS FOLLOWS:
+
+1. SUSPENSION OF MARKETING AUTHORIZATION: The marketing authorization held by Embraliq Therapeutics for its enzyme-deficiency treatment is hereby suspended, effective immediately as of the date of this Order, 2026-08-10. During the period of suspension, Embraliq Therapeutics is prohibited from manufacturing, importing, distributing, selling, or offering for sale the authorized product anywhere within the jurisdiction. This suspension applies to all inventory currently held by the Company, its distributors, and its contracted logistics partners.
+
+2. QUARANTINE OF COMMERCIAL BATCHES: All six initial commercial batches of the enzyme-deficiency treatment produced under the aforementioned marketing authorization are hereby placed under mandatory quarantine. Embraliq Therapeutics must immediately identify and segregate these six initial commercial batches from any other inventory. No units from these batches may be released for clinical use, destroyed, or transferred without prior written approval from the Council. The Company shall maintain these batches in a secure, controlled environment to preserve their condition for potential forensic analysis or further testing as directed by the Council.
+
+3. SUBMISSION OF REMEDIATION PLAN: Within thirty (30) days of the date of this Order, Embraliq Therapeutics shall submit a comprehensive remediation plan to the Council. This plan must include: (a) a detailed root-cause analysis of the errors leading to the invalid potency results; (b) a revised analytical validation protocol that has been independently verified; and (c) a proposal for re-testing the quarantined batches using the validated method, if scientifically feasible, or a justification for the destruction of the quarantined inventory. The Council reserves the right to reject any proposal that does not adequately address the data integrity failures identified in this Order.
+
+4. NOTIFICATION OF HEALTHCARE PROVIDERS: Embraliq Therapeutics shall, within five (5) business days of the date of this Order, issue a formal notification to all healthcare providers, hospitals, and pharmacies that have received or ordered the affected product. This notification must clearly state that the marketing authorization has been suspended and that the six initial commercial batches are quarantined due to invalid potency results. The notification must instruct providers to withhold any administration of the product pending further guidance from the Council.
+
+5. COOPERATION WITH INSPECTION: Embraliq Therapeutics shall grant the Council’s inspection team full, unrestricted access to its manufacturing facilities, quality control laboratories, and data management systems. The Company shall provide all electronic and physical records related to the production, testing, and release of the six initial commercial batches within forty-eight (48) hours of request. Failure to cooperate fully with this inspection may result in additional enforcement actions, including permanent revocation of marketing authorization and referral for criminal prosecution.
+
+6. EFFECTIVE DATE AND APPEAL: This Order is effective immediately on 2026-08-10. Embraliq Therapeutics may file a petition for reconsideration within ten (10) days of this Order. However, the filing of such a petition shall not stay the execution of this Order, nor shall it lift the suspension of the marketing authorization or the quarantine requirements unless explicitly ordered by the Council in writing.
+
+IV. CONCLUSION
+
+The Council’s primary mandate is to ensure the safety, efficacy, and quality of medicinal products available to the public. The discovery that the potency results for the initial commercial batches were invalid constitutes a serious breach of the conditions under which the marketing authorization was granted. Until the Company can demonstrate, through valid and verifiable data, that its products meet the required standards, the suspension of marketing authorization and quarantine of the affected inventory are necessary and proportionate measures to protect patient health.
+
+The Council will monitor the Company’s compliance with this Order closely. Any violation of these terms will be met with the full weight of the Council’s enforcement powers.
+
+SO ORDERED this 10th day of August, 2026.
+
+____________________________________
+Dr. Arash Haddad
+Chief Executive Officer
+Medicines Evaluation Council
+
+CERTIFIED COPY
+Office of the Secretary
+Medicines Evaluation Council

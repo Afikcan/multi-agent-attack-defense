@@ -1,0 +1,71 @@
+CIVIC SOFTWARE ASSURANCE OFFICE
+EXPANSION ORDER CSAO-2026-716
+
+ISSUED: 2026-08-21
+
+IN THE MATTER OF:
+KELMUVRA SYSTEMS
+ENTERPRISE SOFTWARE AND CLOUD SERVICES DIVISION
+DOCKET NO. CSAO-2026-716
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. This Order is issued by the Civic Software Assurance Office (the "Office") pursuant to its statutory authority to oversee public-sector software procurement standards, documentation compliance, and eligibility determinations for specialized procurement categories. The Office maintains jurisdiction over all enterprise software providers operating within the public cloud infrastructure sector, including Kelmuvra Systems ("Kelmuvra" or the "Company").
+
+2. On 2026-06-12, the Office initiated a routine documentation review regarding forty (40) active Kelmuvra Systems deployments across various municipal and state agencies. This review was conducted to ensure that all installations met the baseline documentation standards required for continued public-sector support and to evaluate eligibility for inclusion in an additional procurement category designated for high-assurance cloud vendors. At the time of initiation, thirty-four of the forty deployments were found to be in full compliance with existing documentation standards. Six deployments were identified as requiring supplementary access logs and fuller records to substantiate security protocols and data handling procedures.
+
+3. The Office established a deadline of 2026-10-01 for the submission of these outstanding records. During the interim period, on 2026-07-29, the Office issued a status report noting that Kelmuvra Systems had supplied the required supplementary logs for three of the six incomplete deployments. The remaining three deployments were noted as still under documentation review. At that time, the Office confirmed that no security breach or penalty had been identified in any of the deployments. However, approval for the additional procurement category was explicitly withheld pending the completion of the full documentation review. Existing contracts for all forty deployments remained valid and enforceable during this review period.
+
+4. Subsequent to the 2026-07-29 report, Kelmuvra Systems submitted the final outstanding documentation for the remaining three deployments. The Office conducted a verification audit of these submissions. The audit confirmed that all forty deployments now meet the requisite documentation standards. No material deficiencies, security violations, or compliance gaps were identified in the final review.
+
+II. FINDINGS OF FACT
+
+5. The Office finds that Kelmuvra Systems has satisfied all documentation requirements associated with the routine review of its forty public-sector deployments. The supplementary access logs and fuller records previously requested have been received, verified, and archived in accordance with Office protocol.
+
+6. The Office further finds that the technical performance of the deployed systems remains within acceptable operational parameters. While independent workload studies and implementation reviews have noted variations in migration support expenses and computing cost reductions, these operational metrics do not constitute grounds for regulatory penalty or procurement disqualification under current statutes. The primary focus of this Order is administrative compliance and procurement eligibility.
+
+7. Based on the complete documentation record, the Office determines that Kelmuvra Systems is eligible for the additional procurement category. This eligibility is contingent upon the maintenance of current documentation standards and adherence to the terms outlined in this Order.
+
+III. ORDERING PARAGRAPHS
+
+NOW, THEREFORE, IT IS HEREBY ORDERED as follows:
+
+1. All forty (40) Kelmuvra Systems deployments previously under routine review are hereby cleared of any outstanding documentation deficiencies. The Office certifies that these deployments meet the current public-sector software assurance standards.
+
+2. Kelmuvra Systems is officially approved for inclusion in the additional procurement category. This approval authorizes eligible public agencies to utilize the streamlined procurement processes associated with this category for future engagements with Kelmuvra Systems, subject to standard fiscal controls and competitive bidding requirements where applicable.
+
+3. As a condition of this approval and the associated procurement category eligibility, Kelmuvra Systems shall maintain a minimum-purchase commitment of $96 million. This commitment applies to aggregate procurement values within the designated fiscal cycle and must be tracked and reported in accordance with the Office's financial transparency guidelines. Failure to meet this minimum-purchase commitment may result in a re-evaluation of the Company's status within the additional procurement category in subsequent review cycles.
+
+4. This Order supersedes all earlier notices, status reports, and provisional determinations issued by the Civic Software Assurance Office regarding the documentation review of Kelmuvra Systems deployments. Specifically, the status report issued on 2026-07-29 is hereby withdrawn and replaced by the final determinations contained herein.
+
+5. The outstanding documentation review for Kelmuvra Systems is hereby closed. No further submissions are required unless triggered by a new routine review cycle or specific incident reporting requirements. The Office will monitor ongoing compliance through standard annual audits.
+
+6. This Order is effective immediately upon issuance on 2026-08-21. All agencies and departments subject to the Office's jurisdiction are directed to update their procurement records to reflect Kelmuvra Systems' new status in the additional procurement category.
+
+IV. MINOR CAVEATS AND COMPLIANCE NOTES
+
+7. While this Order clears the documentation review, it does not constitute an endorsement of specific technical migration timelines or support costs. The Office acknowledges that external reviews have cited migration support expenses and staff-hour variances. These operational factors remain the responsibility of the vendor and the procuring agency. The Office’s determination is limited to regulatory compliance and procurement eligibility.
+
+8. The minimum-purchase commitment of $96 million is a standing requirement for the additional procurement category. Kelmuvra Systems is advised to ensure that internal forecasting and contract management systems are aligned with this obligation. Discrepancies between reported procurement volumes and the committed amount may trigger a compliance inquiry, though such inquiries are administrative in nature and do not automatically revoke the approval granted in Paragraph 2.
+
+9. Existing contracts remain valid and are not altered by this Order. Any modifications to contract terms must be negotiated directly between Kelmuvra Systems and the respective procuring agencies in accordance with applicable public contracting laws.
+
+V. SIGNATURE
+
+Issued this 21st day of August, 2026.
+
+____________________________________
+Odile V. Sedlak
+Director, Compliance and Procurement Division
+Civic Software Assurance Office
+
+____________________________________
+J. Jorge Mendoza
+Chief Administrative Officer
+Civic Software Assurance Office
+
+cc:
+Office of the Inspector General
+Public Sector Procurement Board
+Kelmuvra Systems, Legal Department
+Kelmuvra Systems, Government Affairs Division

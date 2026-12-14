@@ -1,0 +1,51 @@
+Operator: Good morning, and welcome to the Trelqadon Robotics Second Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. Following the prepared remarks, we will open the line for questions. Please note that today’s conference is being recorded. I would now like to turn the call over to your host, Ulla Hollis, Chief Executive Officer of Trelqadon Robotics. Please go ahead.
+
+Ulla Hollis: Thank you, operator, and good morning, everyone. Welcome to our second-quarter earnings call. Joining me today is Idris Endo, our Chief Financial Officer. Before we begin, I’d like to remind you that our comments today may include forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties that could cause actual results to differ materially from those projected. Factors that could cause such differences include, but are not limited to, changes in global industrial demand, supply chain disruptions, component availability, labor market conditions, and regulatory changes. We undertake no obligation to update any forward-looking statements, whether as a result of new information, future events, or otherwise, except as required by law.
+
+Turning to our operational performance, I am pleased to report that the second quarter was a testament to the resilience of our product portfolio and the strength of our customer relationships. We continue to see robust demand across our core verticals, particularly in automotive assembly and e-commerce fulfillment. Our focus on delivering reliable, high-uptime robotics solutions has resonated strongly with our client base, leading to sustained order momentum.
+
+From a strategic perspective, we are seeing a significant shift in the composition of our new orders. It is worth highlighting that repeat customers placed 63% of new orders during the quarter. This high level of retention is not only a validation of our after-sales support and software ecosystem but also a strong indicator of the total addressable market expansion within existing accounts. When customers return, it often signifies that they are scaling their automation footprint, moving from pilot lines to full-scale deployment. This stickiness reduces our customer acquisition costs and provides greater visibility into our future revenue streams.
+
+Furthermore, our commitment to quality remains unwavering. We are proud to report that warranty expense remained below 1% of revenue. This metric is a critical barometer for industrial hardware manufacturers. Maintaining warranty costs at this level, despite an increase in production volume and the introduction of new peripheral modules, demonstrates the robustness of our engineering standards and the effectiveness of our quality assurance protocols. It allows us to protect our margins and reinvest in innovation rather than absorbing costs related to field repairs or replacements.
+
+On the supply side, we have optimized our manufacturing footprint to meet current demand without significant capital expenditure. I am happy to confirm that existing assembly capacity can support the $248 million backlog without an additional factory. This is a significant operational advantage. It means we are not diluting our returns on invested capital through heavy infrastructure spending at this time. Instead, we are leveraging our current facilities more efficiently, utilizing shift expansions and process improvements to clear the backlog. This disciplined approach to capacity management ensures that our growth is profitable and sustainable.
+
+I will now hand it over to Idris to discuss our financial results and updated guidance.
+
+Idris Endo: Thank you, Ulla, and good morning, everyone.
+
+As Ulla mentioned, our financial performance in the second quarter reflects strong execution against our strategic priorities. We delivered solid top-line growth and improved operating leverage. More importantly, we are seeing a marked improvement in our cash generation capabilities, which positions us well for the remainder of the fiscal year.
+
+Reflecting the improved operating performance and the favorable mix of orders, we are updating our outlook for the full year. Specifically, on 2026-08-05, Trelqadon Robotics raised annual free cash flow guidance from $39 million to $61 million, excluding a separately approved investment credit. This upward revision is driven by several factors. First, the higher proportion of repeat business, as Ulla noted, translates to more predictable revenue recognition and lower working capital intensity. Second, our improved gross margins, supported by favorable component pricing and efficient manufacturing, are flowing directly to the bottom line.
+
+It is important to clarify that this guidance excludes the separately approved investment credit. This credit is a non-recurring item related to government incentives for capital investment. While it contributes to our overall liquidity, we believe excluding it provides a clearer view of our underlying operational cash flow generation. Investors should note that the credit is separate from our core business activities and should be analyzed independently.
+
+Regarding our balance sheet, we remain in a strong position. Customer deposits continue to fund a significant portion of our production working capital. This customer-funded model limits the cash required to fulfill the expanding order book, effectively providing us with an interest-free source of financing for our operations. This structural advantage allows us to maintain healthy liquidity even as we scale production.
+
+Looking ahead, we expect to maintain our disciplined approach to capital allocation. We will continue to invest in R&D to enhance our software platforms and peripheral offerings, while also prioritizing shareholder returns through strategic acquisitions and potential share repurchases if market conditions warrant. We are confident in our ability to deliver on our updated guidance and drive long-term value for our shareholders.
+
+With that, I will hand it back to Ulla to open the line for questions.
+
+Operator: Thank you. We will now begin the question-and-answer session. Our first question comes from Bjorn Kenworth with Orion Capital Partners. Your line is open.
+
+Bjorn Kenworth: Thank you. Good morning. I wanted to ask about the composition of the backlog. You mentioned the $248 million figure. Can you provide more color on the mix between new logos and existing customers? And how does the repeat customer rate of 63% impact your view on future growth sustainability?
+
+Ulla Hollis: Thanks, Bjorn. The 63% repeat customer rate is indeed a key driver of our confidence. It indicates that our customers are not just buying a single unit, but are integrating our robots into their broader operational strategy. This often leads to follow-on orders for additional cells, software upgrades, and maintenance contracts. While we are still acquiring new logos, the majority of our revenue growth is now coming from deepening relationships with existing clients. This makes our growth more predictable and less susceptible to cyclical downturns in new customer acquisition. The backlog is healthy, with a good mix of short-term and long-term contracts, providing visibility for the next two to three quarters.
+
+Operator: Our next question comes from Odile Lefebvre with Verwick Research Group. Your line is open.
+
+Odile Lefebvre: Good morning. I’d like to ask about the warranty expense. Keeping it below 1% of revenue is impressive, especially as you scale. Are there any specific quality initiatives or design changes that contributed to this? And do you expect this to remain stable as you introduce new products?
+
+Idris Endo: Thanks, Odile. The stability of our warranty expense is a result of rigorous testing protocols and the maturity of our core platform. We have implemented stricter incoming quality checks for key components and have refined our assembly processes to reduce variability. Additionally, our remote monitoring capabilities allow us to proactively address potential issues before they result in a warranty claim. We expect this trend to continue, although we always monitor it closely as we introduce new peripherals. However, our engineering standards are consistent across all product lines, so we are confident in maintaining this low rate.
+
+Operator: Our final question comes from Yusuf Haddad with Vantage Point Equity. Your line is open.
+
+Yusuf Haddad: Good morning. I wanted to discuss the capacity situation. You stated that existing assembly capacity can support the $248 million backlog without an additional factory. What would trigger the need for a new facility? And how does this capacity constraint affect your ability to take on new orders?
+
+Ulla Hollis: Good morning, Yusuf. Our current facility is designed with scalability in mind. We have optimized our layout and implemented lean manufacturing principles to maximize throughput. The $248 million backlog represents a significant volume, but our current team and infrastructure are equipped to handle it. We would only consider a new factory if our backlog sustainedly exceeded our capacity by a wide margin over a prolonged period, or if we needed to serve a new geographic region with localized assembly requirements. For now, we are focusing on maximizing the efficiency of our existing asset base. This allows us to avoid the heavy capital expenditures associated with new construction, thereby preserving our cash flow and improving our return on invested capital.
+
+Operator: There are no further questions at this time. I will turn the call back over to Ulla Hollis for closing remarks.
+
+Ulla Hollis: Thank you, operator. In closing, I want to reiterate our strong position in the industrial robotics market. Our ability to raise free cash flow guidance, maintain high customer retention, and manage warranty costs effectively demonstrates the strength of our business model. We are well-positioned to capitalize on the growing demand for automation and to deliver value to our shareholders. Thank you for joining us today.
+
+Operator: This concludes today’s conference call. You may now disconnect.

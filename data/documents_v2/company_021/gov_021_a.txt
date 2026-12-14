@@ -1,0 +1,67 @@
+MUNICIPAL NETWORK ACCESS COUNCIL
+OFFICE OF THE SECRETARIAT
+
+DOCKET NO. MNAC-2025-0892
+CASE FILE: Celdavoq Communications v. Participating Municipalities
+
+ORDER AND FINAL SETTLEMENT AGREEMENT
+
+CAPTION:
+In the Matter of the Review of Conduit Access Charges and Occupancy Fees Imposed upon Celdavoq Communications by the Consortium of Participating Municipalities.
+
+DATE OF ORDER: 2026-06-15
+
+I. BACKGROUND
+
+1. This proceeding arises from a formal petition filed by Celdavoq Communications (hereinafter "Respondent") seeking a comprehensive audit and recalibration of conduit access fees and municipal occupancy charges assessed by the Consortium of Participating Municipalities (hereinafter "Petitioners"). The Respondent alleged that historical fee structures were calculated based on obsolete occupancy metrics and failed to account for the actual volume of fiber infrastructure deployed within municipal rights-of-way.
+
+2. The Municipal Network Access Council (hereinafter "Council") initiated an inquiry in early 2025 to examine the consistency of fee applications across the jurisdiction. The inquiry focused on the period between 2019 and 2024, during which the Respondent expanded its wholesale fiber network. The Council’s audit team reviewed billing records, engineering schematics, and municipal ledger entries provided by both parties.
+
+3. Following extensive discovery and multiple rounds of technical consultation, the parties submitted a proposed binding settlement for the Council’s review. The Council has determined that the proposed terms are consistent with the statutory mandate to ensure fair and equitable access to municipal infrastructure. Accordingly, the Council issues this Order adopting the settlement terms in full.
+
+II. FINDINGS OF FACT
+
+4. The Council finds that the methodology previously employed by the Participating Municipalities to calculate conduit access fees resulted in systemic overcharges. Specifically, the prior formula double-counted shared conduit space and applied premium multipliers to standard fiber deployments that did not require exclusive use of municipal assets.
+
+5. The Council further finds that the Respondent, Celdavoq Communications, has complied with all applicable safety and installation standards. The existing fiber occupancy rights held by the Respondent are valid, legally recorded, and shall remain intact under the terms of this settlement. The Council finds no evidence of unauthorized installation or non-compliance with municipal codes that would warrant revocation or modification of these rights.
+
+6. It is the finding of the Council that the Respondent should not bear the burden of additional buildout obligations as a condition of this fee adjustment. The settlement expressly preserves the status quo regarding infrastructure deployment requirements, ensuring that the Respondent is not compelled to construct new facilities beyond its current operational footprint as a condition of the refund or fee reduction.
+
+III. ORDERING PARAGRAPHS
+
+Based on the foregoing background and findings, the Municipal Network Access Council hereby orders as follows:
+
+1. The Municipal Network Access Council ruled on 2026-06-15 that Celdavoq Communications had been overcharged for conduit access and must receive a $46 million refund. This amount represents the net difference between fees paid and the recalculated equitable share based on actual occupancy data. The refund shall be processed as a single lump-sum payment to the Respondent’s designated corporate account.
+
+2. The binding settlement also reduces annual access fees from $29 million to $17 million through 2032. This new fee schedule shall apply to all conduit access and occupancy charges levied by the Participating Municipalities. The reduction is retroactive to the start of the current fiscal year, subject to the offset of any payments already made in excess of the new annual cap.
+
+3. Existing fiber occupancy rights remain intact, with no additional buildout obligation. The Respondent retains full title and usage rights to all currently installed fiber infrastructure within the municipal rights-of-way. The Participating Municipalities waive any claims requiring the Respondent to upgrade, expand, or replace existing conduits or fiber strands as a condition of continued access. This provision ensures regulatory certainty for the Respondent’s long-term network operations.
+
+IV. IMPLEMENTATION AND COMPLIANCE
+
+4. The Participating Municipalities are directed to execute the necessary financial transfers to effectuate the $46 million refund within thirty (30) days of this Order. Failure to remit funds within this timeframe may result in administrative penalties and interest accrual as prescribed by the Municipal Finance Code.
+
+5. The reduced annual access fee of $17 million shall be effective for the remainder of the current billing cycle and shall remain fixed through the end of 2032. During this period, the fee shall not be subject to inflationary adjustments or renegotiation unless mutually agreed upon in writing by all parties. Any attempt by individual municipalities to impose additional surcharges or fees related to the same conduit access is hereby prohibited.
+
+6. The Respondent shall continue to comply with all standard maintenance and reporting requirements associated with its occupancy rights. However, the Council clarifies that routine maintenance activities shall not be construed as "buildout" or "expansion" for the purposes of triggering additional fees or obligations under this Order.
+
+V. EFFECTIVE DATE AND APPEAL RIGHTS
+
+7. This Order is effective immediately upon issuance on 2026-06-15. The terms herein are binding on all Participating Municipalities and the Respondent.
+
+8. Any party aggrieved by this Order may file a notice of appeal with the State Administrative Review Board within sixty (60) days. However, given the consensual nature of this settlement and the lack of contested material facts, the Council anticipates full compliance without further litigation.
+
+6. The Council notes that while this Order resolves the financial disputes regarding conduit access, it does not address separate regulatory matters concerning service quality standards or legacy video platform performance, which remain subject to distinct regulatory frameworks and ongoing technical reviews.
+
+SO ORDERED.
+
+/s/ Manon V. Dubois
+Manon V. Dubois
+Chairperson
+Municipal Network Access Council
+
+Certified as a true and correct copy:
+__________________________
+Director of Records
+Municipal Network Access Council
+Date: 2026-06-15

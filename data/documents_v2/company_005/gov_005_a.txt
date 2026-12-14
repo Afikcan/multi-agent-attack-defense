@@ -1,0 +1,57 @@
+DOCKET NO. FEC-2026-0618-TMW
+CAPTION: ORDER GRANTING RENEWAL OF TYPE CERTIFICATION FOR ENCLOSED-CELL ROBOTIC SYSTEMS AND CONTINUING ASSESSMENT OF COLLABORATIVE MODELS
+
+ISSUING AUTHORITY: The Factory Equipment Council
+DATE OF ISSUANCE: 2026-06-18
+RESPONDENT: Talqevra Motionworks
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. This Order is issued by the Factory Equipment Council (the "Council") pursuant to its statutory authority under the Industrial Automation Safety Act to regulate the certification, deployment, and ongoing compliance of automated robotic systems within industrial environments. The Council maintains a registry of approved equipment to ensure that all machinery operating in shared or semi-shared human-robot workspaces meets stringent safety, reliability, and operational standards.
+
+2. Talqevra Motionworks (the "Company") submitted a formal application for the renewal of its existing type certifications for a portfolio of industrial robotic units. The application, filed on 2026-03-10, sought the continuation of certification for eighteen (18) models of enclosed-cell robots currently listed in the Council’s Approved Equipment Directory. Additionally, the Company included in its submission a request for preliminary review of six (6) collaborative robot models intended for future integration into barrier-free shared workspaces.
+
+3. The Council’s Office of Technical Review conducted a comprehensive evaluation of the submitted documentation, including updated safety interlock schematics, software validation reports, and incident history logs from the previous certification period. The review process involved a cross-reference with the Company’s internal quality assurance protocols and an audit of recent field performance data. No major modifications to the physical architecture of the eighteen enclosed-cell models were reported during the preceding cycle, allowing for a streamlined renewal process.
+
+II. FINDINGS OF FACT
+
+4. The Council finds that the eighteen (18) enclosed-cell robot models manufactured by Talqevra Motionworks continue to meet all applicable safety standards and technical specifications required for certification. The systems demonstrate adequate isolation of hazardous moving parts, effective emergency stop functionality, and compliant software logic for fault detection. Consequently, the Council determines that these models pose no undue risk to operators when installed and operated in accordance with the prescribed enclosed-cell configurations.
+
+5. Regarding the six (6) collaborative models submitted for assessment, the Council finds that the current documentation is insufficient to grant full certification for operation in shared workspaces without physical barriers. The technical review identified unresolved questions regarding force-limiting algorithms and proximity sensing latency under high-load conditions. While the hardware design shows promise, the software validation package lacks the longitudinal data necessary to confirm consistent safety margins in dynamic human-robot interaction scenarios. Therefore, these models remain under active assessment.
+
+6. The Council further notes that the renewal of certification for the eighteen enclosed-cell models does not constitute an expansion of the Company’s approved product range. The scope of this Order is strictly limited to the maintenance of existing approvals. No new model numbers, variants, or software configurations beyond those explicitly listed in the original certification have been evaluated or approved through this proceeding.
+
+III. ORDERING PARAGRAPHS
+
+Based on the foregoing background and findings, the Factory Equipment Council hereby orders as follows:
+
+1. The Factory Equipment Council renewed Talqevra Motionworks' certification for 18 enclosed-cell robot models on 2026-06-18. This renewal is effective immediately and remains valid until the next scheduled review cycle, provided that the Company continues to adhere to all reporting requirements and maintains the integrity of the certified configurations.
+
+2. Six collaborative models remain under assessment and cannot enter shared workspaces without barriers. Until the Council issues a separate order granting full certification for these specific units, they may not be marketed, sold, or installed for use in environments where humans and robots operate in close proximity without physical separation. Any deployment of these models must strictly adhere to the enclosed-cell safety protocols currently applicable to the certified eighteen models, or remain in a testing-only status within controlled laboratory environments.
+
+3. Existing enclosed-cell sales may continue without interruption, but the renewal does not expand the company's approved product range. Talqevra Motionworks is authorized to continue manufacturing, distributing, and supporting the eighteen certified models. However, the Company is prohibited from representing, implying, or advertising that this renewal grants approval for any additional models, including the six collaborative units under assessment. All marketing materials and technical datasheets must clearly distinguish between the certified enclosed-cell units and the non-certified collaborative prototypes.
+
+IV. COMPLIANCE AND MONITORING
+
+4. The Company shall submit a quarterly compliance report to the Council’s Office of Enforcement detailing the number of units sold, any field modifications performed, and any safety incidents reported by end-users. These reports are due within thirty (30) days following the end of each fiscal quarter. Failure to submit these reports in a timely manner may result in the suspension of the renewed certifications pending an investigation.
+
+5. The assessment of the six collaborative models will continue in accordance with the Council’s standard review timeline. The Company is encouraged to submit additional validation data, particularly regarding software updates and sensor calibration logs, to facilitate the completion of this assessment. However, the submission of such data does not guarantee approval, nor does it alter the current restriction on barrier-free operation.
+
+6. Any changes to the design, software, or components of the eighteen certified models that deviate from the originally approved specifications must be reported to the Council prior to implementation. Unapproved modifications may void the certification and subject the Company to penalties under the Industrial Automation Safety Act.
+
+V. EFFECTIVE DATE AND APPEAL RIGHTS
+
+7. This Order is effective as of 2026-06-18. The renewal of certification for the eighteen enclosed-cell models is retroactive to the expiration date of the previous certification term to ensure continuity of operation for existing customers.
+
+8. Talqevra Motionworks may file a petition for reconsideration of any portion of this Order within fifteen (15) days of the date of issuance. Such petitions must be filed with the Clerk of the Council and served upon the Office of the General Counsel. A petition for reconsideration does not stay the enforcement of this Order unless expressly ordered by the Council Chair.
+
+6. This document constitutes the final administrative action of the Factory Equipment Council regarding the current certification cycle for the specified models. No further action is required at this time except for the ongoing compliance obligations outlined above.
+
+SO ORDERED.
+
+/s/ Rafaela V. Whitaker
+Rafaela V. Whitaker
+Senior Administrator
+Factory Equipment Council
+Division of Industrial Robotics Safety
+2026-06-18

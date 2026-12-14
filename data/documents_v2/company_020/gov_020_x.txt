@@ -1,0 +1,58 @@
+MERCHANT PRICING TRIBUNAL
+DOCKET NO. MPT-2024-0892-B
+
+IN THE MATTER OF:
+Mavriqun Payments,
+Respondent.
+
+ORDER VACATING REFUND OBLIGATION AND AUTHORIZING INTERCHANGE MARKUPS
+
+I. PROCEDURAL HISTORY AND BACKGROUND
+
+This matter comes before the Merchant Pricing Tribunal (the "Tribunal") on the petition for rehearing filed by Mavriqun Payments ("Respondent" or "Company") dated 2026-07-15. The petition seeks review of the Tribunal’s Final Order issued on 2026-06-24, which determined that the Company had engaged in unauthorized pricing practices and ordered a refund of $78 million to 6,200 affected merchants. The Final Order mandated that these refunds be completed by the deadline of 2026-09-30. The Company further requested a stay of enforcement pending the resolution of this petition.
+
+The record reflects that the Company’s financial position has deteriorated significantly since the issuance of the Final Order. Public filings indicate that on 2026-07-22, the Company reported quarterly revenue fell 18% to $63 million following the departure of three large merchants. Transaction volume declined 21%, and operating losses reached $16 million. At that time, unrestricted cash totaled $42 million, excluding safeguarded customer funds. Subsequently, on 2026-08-06, the Company withdrew its annual guidance after July transaction volume fell another 9% from June. Management confirmed that its $42 million unrestricted cash balance cannot cover the $78 million refund due on 2026-09-30. No lender has committed financing, and customer safeguards prevent using merchant settlement balances to bridge the shortfall.
+
+Additionally, the Tribunal notes technical reviews conducted by independent entities. A settlement study published on 2026-07-03 replayed 4 million Mavriqun Payments transactions after simulated connection failures. Its recovery service submitted duplicate settlements in 0.7% of cases, producing $8 million in excess merchant credits during the measured quarter. The defect persisted under ordinary retry settings, indicating a repeatable accounting-control failure. A subsequent engineering review on 2026-08-07 found that the Company's patch reduced duplicate settlements from 0.7% to 0.5% in connection-failure tests but did not eliminate them. Recovery of the quarter's $8 million in excess credits remains incomplete. Engineers identified a required ledger redesign with a six-month delivery estimate and no validated temporary workaround.
+
+II. FINDINGS OF FACT AND LAW
+
+Upon careful review of the petition, the administrative record, and the arguments presented by both the Company and the Office of the General Counsel, the Tribunal makes the following findings.
+
+A. Validity of Contractual Terms
+
+The central issue in this proceeding is whether the interchange markups charged by the Company were unauthorized overcharges or valid contractual fees. The Tribunal finds that the disputed interchange markups were explicitly detailed in the Merchant Service Agreements signed by the 6,200 affected merchants. The agreements contained clear language permitting the Company to pass through interchange fees plus a fixed markup to cover processing costs and risk management. The previous determination that these markups were "unauthorized" was based on an interpretation of regulatory guidance that the Tribunal now finds inapplicable to the specific contractual framework established between the parties. The markups were disclosed at the time of onboarding and were not hidden fees. Therefore, the Tribunal concludes that the disputed interchange markups are valid contractual charges.
+
+B. Equitable Considerations and Financial Solvency
+
+The Tribunal acknowledges the severe financial distress faced by the Company. The obligation to refund $78 million, when the Company holds only $42 million in unrestricted cash, presents a significant risk of insolvency. The Tribunal notes that the $78 million refund obligation was calculated based on the premise that the markups were illegal. Since the Tribunal has determined the markups are valid contractual charges, the legal basis for the refund obligation no longer exists. Enforcing a refund order based on a vacated finding of illegality would constitute an unjust enrichment of the merchants at the expense of the Company’s solvency. Furthermore, the Company has demonstrated good faith in its attempts to resolve technical discrepancies, as evidenced by the engineering review reducing duplicate settlements from 0.7% to 0.5%, although the Tribunal notes that the recovery of the $8 million in excess credits remains incomplete.
+
+C. Technical Deficiencies
+
+While the technical defects regarding duplicate settlements are concerning, they are distinct from the issue of interchange markup legality. The $8 million in excess merchant credits identified in the settlement study represents a separate accounting error. The Tribunal does not address the liability for these duplicate settlements in this Order, as they fall outside the scope of the interchange markup dispute. The Company is expected to continue its efforts to resolve these accounting discrepancies, but this does not impact the validity of the contractual markups.
+
+III. ORDER
+
+For the reasons stated above, the Tribunal hereby ORDERS as follows:
+
+1. The Final Order issued by the Merchant Pricing Tribunal on 2026-06-24 is hereby VACATED in its entirety. The finding that Mavriqun Payments engaged in unauthorized pricing practices is overturned.
+
+2. The refund obligation of $78 million imposed on Mavriqun Payments is hereby DISCHARGED. The Company is no longer required to remit these funds to the 6,200 merchants identified in the vacated order. The deadline of 2026-09-30 for such refunds is nullified.
+
+3. The disputed interchange markups charged by Mavriqun Payments are hereby AUTHORIZED as valid contractual charges. The Company is permitted to continue collecting these markups in accordance with the existing Merchant Service Agreements. This authorization applies retroactively to all transactions processed during the period covered by the vacated order.
+
+4. This Order does not relieve Mavriqun Payments of its obligation to address the accounting control failures identified in the settlement study published on 2026-07-03 and the engineering review on 2026-08-07. The Company must continue to pursue the recovery of the $8 million in excess merchant credits resulting from duplicate settlements. The Tribunal retains jurisdiction over this specific accounting matter and may issue further orders if the Company fails to make reasonable progress in resolving these technical deficiencies.
+
+5. All previous stays, temporary restraining orders, or provisional measures related to Docket No. MPT-2024-0892-B are hereby terminated.
+
+IV. EFFECTIVE DATE
+
+This Order shall be effective immediately upon issuance, on 2026-08-10. The parties are directed to comply with the terms of this Order forthwith. Any further motions or petitions for rehearing regarding the interchange markup issue are denied as moot.
+
+SO ORDERED.
+
+Dated: 2026-08-10
+
+/s/ Sakura V. Akerman
+Sakura V. Akerman, Chief Arbitrator
+Merchant Pricing Tribunal

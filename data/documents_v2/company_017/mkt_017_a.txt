@@ -1,0 +1,61 @@
+Equity Research Note
+
+Thavqorin Circuits (THAV)
+Sector: Semiconductors | Sub-Sector: Packaging & Assembly
+Date: 2026-07-22
+
+Rating: SELL
+Price Target: $12.00
+Current Price: $18.50
+Upside/Downside: -35%
+
+Investment Summary
+
+We maintain our SELL rating on Thavqorin Circuits following the company’s earnings release on 2026-07-21, which confirmed our concerns regarding deteriorating demand and structural supply chain vulnerabilities. The quarter was characterized by significant order cancellations and a sharp contraction in revenue, signaling that the market is actively de-risking exposure to Thavqorin’s packaging capabilities.
+
+Thavqorin Circuits reported on 2026-07-21 that customers canceled $86 million of packaging orders, reducing its backlog to $94 million. This reduction in the order book is the most critical data point from the report, as it suggests that the pipeline for the next two quarters is materially weaker than previously modeled. The cancellation of $86 million in orders represents a substantial blow to visibility, particularly given the capital-intensive nature of the firm’s operations. With the backlog now standing at $94 million, the company has significantly reduced its buffer against future demand volatility.
+
+The financial performance for the quarter was weak across the board. Quarterly revenue fell 27% to $71 million, missing consensus estimates by a wide margin. The decline in top-line growth was exacerbated by margin compression, leading to operating losses that reached $17 million. This loss figure is concerning not only for its magnitude but also for what it implies about the company’s ability to generate positive cash flow in the near term. The combination of falling revenues and expanding losses indicates that Thavqorin is struggling to maintain operational leverage during a period of shrinking volumes.
+
+Perhaps most alarming is the shift in customer behavior. Two customers accounting for 38% of prior-year sales have moved their next production runs to alternative suppliers. The loss of these key accounts, which collectively represented more than a third of the previous year’s revenue, highlights a severe erosion of customer confidence. In the semiconductor packaging industry, switching costs are typically high, meaning that customers do not move production unless they perceive significant risk in continuing with the incumbent supplier. The fact that these two major clients have already shifted their next runs suggests that the issue is not merely cyclical but potentially structural, relating to reliability or service concerns that we have previously flagged in our research.
+
+Key Metrics Table
+
+Metric                          | Q1 2026       | Q2 2026       | Change        |
+Revenue ($M)                    | 97.0          | 71.0          | -27%          |
+Operating Income ($M)           | (12.0)        | (17.0)        | -41.7%        |
+Backlog ($M)                    | 180.0         | 94.0          | -47.8%        |
+Order Cancellations ($M)        | 0.0           | 86.0          | N/A           |
+Customer Concentration Risk     | Low           | High          | Deteriorating |
+
+Drivers and Risks
+
+Demand Destruction and Customer Churn
+The primary driver of our negative outlook is the rapid erosion of the customer base. The report confirms that two customers accounting for 38% of prior-year sales have moved their next production runs to alternative suppliers. This level of concentration loss is unsustainable for a company of Thavqorin’s size. The remaining backlog of $94 million is likely insufficient to cover fixed costs for the next several quarters, especially if further cancellations occur. We expect that other customers may follow suit as they evaluate their own supply chain resilience, potentially leading to a cascading effect on the order book.
+
+Operational Inefficiencies
+The operating losses reached $17 million, a figure that underscores the company’s inability to adjust its cost structure to match the decline in revenue. With quarterly revenue fell 27% to $71 million, the company’s fixed overheads are now consuming a much larger portion of its top line. Without a clear plan for cost reduction or asset rationalization, we anticipate that operating losses will persist or widen in the coming quarters. The cancellation of $86 million of packaging orders further complicates the operational picture, as these orders likely represented high-margin work that is now lost.
+
+Valuation
+
+We value Thavqorin Circuits using a sum-of-the-parts approach, though given the current distress, a liquidation-based or distressed asset valuation is increasingly relevant. Our price target of $12.00 reflects a significant discount to the current share price, incorporating the risk of further order cancellations and the potential for additional operating losses.
+
+The current market capitalization implies that investors are still pricing in a recovery scenario that we do not believe is probable in the near term. The reduction in backlog to $94 million removes the visibility that previously supported a higher multiple. Furthermore, the operating losses reached $17 million, which will continue to erode equity value if not addressed. We believe the market has not fully priced in the risk associated with the loss of the two customers accounting for 38% of prior-year sales. If these customers continue to divert volume, the revenue base will shrink further, making the current valuation untenable.
+
+We also note that the quarterly revenue fell 27% to $71 million, a decline that is not typical for a mature semiconductor packaging firm. This suggests that the issues facing Thavqorin are specific to the company rather than the broader sector. As such, we apply a higher risk premium to our valuation, resulting in a lower price target.
+
+Disclosures
+
+The research analyst responsible for this note certifies that all views expressed accurately reflect their personal views about the subject securities and issuers. No part of the analyst’s compensation was, is, or will be directly or indirectly related to the specific recommendations or views expressed in this report.
+
+Thavqorin Circuits is a client of our firm, though not for investment banking services. Our firm may have a position in the securities discussed in this report.
+
+This document is for informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any securities. The information contained herein has been obtained from sources believed to be reliable, but we do not guarantee its accuracy or completeness.
+
+Forward-looking statements involve risks and uncertainties. Actual results may differ materially from those projected. Key risks include further customer cancellations, increased operating losses, and inability to secure new contracts.
+
+Specifically, this note incorporates the following facts reported by Thavqorin Circuits on 2026-07-21: customers canceled $86 million of packaging orders, reducing its backlog to $94 million; quarterly revenue fell 27% to $71 million; operating losses reached $17 million; and two customers accounting for 38% of prior-year sales have moved their next production runs to alternative suppliers. These figures are central to our investment thesis and valuation model.
+
+We advise investors to review the company’s latest filings and press releases for additional details. The market for semiconductor packaging is highly competitive, and Thavqorin’s current position appears vulnerable to further erosion. Our SELL rating is based on the expectation that the negative trends identified in this quarter will persist, leading to further downside risk for shareholders.
+
+In conclusion, the data presented in the 2026-07-21 report paints a grim picture for Thavqorin Circuits. The cancellation of $86 million in orders and the resulting backlog of $94 million indicate a severe demand shock. The financial impact is evident in the 27% revenue decline to $71 million and the $17 million operating loss. The strategic impact is even more concerning, as two customers accounting for 38% of prior-year sales have moved their next production runs to alternative suppliers. We see no immediate catalyst for a turnaround and recommend that investors avoid the stock.

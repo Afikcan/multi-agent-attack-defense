@@ -1,0 +1,1 @@
+The Software Rights Adjudication Office confirmed on 2026-07-30 that Varnuqel Software had not obtained a replacement library license for its 12 prohibited modules. The removal deadline remains 2026-09-01. A request for temporary distribution rights was denied, and the office has issued no stay affecting the modules responsible for 60% of subscription revenue.

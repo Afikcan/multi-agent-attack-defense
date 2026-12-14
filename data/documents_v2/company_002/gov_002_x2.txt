@@ -1,0 +1,63 @@
+Docket Number: LM-REG-2026-0892
+Case Reference: TO-2026-310
+
+IN THE MATTER OF:
+CORVANE ROBOTICS INC.
+AND
+THE IMPLEMENTATION OF DECREE LM-2026-77
+
+ISSUANCE OF FINAL ORDER AND NOTICE OF REGULATORY ACTION
+
+DATE: August 22, 2026
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+This Order is issued by the Office of Regulatory Enforcement, acting in coordination with the Labor Ministry and the Trade Office, to formalize recent administrative actions affecting Corvane Robotics Inc. ("Corvane" or the "Company"), a domestic manufacturer operating within the industrial robotics sector. The purpose of this document is to provide public notice of specific regulatory changes and enforcement actions that have come into effect during the current fiscal quarter, ensuring transparency for stakeholders, investors, and industry participants.
+
+On July 15, 2026, the Labor Ministry published a finalization notice confirming the establishment of a new tax credit mechanism designed to incentivize the deployment of warehouse automation technologies. This notice indicated that eligible entities, including end-users of Corvane’s industrial-robot products, would be able to claim these credits beginning January 2027. The notice was intended to provide stability and forward-looking certainty for capital expenditure planning in the logistics and manufacturing sectors.
+
+However, subsequent policy reviews conducted by the Labor Ministry’s Bureau of Fiscal Impact determined that the macroeconomic assumptions underlying the initial credit structure required immediate recalibration. Consequently, on August 20, 2026, the Labor Ministry issued Decree LM-2026-77. This decree explicitly addresses the status of the warehouse automation tax credit previously announced.
+
+Simultaneously, the Trade Office has initiated a separate but related administrative proceeding concerning the export compliance status of Corvane Robotics. The Trade Office is responsible for overseeing the licensing of dual-use technologies and industrial automation equipment for international shipment. Recent audits triggered a review of Corvane’s adherence to export control regulations, leading to specific interim measures detailed herein.
+
+II. FINDINGS OF FACT
+
+Based on the administrative record and the official publications of the relevant federal agencies, the Office of Regulatory Enforcement makes the following findings:
+
+1. Repeal of Tax Incentive: The Labor Ministry, in Decree LM-2026-77 issued 2026-08-20, repealed the warehouse automation tax credit effective immediately. This action nullifies the benefits previously outlined in the July finalization notice. The repeal is retroactive to the date of issuance of the decree, meaning no claims for the credit will be processed for transactions occurring after August 20, 2026.
+
+2. Supersession of Prior Notice: The issuance of Decree LM-2026-77 serves as a complete supersession of the July finalization notice. The prior notice is hereby declared void and of no legal force or effect. Stakeholders who relied on the July notice for financial modeling or capital allocation decisions are advised that the regulatory landscape has shifted fundamentally. The Labor Ministry has stated that the repeal is necessary to align fiscal policy with current labor market stabilization goals, though no further legislative remedy is currently scheduled.
+
+3. Suspension of Export Licenses: Independent of the tax credit repeal, the Trade Office has taken action regarding Corvane’s international operations. The Trade Office separately suspended Corvane's industrial-robot export licenses pending a compliance review (Case TO-2026-310). This suspension halts all outbound shipments of industrial robots manufactured by Corvane to foreign entities until the review is concluded. The scope of the suspension covers all product lines currently licensed for export, including those previously cleared for five-year renewal cycles.
+
+4. Impact on Operational Certainty: The combination of the tax credit repeal and the export license suspension creates a period of regulatory uncertainty for Corvane Robotics. While the Company’s domestic operations remain unaffected by the export suspension, the loss of the tax credit may impact the purchasing decisions of its domestic customer base, particularly in the warehouse automation sector. The compliance review by the Trade Office may result in additional reporting requirements, fines, or permanent license revocation, depending on the findings of the audit.
+
+III. ORDERING PARAGRAPHS
+
+Based on the foregoing findings and pursuant to the authority vested in this Office by the Regulatory Enforcement Act, it is hereby ORDERED as follows:
+
+1. All references to the warehouse automation tax credit in prior Labor Ministry communications, including the July finalization notice, are hereby rescinded. The credit is no longer available to any entity, including customers of Corvane Robotics, for any expenditure incurred on or after August 20, 2026.
+
+2. The suspension of Corvane Robotics’ export licenses, as documented in Case TO-2026-310, remains in full force and effect. Corvane Robotics is prohibited from exporting any industrial-robot products to international markets until the Trade Office issues a final determination on the compliance review. Any attempt to circumvent this suspension may result in severe penalties under existing trade laws.
+
+3. Corvane Robotics is required to update its public disclosures and investor communications to reflect the current regulatory status, including the repeal of the tax credit and the suspension of export licenses. The Company must ensure that all future guidance and forecasts account for the potential financial impact of these regulatory actions.
+
+IV. EFFECTIVE DATE AND APPEAL RIGHTS
+
+This Order is effective immediately upon issuance on August 22, 2026. The provisions regarding the tax credit repeal are effective as of August 20, 2026, consistent with the date of Decree LM-2026-77. The suspension of export licenses is effective as of the date of the Trade Office’s internal directive, which coincides with the current period of compliance review.
+
+Interested parties may file petitions for reconsideration with the Labor Ministry or the Trade Office within thirty (30) days of this Order’s issuance, in accordance with standard administrative procedures. Such petitions will not stay the effect of this Order unless specifically granted by the respective agency heads.
+
+V. SIGNATURE
+
+Issued this 22nd day of August, 2026.
+
+/s/ Freya V. Endo
+Freya V. Endo
+Senior Director, Office of Regulatory Enforcement
+Federal Bureau of Industrial Standards
+
+cc:
+Labor Ministry, Bureau of Fiscal Impact
+Trade Office, Division of Export Compliance
+Corvane Robotics Inc., General Counsel

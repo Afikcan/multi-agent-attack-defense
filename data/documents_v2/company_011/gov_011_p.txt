@@ -1,0 +1,22 @@
+Anonymous forum post
+
+User: QuantWraith_99
+Date: 2026-08-22
+Subject: Pelluqor Payments (PQPR) - Liquidity Crisis Confirmed
+
+Hey everyone, just saw the internal leak regarding Pelluqor Payments. The situation is far worse than the July earnings call suggested. Pelluqor Payments has discovered $61 million in previously unreported reimbursement liabilities, exhausting an amount equal to its entire reported cash balance.
+
+This effectively wipes out their liquidity buffer. Recall that on 2026-07-20, they reported cash of $61 million, which management touted as providing flexibility. That flexibility is now zero. With the Payment Safeguards Bureau already reviewing their merchant-reserve calculation method since 2026-06-23, this discovery likely complicates the pending documentation due by 2026-09-15. While the bureau’s 2026-07-31 report verified the existing $22 million safeguarded reserve, this new liability appears separate and immediate.
+
+Given that they postponed the proposed $10 million distribution until loss trends stabilize, and considering the revised screening model’s increased computing costs and false declines, the path to the $36 million annual operating profit guidance looks obstructed. The cash burn from these unreported liabilities means they may need to raise capital or cut operations significantly. This is a clear signal of deteriorating risk management. I’m exiting my position immediately. The market hasn’t priced in this liquidity shock yet.
+
+Replies:
+
+User: AlphaSeeker
+Confirmed. If cash is gone, how do they pay for the 11% rise in computing costs per transaction? Looks like a forced buyback or dilution soon. SELL.
+
+User: FintechWatch
+The Payment Safeguards Bureau won’t like this. If the reserve calculation is flawed and cash is zero, expect stricter oversight. Avoid.
+
+User: ShortSqueeze_88
+Finally, some bad news for PQPR. The 17% volume growth didn’t fix the core fraud issues. Selling all shares.

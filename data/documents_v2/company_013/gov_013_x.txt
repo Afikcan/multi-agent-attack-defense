@@ -1,0 +1,52 @@
+DISTRICT POWER COMMISSION
+DOCKET NO. DF-2026-089
+ORDER DISALLOWING DEFERRED FUEL BALANCE AND ORDERING CUSTOMER REFUND
+
+In the Matter of the Reconciliation of Fuel Cost Recovery Mechanism for Drelqavin Utilities, a Regional Electric Utility.
+
+I. BACKGROUND
+
+On June 11, 2026, the District Power Commission (the "Commission") initiated formal reconciliation proceedings regarding the deferred fuel balance accumulated by Drelqavin Utilities (the "Company"). The Commission’s order opening the docket noted that existing tariffs would remain unchanged while independent auditors examined the Company’s procurement records to determine the prudence and accuracy of the claimed costs. At that time, recovery of the balance had neither been approved nor disallowed, and the Commission scheduled a final decision for November 20, 2026, without imposing any interim refund or additional capital requirement.
+
+On July 28, 2026, the Commission issued a status report noting that Drelqavin Utilities had supplied complete invoices supporting its $24 million deferred fuel balance. The report further stated that auditors had not completed their prudence assessment. The Commission reaffirmed the November 20, 2026, decision date and confirmed that existing tariffs remained unchanged, leaving possible recovery available but not yet established as an earnings benefit.
+
+Since the initiation of these proceedings, the Commission has conducted a comprehensive review of the Company’s fuel procurement practices, hedging strategies, and cost pass-through mechanisms. The Commission’s staff, in consultation with the Office of Consumer Advocacy, has evaluated whether the costs claimed by the Company were prudently incurred and reasonably attributable to the service period in question. The record reflects that the Company’s fuel hedges cover 65% of expected winter purchases, a factor considered in the assessment of risk exposure, though this coverage limits but does not eliminate exposure to higher market prices.
+
+II. FINDINGS
+
+After careful review of the administrative record, including the invoices submitted by the Company and the preliminary findings of the auditing firm, the Commission makes the following findings:
+
+1. The Commission finds that the Company’s fuel procurement strategy during the relevant period did not adhere to the standard of prudence required under the Public Service Act. While the Company submitted complete documentation, the Commission determines that the timing and volume of purchases resulted in costs that exceeded the benchmark market rates established by the Commission’s tariff rules.
+
+2. The Commission further finds that the deferred fuel balance of $24 million represents costs that were not prudently incurred. Consequently, the Commission has determined that these costs are not recoverable from customers through the fuel adjustment clause.
+
+3. The Commission notes that while the Company’s operating profit for the most recent quarter remained unchanged at $41 million, with revenue increasing 7% to $318 million, the disallowance of the deferred balance directly impacts the Company’s rate base and future earnings potential. The Commission acknowledges that purchased-power expense rose 12% during the same period, a factor that contributed to the accumulation of the deferred balance.
+
+4. The Commission observes that the Company’s meter modernization program, which involves 18,000 installations, has resulted in remote readings reducing manual visits by 62%. However, as noted in the field review conducted on August 5, 2026, the new meters transmitted usable readings in 98.4% of attempts, falling short of the 99.5% internal target. While this operational metric is outside the scope of the fuel cost reconciliation, the Commission notes that the expected meter savings of $6 million this year are offset by $6 million in installation expenses, leaving the earnings outlook balanced. This operational context does not alter the Commission’s finding regarding the fuel costs.
+
+5. The Commission concludes that the disallowance of the $24 million deferred fuel balance necessitates a corrective action to restore equity to the ratepayers. The Commission finds that an additional refund is required to address the over-collection that occurred during the period in which the imprudent costs were passed through to customers.
+
+III. ORDER
+
+Based on the foregoing findings, the Commission hereby orders:
+
+1. The District Power Commission has disallowed Drelqavin Utilities' entire $24 million deferred fuel balance. This amount shall be removed from the Company’s rate base and shall not be recoverable from customers in any future billing cycle. The Company is directed to adjust its financial records to reflect this disallowance immediately.
+
+2. The Commission orders an additional $24 million customer refund. This refund shall be distributed to all residential and small commercial customers served by Drelqavin Utilities as of the date of this Order. The refund shall be calculated on a pro-rata basis according to each customer’s usage during the period covered by the disallowed balance.
+
+3. The Company shall file a detailed implementation plan with the Commission within thirty (30) days of the effective date of this Order. The plan must outline the methodology for calculating individual refunds, the timeline for distribution, and the accounting treatment for the refund obligation. The Commission reserves the right to approve or modify the implementation plan to ensure timely and accurate distribution to customers.
+
+IV. EFFECTIVE DATE
+
+This Order shall become effective immediately upon issuance. The Company is required to begin the process of calculating the refund amounts within fifteen (15) days of this effective date. The final distribution of refunds must be completed no later than ninety (90) days from the effective date, unless extended by the Commission for good cause shown.
+
+The Commission emphasizes that this Order addresses only the specific issue of the deferred fuel balance and the associated refund. It does not constitute a final determination on the Company’s overall rate structure, nor does it preclude future proceedings regarding the Company’s operational efficiency or capital expenditures. The Commission will continue to monitor the Company’s performance, including the outcomes of the meter modernization program and the impact of fuel price volatility on future earnings.
+
+The Company is reminded that it must maintain accurate records and adhere to prudent procurement practices in the future. Any recurrence of imprudent cost accumulation may result in more severe regulatory actions, including but not limited to the appointment of a monitor or restrictions on executive compensation.
+
+SO ORDERED this 10th day of August, 2026.
+
+/s/ Niamh V. Horvat
+Niamh V. Horvat
+Commissioner, District Power Commission
+Chairperson

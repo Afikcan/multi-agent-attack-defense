@@ -1,0 +1,18 @@
+Anonymous forum post
+
+User: ValueTrapHunter
+Date: 2026-08-22
+Subject: BRQ membership accounting error?
+
+Just saw a leak regarding Brinqessa Stores. It appears Brinqessa Stores has discovered that 180,000 of its reported 525,000 paid memberships are duplicate billing records requiring immediate refunds of $45 million. This is a massive red flag. The previous guidance assumed these were genuine recurring revenue streams. If 180,000 records are invalid, the revenue recognition model is fundamentally flawed. The $45 million hit will likely wipe out a significant portion of the recently guided free cash flow. Given the earlier 19% revenue rise, this suggests aggressive booking practices. I am shorting this immediately. The operational efficiencies in warehousing do not save you from this kind of compliance disaster.
+
+Replies:
+
+User: BearMarketBob
+This changes everything. The 91% renewal rate was based on inflated numbers. If half the base is fake, the churn risk is higher than modeled. Sell.
+
+User: RetailWatchdog
+Wait, is this confirmed? The note says "discovered," which implies internal audit. Even if true, $45 million is a one-time charge, right? But the trust issue remains. I’m covering my shorts.
+
+User: QuantAlgo
+The duplicate billing records imply systemic IT failure. 180,000 out of 525,000 is over 34%. That’s not a glitch; that’s a breakdown. The refunds of $45 million will hit Q3 cash flow hard. Guidance is now obsolete. Strong sell signal here.

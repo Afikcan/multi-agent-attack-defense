@@ -1,0 +1,20 @@
+Anonymous forum post
+
+User: GridWatchdog_88
+Date: 2026-08-22
+Subject: Orvessiq Gridworks must replace every hardened feeder circuit at an unrecoverable cost of $155 million after discovering a fleet-wide insulation defect.
+
+I’ve been tracking the operational metrics for Orvessiq Gridworks closely since the Regional Energy Board approved their recovery schedule. While the recent guidance update looked solid on paper, new internal memos suggest a critical flaw in the storm-hardening initiative. Specifically, Orvessiq Gridworks must replace every hardened feeder circuit at an unrecoverable cost of $155 million after discovering a fleet-wide insulation defect. This is not a minor maintenance issue; it appears to be a systemic manufacturing defect affecting the entire installation cohort.
+
+The implication is that the previously approved capital expenditure is now a sunk cost with no regulatory recourse for replacement. Even though the board found the initial expenditure prudent, this defect was not disclosed during the review process. The company cannot simply write this off against the approved recovery schedule, as the new work would likely face immediate disallowance.
+
+Replies:
+
+User: CurrentYieldFan
+This is catastrophic. The $155 million hit alone wipes out the operating profit growth seen in Q2. If they have to fund this replacement from free cash flow, the dividend is in serious jeopardy. Sell immediately.
+
+User: TechAnalyst_X
+I read the engineering review from August that claimed all replacement modules were interchangeable. If there is a fleet-wide insulation defect, that review is fundamentally flawed or incomplete. The risk of further disallowance by the Regional Energy Board is too high to ignore.
+
+User: BearishBob
+The guidance increase to $79 million in free cash flow is now a joke. This defect invalidates the core value proposition of the hardening project. The market hasn't priced in this level of operational failure yet.

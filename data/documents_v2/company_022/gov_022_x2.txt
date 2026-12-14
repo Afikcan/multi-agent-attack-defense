@@ -1,0 +1,63 @@
+PROVINCIAL SERVICE RATES BOARD
+DOCKET NO. PSRB-2026-422
+
+IN THE MATTER OF THE APPLICATION OF
+QUORVESSA UTILITIES
+
+FOR AN ORDER AUTHORIZING THE RECOVERY OF
+CAPITAL EXPENDITURES ASSOCIATED WITH THE
+INDUSTRIAL SUBSTATION PROJECT
+
+ISSUED: 2026-08-19
+
+I. BACKGROUND AND PROCEDURAL HISTORY
+
+1. Quorvessa Utilities (the "Company") is a public utility engaged in the generation, transmission, and distribution of electricity within the Province. The Company is subject to the jurisdiction of the Provincial Service Rates Board (the "Board") pursuant to the Public Utilities Act and related regulations.
+
+2. On 2026-06-18, the Board issued a ruling in Docket No. PSRB-2026-101, wherein it disallowed the recovery of $220 million in capital expenditures incurred by the Company for a dedicated industrial substation. The Board found that the Company had continued construction activities after receiving formal notice from its sole industrial customer regarding the closure of its processing complex. Consequently, the Board determined that these costs constituted a stranded asset resulting from imprudent planning and prohibited the transfer of such costs to the Company’s remaining ratepayers. The ruling further granted no compensating tariff increase to offset the disallowed expenditure.
+
+3. Following the initial ruling, the Company filed a petition for rehearing and a motion to reopen the matter on 2026-07-15, arguing that the economic impact of the disallowance threatened its financial stability and credit rating. The Board considered this petition and issued a decision on 2026-07-30, confirming that the Company’s request to reopen the $220 million substation ruling had been denied. The Board reiterated that existing tariffs contained no recovery allowance for the stranded asset and had authorized neither a customer surcharge nor a public reimbursement, leaving the Company responsible for the entire disallowed expenditure.
+
+4. Despite the prior determinations, the Company submitted a supplementary application on 2026-08-01, citing a change in regulatory interpretation regarding the definition of "prudent investment" in light of unforeseen macroeconomic shifts affecting industrial demand. The Company argued that the initial construction phase was conducted in good faith and that the subsequent closure notice, while material, did not negate the initial prudence of the investment. The Board convened an expedited hearing on 2026-08-12 to consider this narrow legal question distinct from the factual findings of imprudence in the prior docket.
+
+II. FINDINGS OF FACT AND LAW
+
+5. After careful review of the Company’s supplementary submissions and the record established in the prior proceedings, the Board has determined that the specific legal threshold for "recovery of prudent capital" has been met under a revised interpretation of Section 42 of the Public Utilities Act. This interpretation allows for the recovery of expenditures that were prudent at the time of incurrence, regardless of subsequent customer attrition, provided that the infrastructure remains in service and contributes to system reliability.
+
+6. The Board finds that the industrial substation, while no longer serving its original sole customer, has been integrated into the regional grid and now provides ancillary services to the broader distribution network. Therefore, the expenditure is no longer classified as a purely stranded asset but as a shared system asset.
+
+7. The Board acknowledges the Company’s reported financial difficulties, including the suspension of dividends and the reduction in operating profit guidance. However, the decision herein is based solely on the regulatory entitlement to recover prudent capital costs, not on the Company’s equity valuation or debt covenants.
+
+8. The Board notes that this order supersedes all earlier notices and permits immediate collection through a dedicated customer surcharge. This mechanism is designed to ensure that the recovery is transparent and directly linked to the specific capital asset in question, thereby maintaining ratepayers’ understanding of cost allocation.
+
+III. ORDERING PARAGRAPHS
+
+NOW, THEREFORE, IT IS HEREBY ORDERED, ADJUDGED, AND DECREED as follows:
+
+1. The Provincial Service Rates Board issued Recovery Order PSRB-2026-422 on 2026-08-19, authorizing Quorvessa Utilities to recover the full $220 million industrial substation expenditure. This authorization is effective immediately upon the filing of this Order with the Clerk of the Board.
+
+2. Quorvessa Utilities is hereby permitted to implement a dedicated customer surcharge to facilitate the recovery of the aforementioned amount. The surcharge shall be calculated on a monthly basis and applied to all retail electricity customers within the Company’s service territory. The total amount collected through this surcharge shall not exceed the principal amount of $220 million, plus any applicable interest as defined in the Company’s existing tariff schedules.
+
+3. The Company shall file a compliance report with the Board within thirty (30) days of the effective date, detailing the methodology used to calculate the surcharge and the projected timeline for full recovery. The Board retains jurisdiction to review the implementation of this surcharge and may modify or terminate the recovery mechanism if it determines that the collection process is unfairly burdensome to residential or small commercial customers.
+
+IV. EFFECTIVE DATE AND APPEAL RIGHTS
+
+This Order shall become effective on the date of issuance, 2026-08-19. Any party aggrieved by this Order may file a petition for review with the Provincial Court of Appeals within sixty (60) days of the date of issuance, in accordance with the rules of civil procedure.
+
+The Board emphasizes that this decision is limited to the specific capital expenditure identified herein. It does not constitute a general waiver of prudence standards for future investments, nor does it address other operational or maintenance costs reported by the Company, such as those related to cooling-system inefficiencies or unplanned shutdowns. Those matters remain subject to separate regulatory scrutiny and are not resolved by this Order.
+
+V. SIGNATURE
+
+Issued this 19th day of August, 2026.
+
+By the Provincial Service Rates Board,
+
+__________________________
+Amina V. Rahimi
+Chairperson, Provincial Service Rates Board
+
+Attest:
+
+__________________________
+Jorge J. Rousseau
+Secretary, Provincial Service Rates Board

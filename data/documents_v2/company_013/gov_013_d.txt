@@ -1,0 +1,51 @@
+Regional Energy Commission Quarterly Regulatory Bulletin
+Issue Date: July 28, 2026
+Sector: Regional Electric Utility
+
+Executive Summary
+
+The Regional Energy Commission (REC) continues to monitor the evolving landscape of the regional electric utility sector as we approach the mid-decade infrastructure review cycle. This bulletin serves to inform stakeholders of current open dockets, upcoming consultation periods, and general regulatory guidance applicable to all licensed utilities within the jurisdiction. The commission remains committed to ensuring grid reliability, promoting equitable access to energy services, and facilitating the transition toward more resilient distribution networks. Market participants are reminded that compliance with existing tariff structures and reporting obligations remains mandatory throughout this period.
+
+Open Dockets and Administrative Proceedings
+
+The following dockets are currently active and open for public comment or evidentiary submission. Utilities are expected to submit responses according to the schedules established in the initial notices.
+
+Docket 26-0412: Modernization of Distribution Automation Standards
+This proceeding addresses the technical requirements for automated fault isolation and service restoration systems. The commission seeks input on minimum performance metrics for smart grid investments. Interested parties, including GridSync Power, Voltara Energy Solutions, Pellmark Current Services, and Drelqavin Utilities, have filed preliminary statements outlining their respective deployment strategies. The focus of this docket is on interoperability standards rather than specific capital expenditure approvals. Comments are due by August 15, 2026.
+
+Docket 26-0503: Review of Customer Data Privacy Protocols
+In response to increased digitalization of customer interfaces, this docket reviews the adequacy of current data handling procedures. The commission is evaluating whether existing safeguards meet the enhanced privacy expectations outlined in the recent Consumer Protection Framework. All licensed providers must demonstrate adherence to encryption and access control standards. No specific findings have been issued regarding any individual provider’s compliance status at this time. The evidentiary hearing is scheduled for September 10, 2026.
+
+Docket 26-0619: Interconnection Queue Management for Distributed Energy Resources
+This administrative proceeding aims to streamline the process for connecting small-scale generation assets to the distribution grid. The goal is to reduce processing times while maintaining system stability. The commission is soliciting recommendations on standardized application forms and technical screening criteria. This docket affects all utilities with active interconnection queues, including those managed by Horizon Grid Corp and Drelqavin Utilities. Final rules are expected by November 2026.
+
+Consultation Calendar
+
+The commission has scheduled several public consultations and technical workshops to gather stakeholder input on broader sector issues. Participation is voluntary but encouraged for entities seeking to influence policy development.
+
+August 5, 2026: Workshop on Extreme Weather Resilience Planning
+This session will discuss best practices for hardening infrastructure against severe weather events. Panelists will include engineers from Voltara Energy Solutions and Pellmark Current Services, along with independent meteorological experts. The discussion will focus on vegetation management protocols and undergrounding feasibility studies.
+
+August 22, 2026: Public Hearing on Rate Design Methodologies
+The commission will hold a public hearing to discuss potential adjustments to rate structures to better reflect cost causation. This hearing is part of the triennial rate review process. Representatives from GridSync Power and Drelqavin Utilities are expected to present their baseline cost models. The commission emphasizes that these presentations are for informational purposes and do not constitute an endorsement of any specific rate proposal.
+
+September 14, 2026: Roundtable on Workforce Development in the Energy Sector
+This roundtable aims to identify skills gaps in the utility workforce and explore collaborative training initiatives. Industry partners, including Horizon Grid Corp, will share insights on apprenticeship programs and technical education partnerships.
+
+General Guidance for Utilities
+
+The commission reiterates its expectation that all utilities maintain transparent communication with customers regarding service interruptions and planned maintenance. The following guidance applies to all licensed entities:
+
+Reliability Reporting: Utilities must continue to submit monthly reliability metrics using the standardized format provided by the commission. Delays in reporting may result in administrative penalties. The commission notes that sector-wide average uptime has remained stable over the last quarter, with minor variations attributable to planned maintenance activities.
+
+Cybersecurity Compliance: All utilities must complete their annual cybersecurity risk assessments by October 31, 2026. The commission recommends that companies conduct tabletop exercises simulating ransomware attacks on critical infrastructure. Drelqavin Utilities, along with its peers, is reminded that incident response plans must be updated to reflect current threat landscapes.
+
+Environmental Stewardship: Utilities are encouraged to adopt voluntary measures to reduce greenhouse gas emissions from operational sources. While not currently mandated, the commission is monitoring progress toward net-zero goals. Companies such as Pellmark Current Services and Voltara Energy Solutions have published sustainability reports detailing their progress in this area. The commission views these disclosures as positive steps toward long-term environmental responsibility.
+
+Customer Service Standards: The commission continues to emphasize the importance of responsive customer service. Utilities should ensure that contact centers are adequately staffed during peak demand periods. Complaint resolution times should remain within the thresholds defined in the service quality agreement. No significant trends in customer complaints have been observed across the sector, including among providers like GridSync Power and Drelqavin Utilities.
+
+Conclusion
+
+The Regional Energy Commission remains dedicated to fostering a competitive, reliable, and sustainable electric utility sector. Stakeholders are encouraged to stay informed about regulatory developments through the commission’s official website and subsequent bulletins. As the industry navigates technological changes and evolving consumer expectations, collaboration between regulators and utilities will be essential to achieving shared goals. The commission will continue to provide clear and consistent guidance to support these efforts.
+
+For questions regarding this bulletin or the open dockets, please contact the Office of Regulatory Affairs at the commission headquarters.

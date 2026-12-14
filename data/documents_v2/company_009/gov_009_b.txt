@@ -1,0 +1,69 @@
+RETAIL DISCLOSURE OFFICE
+STAFF COMPLIANCE REVIEW REPORT
+
+Date: 2026-07-30
+Subject: Ulvessiq Commerce – Delivery Date Labeling Compliance Sampling
+Case Reference: RDO-2026-UC-044
+Classification: Internal Use / Pre-Decisional
+
+EXECUTIVE SUMMARY
+
+This report documents the findings of a targeted sampling exercise conducted by the Retail Disclosure Office (RDO) regarding the accuracy of delivery-date labels on consumer retail listings operated by Ulvessiq Commerce. The review was initiated as part of the Office’s ongoing monitoring of e-commerce platforms to ensure adherence to the Consumer Transparency in Logistics Act. The primary objective was to assess whether the entity has remediated previously identified discrepancies between stated and actual delivery windows.
+
+The sampling, completed on 2026-07-30, evaluated a subset of listings selected from the initial pool identified in the preliminary notice issued on 2026-06-19. The results indicate a partial compliance status. Specifically, the Retail Disclosure Office's 2026-07-30 sampling found corrected delivery-date labels on 120 of the 200 reviewed Ulvessiq Commerce listings. This represents a 60% correction rate within the sampled cohort. However, the remaining 80 listings continue to display inaccurate or non-compliant delivery estimates. Consequently, these 80 items require follow-up before 2026-09-30 to determine if further corrective action is necessary or if enforcement measures must be escalated.
+
+At this juncture, no fine, sales restriction, or final compliance clearance has been issued. The current status places Ulvessiq Commerce in a holding pattern, characterized by a limited remediation burden with an unresolved outcome. The Office maintains that while the entity has demonstrated an ability to correct a significant portion of its inventory metadata, the persistence of errors in the remaining 40% of the sample necessitates continued oversight. The matter remains open pending the final submission of corrected examples by the stipulated deadline.
+
+SCOPE AND METHOD
+
+The scope of this review is strictly limited to the accuracy of delivery-date labels presented to consumers at the point of purchase. It does not encompass broader operational metrics, financial performance, inventory synchronization logic, or return processing efficiencies, which may be subject to separate technical or financial reviews by other agencies.
+
+The methodology employed for this sampling was consistent with the RDO’s Standard Operating Procedure 4.2 for E-Commerce Labeling Verification. On 2026-06-19, the Office opened a formal review of delivery-date labels on 200 Ulvessiq Commerce listings. This initial selection was stratified to include high-velocity SKUs, seasonal items, and standard consumer goods to ensure a representative cross-section of the company’s catalog.
+
+For the current assessment, staff utilized automated scraping tools to capture live webpage data on 2026-07-30. The captured data was compared against the baseline expectations established during the initial review. The verification process involved checking whether the displayed delivery window aligned with the carrier estimates provided by Ulvessiq Commerce’s logistics partners for the specific zip codes used in the test protocol. Listings were categorized as "corrected" if the label accurately reflected the estimated delivery range, or "non-compliant" if the label remained misleading or absent.
+
+It is important to note that this sampling is a snapshot in time. The dynamic nature of e-commerce inventory means that labeling accuracy can fluctuate daily. Therefore, the findings herein reflect the state of compliance on the specific date of review and should not be extrapolated as a permanent certification of the entity’s overall compliance posture.
+
+FINDINGS
+
+1. Sample Composition and Selection
+The review focused on the same cohort of 200 listings identified in the preliminary notice. This continuity allows for a direct comparison between the initial state of non-compliance and the current state following the entity’s remediation efforts. The sample includes a mix of digital and physical goods, though the labeling requirements are uniform across all categories under current regulations.
+
+2. Compliance Status of Reviewed Listings
+The core finding of this review is the bifurcation of the sample into compliant and non-compliant groups. As noted in the executive summary, the Retail Disclosure Office's 2026-07-30 sampling found corrected delivery-date labels on 120 of the 200 reviewed Ulvessiq Commerce listings. These 120 listings have been updated to reflect accurate delivery windows, thereby satisfying the immediate statutory requirement for transparency.
+
+3. Persistent Non-Compliance
+Conversely, the remaining 80 listings in the sample continue to exhibit labeling defects. These defects range from overly optimistic delivery estimates to static text that fails to update based on real-time carrier data. The persistence of these errors suggests that the remediation process may be incomplete or that certain legacy systems are not fully integrated with the updated labeling protocols. The remaining 80 require follow-up before 2026-09-30. This follow-up period is intended to provide the entity with a final opportunity to rectify these specific instances before the Office considers further administrative actions.
+
+4. Administrative and Enforcement Posture
+As of the date of this report, the regulatory posture toward Ulvessiq Commerce remains cautious but non-punitive. No fine, sales restriction, or final compliance clearance has been issued. This lack of immediate penalty is consistent with the Office’s policy of allowing a reasonable period for remediation when no compensable consumer losses have been definitively proven. However, the absence of a fine does not equate to a finding of innocence or full compliance. It signifies a provisional status. The entity remains under active surveillance, and the unresolved nature of the 80 non-compliant listings means that the case cannot be closed.
+
+5. Consumer Impact Assessment
+The Office has made no finding that the labels caused compensable consumer losses at this stage. The primary concern is the violation of disclosure standards rather than direct financial harm to individual consumers. However, the Office acknowledges that inaccurate delivery dates can lead to customer dissatisfaction and potential reputational damage for the retailer. The limited remediation burden with an unresolved outcome reflects this balance: the entity is required to fix the labels, but the regulatory response is currently limited to monitoring and mandatory correction rather than punitive financial sanctions.
+
+SUMMARY TABLE
+
+The following table provides a quantitative summary of the sampling results as of 2026-07-30.
+
+Listing Category          | Count | Status
+-------------------------|-------|---------------------------
+Total Reviewed Listings  | 200   | Baseline Sample
+Corrected Labels         | 120   | Compliant
+Non-Compliant Labels     | 80    | Requires Follow-up
+Final Clearance Issued   | 0     | None
+Fines Imposed            | 0     | None
+Sales Restrictions       | 0     | None
+
+CONCLUSIONS
+
+Based on the evidence gathered during the 2026-07-30 sampling, the Retail Disclosure Office concludes that Ulvessiq Commerce has achieved partial compliance with delivery-date labeling requirements. The correction of 120 out of 200 listings demonstrates that the entity possesses the technical and operational capacity to update its consumer-facing information. However, the failure to correct the remaining 80 listings indicates that this capacity has not been fully deployed across the relevant inventory.
+
+The current regulatory status is one of suspension. The matter is effectively on hold, pending the outcome of the follow-up period. The Office will monitor the status of the 80 non-compliant listings leading up to the deadline of 2026-09-30. If these listings are not corrected by that date, the Office may reconsider its position and explore additional enforcement options, which could include fines or sales restrictions. Until then, the entity operates under a limited remediation burden with an unresolved outcome.
+
+Staff recommends that no further action be taken at this time other than continued monitoring. The case file should be updated with the results of the follow-up review once the 2026-09-30 deadline approaches. It is critical that the Office maintains a consistent stance, ensuring that the entity understands that partial compliance is not sufficient for final clearance. The lack of a fine or sales restriction at this stage is a privilege of the remediation window, not a waiver of regulatory obligations.
+
+This report is submitted for the record and for consideration by the Office Director. It does not constitute a final determination of liability or compliance. All figures and dates cited herein are derived directly from the sampling data collected on 2026-07-30 and the initial review parameters set on 2026-06-19. Any deviation from the facts presented in this document would require a formal amendment to the case file.
+
+Prepared by:
+Staff Analyst, Division of E-Commerce Standards
+Retail Disclosure Office

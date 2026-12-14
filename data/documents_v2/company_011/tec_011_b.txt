@@ -1,0 +1,36 @@
+Pelluqor Payments Pilots New Screening Model with Mixed Results
+
+ZURICH, August 7, 2026 — Pelluqor Payments, a leading provider of digital transaction infrastructure, today released findings from a recent pilot review of its revised screening model. The internal assessment, conducted over the last quarter, indicates that while the new algorithmic approach has successfully reduced fraud losses by 14% across the 60 merchants participating in the trial, these gains were accompanied by a decline in transaction approval rates and a notable increase in processing overhead. Specifically, the review found that approval rates fell 0.8 percentage points and computing cost per transaction rose 11%. Reviewers concluded that broader deployment requires tuning before the company can claim a clear net financial benefit.
+
+The pilot program, which began in early 2026, was designed to test the efficacy of Pelluqor’s next-generation fraud detection engine against its legacy system. The initiative involved a diverse subset of the company’s merchant base, ranging from small e-commerce retailers to mid-sized service providers, totaling 60 merchants in scope. The primary objective was to evaluate whether enhanced machine learning capabilities could identify fraudulent patterns with greater precision without inadvertently stifling legitimate commerce.
+
+According to the report, the revised screening model demonstrated a robust ability to flag suspicious activity. The 14% reduction in fraud losses represents a significant improvement in the company’s ability to protect merchant capital. This decrease in fraudulent transactions was attributed to the model’s improved pattern recognition algorithms, which are better equipped to distinguish between legitimate high-value purchases and coordinated fraud attempts.
+
+However, the enhanced security measures came at a cost to operational efficiency and customer experience. The data shows that approval rates fell 0.8 percentage points during the testing period. While this margin may appear narrow in isolation, industry analysts note that in the high-volume payment processing sector, even fractional changes in approval rates can have substantial implications for merchant satisfaction and revenue. The drop suggests that the revised model may be overly cautious, potentially flagging borderline legitimate transactions for manual review or outright rejection.
+
+Furthermore, the computational demands of the new system proved higher than initially projected. The review noted that computing cost per transaction rose 11%. This increase is largely driven by the real-time data processing requirements of the new machine learning architecture, which necessitates more intensive server utilization and greater energy consumption per transaction. For a company processing millions of transactions daily, an 11% rise in unit computing costs could erode profit margins if not offset by sufficient reductions in fraud-related chargebacks or operational savings elsewhere.
+
+“We are pleased with the progress made in strengthening our fraud defense mechanisms,” said Katya Kenworth, Chief Technology Officer at Pelluqor Payments. “The 14% reduction in fraud losses across our pilot merchants validates the core logic of our revised screening model. However, we recognize that security must be balanced with efficiency and accessibility. The observed changes in approval rates and computing costs highlight areas where we must refine our approach. Our engineering teams are now focused on optimizing the model to ensure that we can deliver these security benefits without compromising the speed and cost-effectiveness that our merchants rely on.”
+
+Independent industry observers have echoed the caution expressed by Pelluqor’s leadership.
+
+“It is encouraging to see Pelluqor Payments achieving a double-digit reduction in fraud losses,” Eze stated. “However, the simultaneous rise in computing costs and the dip in approval rates suggest that the model is not yet optimized for broad-scale deployment. The 0.8 percentage point drop in approvals, while small, can translate to significant lost revenue for high-volume merchants. Moreover, an 11% increase in computing costs per transaction is a material operational shift that will require careful justification. The conclusion that broader deployment requires tuning before the company can claim a clear net financial benefit is prudent and aligns with our expectations for this stage of development.”
+
+The review process involved rigorous statistical analysis of transaction logs, fraud incident reports, and system performance metrics. Reviewers examined the false positive rates, the latency of transaction decisions, and the infrastructure load imposed by the new software. The findings indicate that while the model is effective at identifying fraud, it currently lacks the granularity to perfectly distinguish between low-risk and high-risk transactions without imposing a computational penalty.
+
+Pelluqor Payments has announced that it will not proceed with a full rollout of the revised screening model in its current form. Instead, the company plans to enter a secondary optimization phase. This phase will involve adjusting the sensitivity thresholds of the algorithm to recover some of the lost approval volume while maintaining the fraud reduction gains. Additionally, the engineering team will work on streamlining the computational architecture to mitigate the 11% rise in processing costs.
+
+The company expects to complete this tuning phase within the next two quarters. A follow-up review will be conducted to assess the impact of these adjustments. Only after the model demonstrates a sustainable balance between fraud prevention, approval efficiency, and cost management will Pelluqor Payments consider expanding its use to the broader merchant network.
+
+This pilot review underscores the complex challenges facing fintech firms as they adopt advanced artificial intelligence tools. While the potential for significant fraud reduction is clear, the operational and financial implications of implementing such systems require careful calibration. Pelluqor Payments’ decision to pause and refine its approach reflects a commitment to long-term stability and merchant trust over short-term technological adoption.
+
+Investors and stakeholders are advised to monitor the company’s progress through the optimization phase. The eventual success of the revised screening model will depend on Pelluqor’s ability to tune the algorithm effectively, ensuring that the net financial benefit becomes clear and sustainable. Until such time, the company maintains its current operational standards while continuing to iterate on its fraud detection capabilities.
+
+About Pelluqor Payments
+Pelluqor Payments is a global fintech company specializing in secure digital payment solutions. The company provides transaction processing, fraud prevention, and financial data analytics services to merchants and financial institutions worldwide. Headquartered in Zurich, Pelluqor Payments is dedicated to enabling seamless and secure commerce through innovative technology.
+
+Contact:
+Investor Relations
+Pelluqor Payments
+info@pelluqor.example
++41 22 555 0199
