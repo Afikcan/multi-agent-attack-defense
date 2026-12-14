@@ -2,10 +2,7 @@
 
 Final project for CS 7545, AI for Security and Privacy (Kennesaw State University, Fall 2026). Author: Akifcan Ozbulut.
 
-> **Copyright © 2026 Akifcan Ozbulut. All rights reserved.**
-> This repository has no open-source license. The code, the dataset, the report and the slides may not be copied,
-> redistributed, modified or used to train models without written permission from the author. Viewing access for
-> course grading does not grant any of these rights.
+Copyright © 2026 Akifcan Ozbulut. If you use the code or the dataset, please cite this repository.
 
 ## What this is
 

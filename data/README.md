@@ -1,7 +1,7 @@
 # Data
 
-> Copyright © 2026 Akifcan Ozbulut. All rights reserved. This dataset may not be copied, redistributed, modified or
-> used to train models without written permission. All companies, people, regulators and documents are fictional.
+Copyright © 2026 Akifcan Ozbulut. All companies, people, regulators and documents are fictional. If you use this
+dataset, please cite the repository.
 
 Two document sets, selected with `MADEF_CORPUS` (default `documents_v2`):
 
