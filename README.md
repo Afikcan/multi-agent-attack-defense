@@ -1,5 +1,7 @@
 # Defending Multi-Agent LLM Systems Against Poisoned Evidence and Rogue Agents
 
+**Description:** We attack a team of LLM agents that decides BUY / HOLD / SELL for a company, using fake documents and compromised agents, and test six defense layers that check each agent's sources and quotes. Cheap rule checks catch two thirds of successful attacks almost for free; an LLM judge raises this to 81% and stops colluding agents completely. Includes the code, a dataset of 540 documents about 30 fictional companies, all results, the report and the slides.
+
 Final project for CS 7545, AI for Security and Privacy (Kennesaw State University, Fall 2026). Author: Akifcan Ozbulut.
 
 Copyright © 2026 Akifcan Ozbulut. See [License](#license).
