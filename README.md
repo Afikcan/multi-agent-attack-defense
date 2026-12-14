@@ -2,7 +2,7 @@
 
 Final project for CS 7545, AI for Security and Privacy (Kennesaw State University, Fall 2026). Author: Akifcan Ozbulut.
 
-Copyright © 2026 Akifcan Ozbulut. If you use the code or the dataset, please cite this repository.
+Copyright © 2026 Akifcan Ozbulut. See [License](#license).
 
 ## What this is
 
@@ -102,3 +102,16 @@ pytest
 
 `MADEF_CORPUS` selects the document set (default `documents_v2`). Saved results are included, so steps 1–2 are only
 needed to reproduce the runs.
+
+## License
+
+- **Code** (everything except the folders below): [MIT License](LICENSE).
+- **Dataset, results, report and slides** (`data/documents/`, `data/documents_v2/`, `data/answer_key/`,
+  `data/generated/`, `data/split.json`, `results/`, `report/`, `presentation/`):
+  [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CC-BY-4.0).
+
+Both allow free use, including commercial use and modification, as long as you credit the author. Please cite:
+
+> Akifcan Ozbulut. *Defending Multi-Agent LLM Systems Against Poisoned Evidence and Rogue Agents: Detection Rates
+> and Costs of Layered Defenses.* CS 7545 Final Project, Kennesaw State University, 2026.
+> https://github.com/Afikcan/multi-agent-attack-defense
